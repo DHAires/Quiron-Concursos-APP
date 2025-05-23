@@ -15,6 +15,10 @@ run/main_scene="uid://bv4ms2osfdvna"
 config/features=PackedStringArray("4.4", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+TransitionScreen="*res://globals/transition_screen/transition_screen.tscn"
+
 [debug]
 
 gdscript/warnings/untyped_declaration=1
