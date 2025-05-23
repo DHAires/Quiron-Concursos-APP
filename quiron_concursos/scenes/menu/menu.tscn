@@ -1,6 +1,9 @@
-[gd_scene format=3 uid="uid://bv4ms2osfdvna"]
+[gd_scene load_steps=2 format=3 uid="uid://bv4ms2osfdvna"]
+
+[ext_resource type="Script" uid="uid://c7txkri1ys4q6" path="res://scenes/menu/menu.gd" id="1_klgdb"]
 
 [node name="Menu" type="Node"]
+script = ExtResource("1_klgdb")
 
 [node name="MainMenu" type="Control" parent="."]
 layout_mode = 3
@@ -55,3 +58,6 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 10
 theme_override_font_sizes/font_size = 50
 text = "$_EXIT"
+
+[connection signal="pressed" from="MainMenu/Container/ButtonsContainer/PlayButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="MainMenu/Container/ButtonsContainer/ExitButton" to="." method="_on_exit_button_pressed"]

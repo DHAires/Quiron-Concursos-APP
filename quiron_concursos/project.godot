@@ -28,6 +28,10 @@ window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://localization/quiron_concursos.en.translation", "res://localization/quiron_concursos.pt.translation", "res://localization/quiron_concursos.es.translation")
+
 [rendering]
 
 renderer/rendering_method="mobile"

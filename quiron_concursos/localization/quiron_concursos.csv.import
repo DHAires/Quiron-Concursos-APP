@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dueywpaj4wqwi"
+
+[deps]
+
+files=["res://localization/quiron_concursos.en.translation", "res://localization/quiron_concursos.pt.translation", "res://localization/quiron_concursos.es.translation"]
+
+source_file="res://localization/quiron_concursos.csv"
+dest_files=["res://localization/quiron_concursos.en.translation", "res://localization/quiron_concursos.pt.translation", "res://localization/quiron_concursos.es.translation"]
+
+[params]
+
+compress=true
+delimiter=0
