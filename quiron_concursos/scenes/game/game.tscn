@@ -1,25 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://cgecbmcq1yx24"]
+[gd_scene load_steps=3 format=3 uid="uid://b7hl3hfnnx6sn"]
 
-[ext_resource type="Script" uid="uid://c22tjtuseb10o" path="res://scenes/game/game.gd" id="1_sul5r"]
+[ext_resource type="Script" uid="uid://uagos0okwiog" path="res://scenes/game/game.gd" id="1_sul5r"]
+[ext_resource type="PackedScene" uid="uid://dh7ltgptd52rk" path="res://maps/fast_lane/fast_lane.tscn" id="2_7h61r"]
 
 [node name="Game" type="Node"]
 script = ExtResource("1_sul5r")
 
-[node name="Label" type="Label" parent="."]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -49.0
-offset_top = -11.5
-offset_right = 49.0
-offset_bottom = 11.5
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 10
-theme_override_constants/shadow_outline_size = 10
-theme_override_font_sizes/font_size = 100
-text = "Hello, world!"
+[node name="FastLane" parent="." instance=ExtResource("2_7h61r")]

@@ -1,0 +1,52 @@
+[gd_scene load_steps=17 format=3 uid="uid://ch2swpvr1pa0l"]
+
+[ext_resource type="PackedScene" uid="uid://b6tofvll6acsr" path="res://maps/fast_lane/models/Street_3Way.glb" id="8_a874b"]
+[ext_resource type="PackedScene" uid="uid://d28238k2v8o0s" path="res://maps/fast_lane/models/Street_3Way_2.glb" id="9_pwivq"]
+[ext_resource type="PackedScene" uid="uid://bcttjrgdrp1g6" path="res://maps/fast_lane/models/Street_4Way.glb" id="10_nisof"]
+[ext_resource type="PackedScene" uid="uid://bvdbg220wx4ll" path="res://maps/fast_lane/models/Street_4Way_2.glb" id="11_60py7"]
+[ext_resource type="PackedScene" uid="uid://c4ea3ji3kekwb" path="res://maps/fast_lane/models/Street_Bridge.glb" id="12_d8kju"]
+[ext_resource type="PackedScene" uid="uid://r4rj61ku3isp" path="res://maps/fast_lane/models/Street_Bridge_Ramp.glb" id="13_vi106"]
+[ext_resource type="PackedScene" uid="uid://ctwpcyj0iws3r" path="res://maps/fast_lane/models/Street_Bridge_Underpass.glb" id="14_s03y0"]
+[ext_resource type="PackedScene" uid="uid://5d10er0x86ek" path="res://maps/fast_lane/models/Street_Bridge_Water.glb" id="15_f1jaw"]
+[ext_resource type="PackedScene" uid="uid://c1buqaacixqic" path="res://maps/fast_lane/models/Street_Bridge_WaterRamp.glb" id="16_mailf"]
+[ext_resource type="PackedScene" uid="uid://dh2dqa8pqbqbn" path="res://maps/fast_lane/models/Street_Curve.glb" id="17_66rbb"]
+[ext_resource type="PackedScene" uid="uid://dmwvf2d61cm0h" path="res://maps/fast_lane/models/Street_Deadend.glb" id="18_cachb"]
+[ext_resource type="PackedScene" uid="uid://cjs0yso1gyvjr" path="res://maps/fast_lane/models/Street_Elevated.glb" id="19_43s3w"]
+[ext_resource type="PackedScene" uid="uid://biej045yxbgo0" path="res://maps/fast_lane/models/Street_Elevated_Ramp.glb" id="20_gk8y2"]
+[ext_resource type="PackedScene" uid="uid://bgatmlmwkceud" path="res://maps/fast_lane/models/Street_Empty.glb" id="21_cfyq4"]
+[ext_resource type="PackedScene" uid="uid://cimj80pac7ly5" path="res://maps/fast_lane/models/Street_Empty_Water.glb" id="22_8fc71"]
+[ext_resource type="PackedScene" uid="uid://bix44mhxplta0" path="res://maps/fast_lane/models/Street_Straight.glb" id="23_p2ar0"]
+
+[node name="FastLaneStreet" type="Node3D"]
+
+[node name="Street_3Way2" parent="." instance=ExtResource("8_a874b")]
+
+[node name="Street_3Way_22" parent="." instance=ExtResource("9_pwivq")]
+
+[node name="Street_4Way2" parent="." instance=ExtResource("10_nisof")]
+
+[node name="Street_4Way_22" parent="." instance=ExtResource("11_60py7")]
+
+[node name="Street_Bridge2" parent="." instance=ExtResource("12_d8kju")]
+
+[node name="Street_Bridge_Ramp2" parent="." instance=ExtResource("13_vi106")]
+
+[node name="Street_Bridge_Underpass2" parent="." instance=ExtResource("14_s03y0")]
+
+[node name="Street_Bridge_Water2" parent="." instance=ExtResource("15_f1jaw")]
+
+[node name="Street_Bridge_WaterRamp" parent="." instance=ExtResource("16_mailf")]
+
+[node name="Street_Curve2" parent="." instance=ExtResource("17_66rbb")]
+
+[node name="Street_Deadend2" parent="." instance=ExtResource("18_cachb")]
+
+[node name="Street_Elevated2" parent="." instance=ExtResource("19_43s3w")]
+
+[node name="Street_Elevated_Ramp2" parent="." instance=ExtResource("20_gk8y2")]
+
+[node name="Street_Empty2" parent="." instance=ExtResource("21_cfyq4")]
+
+[node name="Street_Empty_Water" parent="." instance=ExtResource("22_8fc71")]
+
+[node name="Street_Straight2" parent="." instance=ExtResource("23_p2ar0")]
