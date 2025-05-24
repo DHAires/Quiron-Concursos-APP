@@ -1,7 +1,8 @@
-[gd_scene load_steps=6 format=3 uid="uid://dh7ltgptd52rk"]
+[gd_scene load_steps=8 format=3 uid="uid://dh7ltgptd52rk"]
 
 [ext_resource type="MeshLibrary" uid="uid://bg4m3hx7ln2d0" path="res://maps/fast_lane/meshlibrary/fast_lane_decoration.tres" id="1_72dlk"]
 [ext_resource type="MeshLibrary" uid="uid://3gerrex01n2u" path="res://maps/fast_lane/meshlibrary/fast_lane_street.tres" id="1_xk88e"]
+[ext_resource type="PackedScene" uid="uid://bfkqsygq8n402" path="res://entities/actors/player/player.tscn" id="3_iappb"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_72dlk"]
 sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
@@ -15,6 +16,9 @@ background_mode = 2
 sky = SubResource("Sky_iappb")
 tonemap_mode = 2
 glow_enabled = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iappb"]
+size = Vector3(5.70557, 1, 11.9619)
 
 [node name="FastLane" type="Node3D"]
 
@@ -47,5 +51,11 @@ data = {
 "cells": PackedInt32Array(65534, 0, 1441795, 65533, 65527, 1441795, 65534, 65519, 1441795, 65533, 65514, 1441795, 65534, 65508, 1441795, 65533, 65500, 1441797, 65534, 65485, 1441796, 65533, 65473, 1441797, 65534, 65458, 1441795, 65533, 65445, 1441796, 65534, 65443, 1441797, 65521, 65444, 1441795, 65483, 65443, 1441797, 65466, 65440, 1441797, 65465, 65424, 1441796, 65466, 65402, 1441796, 65465, 65383, 1441796, 65482, 65384, 1441795, 65495, 65383, 1441797, 8, 65383, 1441795, 7, 65400, 1441795, 8, 65424, 1441795, 8, 65448, 1441795, 7, 65462, 1441795, 8, 65478, 1441795, 7, 65492, 1441795, 8, 65508, 1441795, 7, 65523, 1441795, 8, 65535, 1441795, 6, 5, 1441795, 8, 6, 1441795, 1, 6, 1441796)
 }
 
-[node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(0.241476, 0.346548, -0.906418, 0.0818081, 0.923465, 0.37486, 0.966952, -0.164672, 0.194644, -4.04404, 0.711808, 5.46272)
+[node name="Player" parent="." instance=ExtResource("3_iappb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.91781, 0.104939, 0.354655)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.35278, 0, -0.763184)
+shape = SubResource("BoxShape3D_iappb")

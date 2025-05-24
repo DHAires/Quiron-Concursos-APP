@@ -7,3 +7,16 @@
 script = ExtResource("1_sul5r")
 
 [node name="FastLane" parent="." instance=ExtResource("2_7h61r")]
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="FPSLabel" type="Label" parent="HUD"]
+unique_name_in_owner = true
+offset_right = 198.0
+offset_bottom = 69.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 50
+text = "FPS: 999"
