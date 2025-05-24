@@ -17542,6 +17542,7 @@ script = ExtResource("1_oyoe2")
 script = ExtResource("2_de8g0")
 
 [node name="Mesh" type="Node3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
 
 [node name="Rig" type="Node3D" parent="Mesh"]
 
@@ -17932,8 +17933,5 @@ autoplay = "Idle"
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_ehwgt")
-
-[node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 0.965477, 0.260488, 0, -0.260488, 0.965477, 0, 1.46753, 1.56587)
 
 [connection signal="swipe_horizontal_up" from="SwipeDetection" to="." method="_on_swipe_detection_swipe_horizontal_up"]

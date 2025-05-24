@@ -1,5 +1,8 @@
 class_name Player extends CharacterBody3D
 
+@export_group("Nodes")
+@export var _path_follow: PathFollow3D
+
 @onready var _animation_player: AnimationPlayer = %AnimationPlayer
 
 enum State {
@@ -9,7 +12,7 @@ enum State {
 
 var _state: Player.State
 
-var _speed: float = 5.0
+var _speed: float = 10.0
 var _jump_velocity: float = 4.5
 
 func _ready() -> void:
@@ -50,8 +53,7 @@ func _jump() -> void:
 		velocity.y = _jump_velocity
 
 func _move(delta: float) -> void:
-	# velocity.x = _speed * delta
-	velocity.z = _speed * delta
+	_path_follow.progress += _speed * delta
 
 func _on_swipe_detection_swipe_horizontal_up() -> void:
 	_jump()
