@@ -21,7 +21,7 @@ func _process(_delta: float) -> void:
 	_show_fps()
 
 func _start_race() -> void:
-	_player.change_state(Player.State.RUN)
+	_player.change_state(Player.State.SPRINT)
 
 func _show_fps() -> void:
 	_fps_label.text = "FPS: %d" % Engine.get_frames_per_second()
@@ -29,6 +29,7 @@ func _show_fps() -> void:
 func _on_start_race_area_body_entered(player: Player) -> void:
 	if player.get_tier() + 1 < _tiers.size():
 		var new_tier: int = player.get_tier() + 1
+		
 		player.set_tier(new_tier, _tiers[new_tier])
 		
 		if new_tier > 0:
