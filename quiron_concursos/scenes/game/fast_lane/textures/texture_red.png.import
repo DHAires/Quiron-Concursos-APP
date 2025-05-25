@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b6qg2quhrlvfk"
-path.s3tc="res://.godot/imported/texture_red.png-25aec40af01bee03044f7019d8f787d1.s3tc.ctex"
+path.s3tc="res://.godot/imported/texture_red.png-0288172cc7446eb97f36cf93223ba818.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://maps/fast_lane/textures/texture_red.png"
-dest_files=["res://.godot/imported/texture_red.png-25aec40af01bee03044f7019d8f787d1.s3tc.ctex"]
+source_file="res://scenes/game/fast_lane/textures/texture_red.png"
+dest_files=["res://.godot/imported/texture_red.png-0288172cc7446eb97f36cf93223ba818.s3tc.ctex"]
 
 [params]
 

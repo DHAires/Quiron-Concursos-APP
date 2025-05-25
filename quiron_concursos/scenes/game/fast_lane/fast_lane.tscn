@@ -1,0 +1,73 @@
+[gd_scene load_steps=10 format=3 uid="uid://brwx4r1b1in5b"]
+
+[ext_resource type="PackedScene" uid="uid://b7hl3hfnnx6sn" path="res://scenes/game/game.tscn" id="1_ydltb"]
+[ext_resource type="Texture2D" uid="uid://b6qg2quhrlvfk" path="res://scenes/game/fast_lane/textures/texture_red.png" id="2_iv5b6"]
+[ext_resource type="Texture2D" uid="uid://netj7mx1b7xv" path="res://scenes/game/fast_lane/textures/texture_green.png" id="3_ncn8k"]
+[ext_resource type="PackedScene" uid="uid://bfkqsygq8n402" path="res://entities/actors/player/player.tscn" id="4_ncn8k"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s354y"]
+albedo_texture = ExtResource("2_iv5b6")
+uv1_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sb8gm"]
+albedo_texture = ExtResource("3_ncn8k")
+uv1_triplanar = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0rern"]
+albedo_texture = ExtResource("3_ncn8k")
+uv1_triplanar = true
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ncn8k"]
+size = Vector3(10, 5, 1)
+
+[sub_resource type="Curve3D" id="Curve3D_iv5b6"]
+closed = true
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -45.1184, 0, 0.0219226, 0.00753403, 0, 3.49489, -0.00753403, 0, -3.49489, -45.1463, 0, -39.9794, -2.20215, 0, 0.0150566, 2.20215, 0, -0.0150566, -40.1385, 0, -45.1681, 0, 0, 0, 0, 0, 0, -0.0569861, 0, -45.1305, -2.56653, 0, 0.0472984, 2.56653, 0, -0.0472984, 40.046, 0, -45.3146, 0.0447884, 0, -3.32196, -0.0447884, 0, 3.32196, 45.2444, 0, -39.9042, 0, 0, 0, 0, 0, 0, 44.8805, 0, -0.0748461, 0.021389, 0, -2.90984, -0.021389, 0, 2.90984, 44.7992, 0, 39.8322, 2.84184, 0, -0.0400925, -2.84184, 0, 0.0400925, 39.9011, 0, 45.0375, 0, 0, 0, 0, 0, 0, -0.0675838, 0, 45.184, 2.55392, 0, -0.0269928, -2.55392, 0, 0.0269928, -40.1398, 0, 45.4404, 0.0118866, 0, 3.04321, -0.0118866, 0, -3.04321, -45.2143, 0, 40.0454),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 12
+
+[node name="FastLane" instance=ExtResource("1_ydltb")]
+_tiers = Array[String](["$_STUDENT", "$_TRAINEE", "$_EMPLOYEE"])
+
+[node name="Race" type="CSGBox3D" parent="Terrain" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+use_collision = true
+collision_mask = 0
+size = Vector3(100, 1, 100)
+material = SubResource("StandardMaterial3D_s354y")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Terrain/Race" index="0"]
+operation = 2
+size = Vector3(80, 1, 80)
+
+[node name="StartRace" type="CSGBox3D" parent="Terrain" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 2.5, 0)
+size = Vector3(10, 5, 1)
+material = SubResource("StandardMaterial3D_sb8gm")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Terrain/StartRace" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+operation = 2
+size = Vector3(8, 4, 1)
+material = SubResource("StandardMaterial3D_0rern")
+
+[node name="StartRaceArea" parent="." index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 2.5, 0)
+
+[node name="CollisionShape3D" parent="StartRaceArea" index="0"]
+shape = SubResource("BoxShape3D_ncn8k")
+
+[node name="Path3D" type="Path3D" parent="." index="6"]
+curve = SubResource("Curve3D_iv5b6")
+
+[node name="PathFollow3D" type="PathFollow3D" parent="Path3D" index="0"]
+transform = Transform3D(0.999987, 0, -0.00276644, 0, 1, 0, 0.00276644, 0, 0.999987, -45.1483, 0, 10.5979)
+progress = 341.957
+
+[node name="Player" parent="Path3D/PathFollow3D" index="0" node_paths=PackedStringArray("_path_follow") instance=ExtResource("4_ncn8k")]
+_path_follow = NodePath("..")
+
+[node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D/Player" index="4"]
+transform = Transform3D(1.00001, -0.000917168, -0.000153989, 0.00091716, 0.945167, 0.326587, -0.00015399, -0.32659, 0.945176, 0.00691986, 2.23894, 2.4611)
