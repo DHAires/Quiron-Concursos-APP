@@ -2,3 +2,10 @@
 $_PLAY,Play,Jogar,Jugar
 $_EXIT,Exit,Sair,Salir
 $_LOADING,Loading,Carregando,Cargando
+$_TIER_UP,"Congratulations, you have increased your level!
+Be careful, the level is now more difficult!","Parabéns, você aumentou seu nível!
+Cuidado, o nível agora é mais dificil!","¡Felicidades! Has subido de nivel.
+¡Cuidado, el nivel ahora es más difícil!"
+$_STUDENT,Student,Estudante,Alumno
+$_TRAINEE,Trainee,Estagiário,Aprendiz
+$_EMPLOYEE,Employee,Funcionário,Empleado

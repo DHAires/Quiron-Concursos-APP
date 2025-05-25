@@ -3,6 +3,7 @@ class_name Player extends CharacterBody3D
 @export_group("Nodes")
 @export var _path_follow: PathFollow3D
 
+@onready var _tier_label: Label = %TierLabel
 @onready var _animation_player: AnimationPlayer = %AnimationPlayer
 
 enum State {
@@ -14,6 +15,8 @@ var _state: Player.State
 
 var _speed: float = 10.0
 var _jump_velocity: float = 4.5
+
+var _tier: int = -1
 
 func _ready() -> void:
 	change_state(Player.State.RUN)
@@ -28,6 +31,13 @@ func _physics_process(delta: float) -> void:
 			_run_state(delta)
 	
 	move_and_slide()
+
+func get_tier() -> int:
+	return _tier
+
+func set_tier(new_tier: int, tier_name: String) -> void:
+	_tier = new_tier
+	_tier_label.text = tier_name
 
 func change_state(new_state: Player.State) -> void:
 	match new_state:
