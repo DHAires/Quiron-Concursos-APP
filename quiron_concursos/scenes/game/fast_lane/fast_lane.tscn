@@ -63,10 +63,11 @@ shape = SubResource("BoxShape3D_ncn8k")
 curve = SubResource("Curve3D_iv5b6")
 
 [node name="PathFollow3D" type="PathFollow3D" parent="Path3D" index="0"]
-transform = Transform3D(0.999987, 0, -0.00276644, 0, 1, 0, 0.00276644, 0, 0.999987, -45.1483, 0, 10.5979)
+transform = Transform3D(0.999987, 0, -0.00276644, 0, 1, 0, 0.00276644, 0, 0.999987, -45.1483, 0, 10.5983)
 progress = 341.957
 
 [node name="Player" parent="Path3D/PathFollow3D" index="0" node_paths=PackedStringArray("_path_follow") instance=ExtResource("4_ncn8k")]
+unique_name_in_owner = true
 _path_follow = NodePath("..")
 
 [node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D/Player" index="4"]

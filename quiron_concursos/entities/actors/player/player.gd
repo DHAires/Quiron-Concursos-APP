@@ -26,7 +26,7 @@ var _jump_velocity: float = 6
 var _tier: int = -1
 
 func _ready() -> void:
-	change_state(Player.State.RUN)
+	change_state(Player.State.IDLE)
 
 func _physics_process(delta: float) -> void:
 	_apply_gravity(delta)

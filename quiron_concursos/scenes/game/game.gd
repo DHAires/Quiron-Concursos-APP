@@ -10,13 +10,18 @@ extends Node
 @onready var _old_tier_label: Label = %OldTierLabel
 @onready var _new_tier_label: Label = %NewTierLabel
 
+@onready var _player: Player = %Player
+
 func _ready() -> void:
-	$Path3D/PathFollow3D/Player.set_tier(-1, _tiers[0])
+	_player.set_tier(-1, _tiers[0])
 	
 	TransitionScreen.fade_out()
 
 func _process(_delta: float) -> void:
 	_show_fps()
+
+func _start_race() -> void:
+	_player.change_state(Player.State.RUN)
 
 func _show_fps() -> void:
 	_fps_label.text = "FPS: %d" % Engine.get_frames_per_second()
@@ -31,3 +36,5 @@ func _on_start_race_area_body_entered(player: Player) -> void:
 			_new_tier_label.text = _tiers[new_tier]
 			
 			_animation_player.play("tier_up")
+	elif player.get_tier() > 0:
+		player.change_state(Player.State.DANCE)
