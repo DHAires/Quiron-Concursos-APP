@@ -1,12 +1,13 @@
 extends Node2D
 
 signal swipe_horizontal_up
+signal swipe_horizontal_down
 
 var _length: int = 50
 var _start_position: Vector2 = Vector2.ZERO
 var _current_position: Vector2 = Vector2.ZERO
 var _swiping: bool = false
-var _threshold: int = 10
+var _threshold: int = 30
 
 func _process(_delta: float) -> void:
 	_swipe_detection()
@@ -23,8 +24,11 @@ func _swipe_detection() -> void:
 			
 			if _start_position.distance_to(_current_position) >= _length:
 				if abs(_start_position.x - _current_position.x) <= _threshold:
+					_swiping = false
+					
 					if _start_position.y > _current_position.y:
-						_swiping = false
 						swipe_horizontal_up.emit()
+					else:
+						swipe_horizontal_down.emit()
 	else:
 		_swiping = false
