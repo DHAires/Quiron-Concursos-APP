@@ -53,3 +53,4 @@ locale/translations=PackedStringArray("res://localization/quiron_concursos.en.tr
 [rendering]
 
 renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
