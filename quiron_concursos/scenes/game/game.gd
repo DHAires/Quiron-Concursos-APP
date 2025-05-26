@@ -39,3 +39,7 @@ func _on_start_race_area_body_entered(player: Player) -> void:
 			_animation_player.play("tier_up")
 	elif player.get_tier() > 0:
 		player.change_state(Player.State.DANCE)
+		_animation_player.play("congratulations")
+
+func _on_main_menu_button_pressed() -> void:
+	TransitionScreen.fade_in("uid://bv4ms2osfdvna")
