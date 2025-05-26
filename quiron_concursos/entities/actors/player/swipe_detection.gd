@@ -7,7 +7,7 @@ var _length: int = 50
 var _start_position: Vector2 = Vector2.ZERO
 var _current_position: Vector2 = Vector2.ZERO
 var _swiping: bool = false
-var _threshold: int = 30
+var _threshold: int = 50
 
 func _process(_delta: float) -> void:
 	_swipe_detection()

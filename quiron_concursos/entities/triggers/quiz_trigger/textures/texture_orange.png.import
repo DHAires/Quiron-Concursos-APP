@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhu51cygdshy5"
 path.s3tc="res://.godot/imported/texture_orange.png-64350579a452e6aa4f3132630f256f9b.s3tc.ctex"
+path.etc2="res://.godot/imported/texture_orange.png-64350579a452e6aa4f3132630f256f9b.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://entities/triggers/quiz_trigger/textures/texture_orange.png"
-dest_files=["res://.godot/imported/texture_orange.png-64350579a452e6aa4f3132630f256f9b.s3tc.ctex"]
+dest_files=["res://.godot/imported/texture_orange.png-64350579a452e6aa4f3132630f256f9b.s3tc.ctex", "res://.godot/imported/texture_orange.png-64350579a452e6aa4f3132630f256f9b.etc2.ctex"]
 
 [params]
 
