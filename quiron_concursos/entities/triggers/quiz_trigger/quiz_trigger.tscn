@@ -1,0 +1,184 @@
+[gd_scene load_steps=9 format=3 uid="uid://b7dpci6mi2wof"]
+
+[ext_resource type="Script" uid="uid://cg774qwy43twc" path="res://entities/triggers/quiz_trigger/quiz_trigger.gd" id="1_navmx"]
+[ext_resource type="Texture2D" uid="uid://dhu51cygdshy5" path="res://entities/triggers/quiz_trigger/textures/texture_orange.png" id="1_opukq"]
+
+[sub_resource type="Animation" id="Animation_navmx"]
+resource_name = "idle"
+length = 10.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MeshInstance3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, -1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MeshInstance3D:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 3.14159, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_pxkyv"]
+length = 0.001
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MeshInstance3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MeshInstance3D:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pxkyv"]
+_data = {
+&"RESET": SubResource("Animation_pxkyv"),
+&"idle": SubResource("Animation_navmx")
+}
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_navmx"]
+height = 4.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_opukq"]
+albedo_texture = ExtResource("1_opukq")
+
+[sub_resource type="SphereMesh" id="SphereMesh_opukq"]
+material = SubResource("StandardMaterial3D_opukq")
+
+[node name="QuizTrigger" type="Area3D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_navmx")
+
+[node name="Timer" type="Timer" parent="."]
+unique_name_in_owner = true
+one_shot = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_pxkyv")
+}
+autoplay = "idle"
+speed_scale = 3.0
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="QuestionBackground" type="ColorRect" parent="HUD"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.392157)
+
+[node name="QuestionContainer" type="VBoxContainer" parent="HUD/QuestionBackground"]
+custom_minimum_size = Vector2(500, 100)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -400.0
+offset_right = 500.0
+offset_bottom = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 50
+
+[node name="QuestionTitleLabel" type="Label" parent="HUD/QuestionBackground/QuestionContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1000, 500)
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 50
+text = "Title"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="ButtonContainer" type="VBoxContainer" parent="HUD/QuestionBackground/QuestionContainer"]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="TimerLabel" type="Label" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 50
+text = "Tempo: 30"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Option01Button" type="Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 50
+text = "Option 01"
+
+[node name="Option02Button" type="Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 50
+text = "Option 02"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_navmx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("SphereMesh_opukq")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="pressed" from="HUD/QuestionBackground/QuestionContainer/ButtonContainer/Option01Button" to="." method="_on_option_01_button_pressed"]
+[connection signal="pressed" from="HUD/QuestionBackground/QuestionContainer/ButtonContainer/Option02Button" to="." method="_on_option_02_button_pressed"]
