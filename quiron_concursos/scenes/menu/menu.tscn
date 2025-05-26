@@ -42,6 +42,7 @@ layout_mode = 2
 theme_override_constants/separation = 50
 
 [node name="PlayButton" type="Button" parent="MainMenu/Container/ButtonsContainer"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 focus_mode = 0
@@ -51,6 +52,7 @@ theme_override_font_sizes/font_size = 50
 text = "$_PLAY"
 
 [node name="ExitButton" type="Button" parent="MainMenu/Container/ButtonsContainer"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 2
 focus_mode = 0

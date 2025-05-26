@@ -10,6 +10,8 @@ extends Node
 @onready var _old_tier_label: Label = %OldTierLabel
 @onready var _new_tier_label: Label = %NewTierLabel
 
+@onready var _main_menu_button: Button = %MainMenuButton
+
 @onready var _player: Player = %Player
 
 func _ready() -> void:
@@ -42,4 +44,5 @@ func _on_start_race_area_body_entered(player: Player) -> void:
 		_animation_player.play("congratulations")
 
 func _on_main_menu_button_pressed() -> void:
+	_main_menu_button.disabled = true
 	TransitionScreen.fade_in("uid://bv4ms2osfdvna")
