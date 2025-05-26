@@ -1,6 +1,8 @@
-[gd_scene load_steps=7 format=3 uid="uid://b7hl3hfnnx6sn"]
+[gd_scene load_steps=8 format=3 uid="uid://b7hl3hfnnx6sn"]
 
 [ext_resource type="Script" uid="uid://uagos0okwiog" path="res://scenes/game/game.gd" id="1_sul5r"]
+
+[sub_resource type="Environment" id="Environment_sul5r"]
 
 [sub_resource type="Animation" id="Animation_sbwsb"]
 length = 0.001
@@ -212,6 +214,12 @@ _data = {
 
 [node name="Game" type="Node"]
 script = ExtResource("1_sul5r")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_sul5r")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866023, -0.433016, 0.250001, 0, 0.499998, 0.866027, -0.500003, 0.749999, -0.43301, 0, 0, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 unique_name_in_owner = true
