@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://netj7mx1b7xv"
-path.s3tc="res://.godot/imported/texture_green.png-9f0fa5280d69b1b3de489fe618541228.s3tc.ctex"
-path.etc2="res://.godot/imported/texture_green.png-9f0fa5280d69b1b3de489fe618541228.etc2.ctex"
+path.s3tc="res://.godot/imported/texture_green.png-127801d57473dfc6390b58a07a7760ba.s3tc.ctex"
+path.etc2="res://.godot/imported/texture_green.png-127801d57473dfc6390b58a07a7760ba.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://scenes/game/fast_lane/textures/texture_green.png"
-dest_files=["res://.godot/imported/texture_green.png-9f0fa5280d69b1b3de489fe618541228.s3tc.ctex", "res://.godot/imported/texture_green.png-9f0fa5280d69b1b3de489fe618541228.etc2.ctex"]
+source_file="res://scenes/game/textures/texture_green.png"
+dest_files=["res://.godot/imported/texture_green.png-127801d57473dfc6390b58a07a7760ba.s3tc.ctex", "res://.godot/imported/texture_green.png-127801d57473dfc6390b58a07a7760ba.etc2.ctex"]
 
 [params]
 
