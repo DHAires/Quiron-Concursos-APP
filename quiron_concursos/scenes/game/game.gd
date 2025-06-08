@@ -1,4 +1,4 @@
-extends Node
+class_name Game extends Node
 
 @export_group("Info")
 @export var _tiers: Array[String]
@@ -22,13 +22,7 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	_show_fps()
 
-func _start_race() -> void:
-	_player.change_state(Player.State.SPRINT)
-
-func _show_fps() -> void:
-	_fps_label.text = "FPS: %d" % Engine.get_frames_per_second()
-
-func _on_start_race_area_body_entered(player: Player) -> void:
+func on_terrain_check_race_body_entered(player: Player) -> void:
 	if player.get_tier() + 1 < _tiers.size():
 		var new_tier: int = player.get_tier() + 1
 		
@@ -42,6 +36,12 @@ func _on_start_race_area_body_entered(player: Player) -> void:
 	elif player.get_tier() > 0:
 		player.change_state(Player.State.DANCE)
 		_animation_player.play("congratulations")
+
+func _start_race() -> void:
+	_player.change_state(Player.State.SPRINT)
+
+func _show_fps() -> void:
+	_fps_label.text = "FPS: %d" % Engine.get_frames_per_second()
 
 func _on_main_menu_button_pressed() -> void:
 	_main_menu_button.disabled = true

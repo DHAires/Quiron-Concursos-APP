@@ -1,13 +1,15 @@
-[gd_scene load_steps=18 format=3 uid="uid://b7hl3hfnnx6sn"]
+[gd_scene load_steps=14 format=3 uid="uid://b7hl3hfnnx6sn"]
 
 [ext_resource type="Script" uid="uid://uagos0okwiog" path="res://scenes/game/game.gd" id="1_sul5r"]
-[ext_resource type="Texture2D" uid="uid://b6qg2quhrlvfk" path="res://scenes/game/textures/texture_red.png" id="2_0sr1o"]
-[ext_resource type="Texture2D" uid="uid://netj7mx1b7xv" path="res://scenes/game/textures/texture_green.png" id="3_kelw5"]
-[ext_resource type="PackedScene" uid="uid://b8sf2gy2ada4g" path="res://entities/obstacles/wall/wall.tscn" id="4_kelw5"]
-[ext_resource type="PackedScene" uid="uid://b7dpci6mi2wof" path="res://entities/triggers/quiz_trigger/quiz_trigger.tscn" id="5_lfrn8"]
+[ext_resource type="PackedScene" uid="uid://c4v65h7gpa8gb" path="res://entities/terrains/terrain_quiz.tscn" id="2_5i0tg"]
+[ext_resource type="PackedScene" uid="uid://2cr686p6nvqw" path="res://entities/terrains/terrain_check_race.tscn" id="3_87uf6"]
+[ext_resource type="PackedScene" uid="uid://28ehvkwppwwr" path="res://entities/terrains/terrain_wall_down.tscn" id="3_bdhmt"]
+[ext_resource type="PackedScene" uid="uid://ty11s824yme1" path="res://entities/terrains/terrain_wall_up.tscn" id="4_87uf6"]
+[ext_resource type="Script" uid="uid://dfnf7sfnyjxut" path="res://scenes/game/terrain.gd" id="5_bdhmt"]
 [ext_resource type="PackedScene" uid="uid://bfkqsygq8n402" path="res://entities/actors/player/player.tscn" id="6_5i0tg"]
 
 [sub_resource type="Environment" id="Environment_sul5r"]
+volumetric_fog_density = 0.0
 
 [sub_resource type="Animation" id="Animation_sbwsb"]
 length = 0.001
@@ -217,29 +219,6 @@ _data = {
 &"tier_up": SubResource("Animation_8mve1")
 }
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lfrn8"]
-albedo_texture = ExtResource("2_0sr1o")
-uv1_triplanar = true
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5i0tg"]
-albedo_texture = ExtResource("3_kelw5")
-uv1_triplanar = true
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bdhmt"]
-albedo_texture = ExtResource("3_kelw5")
-uv1_triplanar = true
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_5i0tg"]
-size = Vector3(8, 4, 1)
-
-[sub_resource type="Curve3D" id="Curve3D_bdhmt"]
-closed = true
-_data = {
-"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -45.1184, 0, 0.0219226, 0.00753403, 0, 3.49489, -0.00753403, 0, -3.49489, -45.1463, 0, -39.9794, -2.20215, 0, 0.0150566, 2.20215, 0, -0.0150566, -40.1385, 0, -45.1681, 0, 0, 0, 0, 0, 0, -0.0569861, 0, -45.1305, -2.56653, 0, 0.0472984, 2.56653, 0, -0.0472984, 40.046, 0, -45.3146, 0.0447884, 0, -3.32196, -0.0447884, 0, 3.32196, 45.2444, 0, -39.9042, 0, 0, 0, 0, 0, 0, 44.8805, 0, -0.0748461, 0.021389, 0, -2.90984, -0.021389, 0, 2.90984, 44.7992, 0, 39.8322, 2.84184, 0, -0.0400925, -2.84184, 0, 0.0400925, 39.9011, 0, 45.0375, 0, 0, 0, 0, 0, 0, -0.0675838, 0, 45.184, 2.55392, 0, -0.0269928, -2.55392, 0, 0.0269928, -40.1398, 0, 45.4404, 0.0118866, 0, 3.04321, -0.0118866, 0, -3.04321, -45.2143, 0, 40.0454),
-"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
-}
-point_count = 12
-
 [node name="Game" type="Node"]
 script = ExtResource("1_sul5r")
 _tiers = Array[String](["Estudante", "Estagíário", "Profissional"])
@@ -413,81 +392,14 @@ theme_override_font_sizes/font_size = 50
 text = "Menu Principal"
 
 [node name="Terrain" type="Node3D" parent="."]
+script = ExtResource("5_bdhmt")
+_terrains = Array[PackedScene]([ExtResource("3_87uf6"), ExtResource("2_5i0tg"), ExtResource("3_bdhmt"), ExtResource("4_87uf6")])
 
-[node name="Race" type="CSGBox3D" parent="Terrain"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
-use_collision = true
-collision_mask = 0
-size = Vector3(100, 1, 100)
-material = SubResource("StandardMaterial3D_lfrn8")
-
-[node name="CSGBox3D" type="CSGBox3D" parent="Terrain/Race"]
-operation = 2
-size = Vector3(80, 1, 80)
-
-[node name="StartRace" type="CSGBox3D" parent="Terrain"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 2.5, 0)
-size = Vector3(10, 5, 1)
-material = SubResource("StandardMaterial3D_5i0tg")
-
-[node name="CSGBox3D" type="CSGBox3D" parent="Terrain/StartRace"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
-operation = 2
-size = Vector3(8, 4, 1)
-material = SubResource("StandardMaterial3D_bdhmt")
-
-[node name="Obstacles" type="Node3D" parent="."]
-
-[node name="Wall" parent="Obstacles" instance=ExtResource("4_kelw5")]
-transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -20, 0, -45)
-
-[node name="Wall2" parent="Obstacles" instance=ExtResource("4_kelw5")]
-transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 20, 1, -45)
-
-[node name="Wall3" parent="Obstacles" instance=ExtResource("4_kelw5")]
-transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 20, 1, 45)
-
-[node name="Wall4" parent="Obstacles" instance=ExtResource("4_kelw5")]
-transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -20, 0, 45)
-
-[node name="Wall5" parent="Obstacles" instance=ExtResource("4_kelw5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 1, -20)
-
-[node name="Wall6" parent="Obstacles" instance=ExtResource("4_kelw5")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 0, 20)
-
-[node name="TriggersContainer" type="Node3D" parent="."]
-
-[node name="QuizTrigger" parent="TriggersContainer" instance=ExtResource("5_lfrn8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -45)
-
-[node name="QuizTrigger2" parent="TriggersContainer" instance=ExtResource("5_lfrn8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 1.5, 0)
-
-[node name="QuizTrigger3" parent="TriggersContainer" instance=ExtResource("5_lfrn8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 45)
-
-[node name="StartRaceArea" type="Area3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45, 2, 0)
-collision_layer = 0
-collision_mask = 2
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StartRaceArea"]
-shape = SubResource("BoxShape3D_5i0tg")
-
-[node name="Path3D" type="Path3D" parent="."]
-curve = SubResource("Curve3D_bdhmt")
-
-[node name="PathFollow3D" type="PathFollow3D" parent="Path3D"]
-transform = Transform3D(0.999987, 0, -0.00276644, 0, 1, 0, 0.00276644, 0, 0.999987, -45.1483, 0, 10.5983)
-progress = 341.957
-
-[node name="Player" parent="Path3D/PathFollow3D" node_paths=PackedStringArray("_path_follow") instance=ExtResource("6_5i0tg")]
+[node name="Player" parent="." instance=ExtResource("6_5i0tg")]
 unique_name_in_owner = true
-_path_follow = NodePath("..")
+transform = Transform3D(0.999987, 0, -0.00276644, 0, 1, 0, 0.00276644, 0, 0.999987, 0, 0, 0)
 
-[node name="Camera3D" type="Camera3D" parent="Path3D/PathFollow3D/Player"]
-transform = Transform3D(1.00001, -0.000917168, -0.000153989, 0.00091716, 0.945167, 0.326587, -0.00015399, -0.32659, 0.945176, 0.00691986, 2.23894, 2.4611)
+[node name="Camera3D" type="Camera3D" parent="Player"]
+transform = Transform3D(-1.00001, 0.00174536, -8.26107e-08, 0.00164926, 0.944949, 0.327221, 0.000571196, 0.327218, -0.944957, 0.007, 2.239, -2.461)
 
 [connection signal="pressed" from="HUD/BackgroundCongratulations/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
-[connection signal="body_entered" from="StartRaceArea" to="." method="_on_start_race_area_body_entered"]
