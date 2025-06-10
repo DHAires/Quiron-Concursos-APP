@@ -8,7 +8,7 @@ extends Node3D
 var _terrain_amount: int = 10
 var _terrain_generated: int = 0
 
-var _offset: int = 29
+var _offset: int = 30
 
 func _ready() -> void:
 	for i: int in _terrain_amount:
@@ -18,7 +18,7 @@ func _physics_process(delta: float) -> void:
 	for terrain: Node3D in get_children():
 		terrain.position.z -= _player.get_speed() * delta
 		
-		if terrain.position.z < -15:
+		if terrain.position.z < -30:
 			_spwan_terrain((_terrain_amount - 1) * _offset)
 			terrain.queue_free()
 
@@ -33,7 +33,7 @@ func _spwan_terrain(offset: float) -> void:
 		check_race_area.body_entered.connect(func(player: Player) -> void:
 			get_parent().on_terrain_check_race_body_entered(player)
 		)
-	elif _terrain_generated % 2 == 1:
+	elif _terrain_generated % 2 == 0:
 		new_terrain = _terrains[1].instantiate()
 	else:
 		new_terrain = _terrains[randi_range(2, 3)].instantiate()

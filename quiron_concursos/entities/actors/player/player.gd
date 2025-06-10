@@ -15,8 +15,8 @@ enum State {
 var _state: Player.State
 
 var _speed: float = 0.0
-var _speed_normal: float = 10.0
-var _speed_sprint: float = 15.0
+var _speed_normal: float = 5.0
+var _speed_sprint: float = 8.0
 
 var _jump_velocity: float = 6
 

@@ -1,15 +1,23 @@
-[gd_scene load_steps=14 format=3 uid="uid://b7hl3hfnnx6sn"]
+[gd_scene load_steps=17 format=3 uid="uid://b7hl3hfnnx6sn"]
 
 [ext_resource type="Script" uid="uid://uagos0okwiog" path="res://scenes/game/game.gd" id="1_sul5r"]
-[ext_resource type="PackedScene" uid="uid://c4v65h7gpa8gb" path="res://entities/terrains/terrain_quiz.tscn" id="2_5i0tg"]
-[ext_resource type="PackedScene" uid="uid://2cr686p6nvqw" path="res://entities/terrains/terrain_check_race.tscn" id="3_87uf6"]
-[ext_resource type="PackedScene" uid="uid://28ehvkwppwwr" path="res://entities/terrains/terrain_wall_down.tscn" id="3_bdhmt"]
-[ext_resource type="PackedScene" uid="uid://ty11s824yme1" path="res://entities/terrains/terrain_wall_up.tscn" id="4_87uf6"]
+[ext_resource type="PackedScene" uid="uid://c4v65h7gpa8gb" path="res://entities/terrains/terrain_quiz/terrain_quiz.tscn" id="2_5i0tg"]
+[ext_resource type="Texture2D" uid="uid://dv46nekhf7lk1" path="res://scenes/game/textures/sky.png" id="2_87uf6"]
+[ext_resource type="PackedScene" uid="uid://2cr686p6nvqw" path="res://entities/terrains/terrain_check_race/terrain_check_race.tscn" id="3_87uf6"]
+[ext_resource type="PackedScene" uid="uid://28ehvkwppwwr" path="res://entities/terrains/terrain_wall_down/terrain_wall_down.tscn" id="3_bdhmt"]
+[ext_resource type="PackedScene" uid="uid://ty11s824yme1" path="res://entities/terrains/terrain_wall_up/terrain_wall_up.tscn" id="4_87uf6"]
 [ext_resource type="Script" uid="uid://dfnf7sfnyjxut" path="res://scenes/game/terrain.gd" id="5_bdhmt"]
 [ext_resource type="PackedScene" uid="uid://bfkqsygq8n402" path="res://entities/actors/player/player.tscn" id="6_5i0tg"]
 
-[sub_resource type="Environment" id="Environment_sul5r"]
-volumetric_fog_density = 0.0
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_87uf6"]
+panorama = ExtResource("2_87uf6")
+
+[sub_resource type="Sky" id="Sky_2a8rs"]
+sky_material = SubResource("PanoramaSkyMaterial_87uf6")
+
+[sub_resource type="Environment" id="Environment_bdhmt"]
+background_mode = 2
+sky = SubResource("Sky_2a8rs")
 
 [sub_resource type="Animation" id="Animation_sbwsb"]
 length = 0.001
@@ -224,10 +232,7 @@ script = ExtResource("1_sul5r")
 _tiers = Array[String](["Estudante", "Estagíário", "Profissional"])
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
-environment = SubResource("Environment_sul5r")
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
-transform = Transform3D(-0.866023, -0.433016, 0.250001, 0, 0.499998, 0.866027, -0.500003, 0.749999, -0.43301, 0, 0, 0)
+environment = SubResource("Environment_bdhmt")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 unique_name_in_owner = true

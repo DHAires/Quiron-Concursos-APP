@@ -1,0 +1,82 @@
+[gd_scene load_steps=12 format=3 uid="uid://dcquwsg4jvhsf"]
+
+[ext_resource type="Texture2D" uid="uid://dsqye8xraalpt" path="res://entities/terrains/textures/bricks.png" id="1_17vog"]
+[ext_resource type="Texture2D" uid="uid://c4q8k1olncxs3" path="res://entities/terrains/textures/grass.png" id="2_achxo"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o8mb8"]
+albedo_texture = ExtResource("1_17vog")
+uv1_triplanar = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_o2n1y"]
+material = SubResource("StandardMaterial3D_o8mb8")
+size = Vector2(10, 30)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_6r3ac"]
+data = PackedVector3Array(5, 0, 15, -5, 0, 15, 5, 0, -15, -5, 0, 15, -5, 0, -15, 5, 0, -15)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_knfyq"]
+albedo_texture = ExtResource("2_achxo")
+uv1_triplanar = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_8ut04"]
+material = SubResource("StandardMaterial3D_knfyq")
+size = Vector2(50, 30)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_17vog"]
+albedo_texture = ExtResource("1_17vog")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_17vog"]
+material = SubResource("StandardMaterial3D_17vog")
+size = Vector3(1, 1, 30)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o2n1y"]
+albedo_texture = ExtResource("1_17vog")
+uv1_triplanar = true
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_17vog"]
+material = SubResource("StandardMaterial3D_o2n1y")
+radius = 1.0
+height = 40.0
+
+[node name="Terrain" type="Node3D"]
+
+[node name="Floors" type="Node3D" parent="."]
+
+[node name="Floor" type="MeshInstance3D" parent="Floors"]
+mesh = SubResource("PlaneMesh_o2n1y")
+skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Floors/Floor"]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floors/Floor/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_6r3ac")
+
+[node name="FloorGrassLeft" type="MeshInstance3D" parent="Floors"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 0, 0)
+mesh = SubResource("PlaneMesh_8ut04")
+skeleton = NodePath("../..")
+
+[node name="FloorGrassRight" type="MeshInstance3D" parent="Floors"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, 0)
+mesh = SubResource("PlaneMesh_8ut04")
+skeleton = NodePath("../..")
+
+[node name="Props" type="Node3D" parent="."]
+
+[node name="BrickLeft" type="MeshInstance3D" parent="Props"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 0)
+mesh = SubResource("BoxMesh_17vog")
+
+[node name="BrickRight" type="MeshInstance3D" parent="Props"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
+mesh = SubResource("BoxMesh_17vog")
+
+[node name="WallLeft" type="MeshInstance3D" parent="Props"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -55, 0, 0)
+mesh = SubResource("CapsuleMesh_17vog")
+
+[node name="WallRight" type="MeshInstance3D" parent="Props"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 55, 0, 0)
+mesh = SubResource("CapsuleMesh_17vog")
