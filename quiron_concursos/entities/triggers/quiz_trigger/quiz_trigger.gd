@@ -18,11 +18,6 @@ var _time_remaining: int = 30
 var _player: Player = null
 
 func _ready() -> void:
-	var books: Node3D = %Books
-	var book: MeshInstance3D = books.get_children().pick_random()
-	
-	book.visible = true
-	
 	_questions.push_back(Question.new_question("Qual animal faz 'miau'?", ["Cachorro", "Gato"], 1))
 	_questions.push_back(Question.new_question("O que acontece se você beber água?", ["Nada", "Fica hidratado"], 1))
 	_questions.push_back(Question.new_question("Quantos olhos um ser humano geralmente tem?", ["1", "2"], 1))
