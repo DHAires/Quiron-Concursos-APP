@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bcmra0ej7woh2"
-path.s3tc="res://.godot/imported/Dirt_15-128x128.png-877603095ab64059e68a88e7e80a218c.s3tc.ctex"
-path.etc2="res://.godot/imported/Dirt_15-128x128.png-877603095ab64059e68a88e7e80a218c.etc2.ctex"
+uid="uid://c4q8k1olncxs3"
+path.s3tc="res://.godot/imported/grass.png-44de1b601ed5e0482c9aa195977ab90c.s3tc.ctex"
+path.etc2="res://.godot/imported/grass.png-44de1b601ed5e0482c9aa195977ab90c.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://entities/terrains/textures/Dirt_15-128x128.png"
-dest_files=["res://.godot/imported/Dirt_15-128x128.png-877603095ab64059e68a88e7e80a218c.s3tc.ctex", "res://.godot/imported/Dirt_15-128x128.png-877603095ab64059e68a88e7e80a218c.etc2.ctex"]
+source_file="res://assets/textures/grass.png"
+dest_files=["res://.godot/imported/grass.png-44de1b601ed5e0482c9aa195977ab90c.s3tc.ctex", "res://.godot/imported/grass.png-44de1b601ed5e0482c9aa195977ab90c.etc2.ctex"]
 
 [params]
 

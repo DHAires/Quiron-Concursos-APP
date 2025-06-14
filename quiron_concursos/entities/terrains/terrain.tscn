@@ -1,7 +1,7 @@
 [gd_scene load_steps=12 format=3 uid="uid://dcquwsg4jvhsf"]
 
-[ext_resource type="Texture2D" uid="uid://dsqye8xraalpt" path="res://entities/terrains/textures/bricks.png" id="1_17vog"]
-[ext_resource type="Texture2D" uid="uid://c4q8k1olncxs3" path="res://entities/terrains/textures/grass.png" id="2_achxo"]
+[ext_resource type="Texture2D" uid="uid://dsqye8xraalpt" path="res://assets/textures/bricks.png" id="1_17vog"]
+[ext_resource type="Texture2D" uid="uid://c4q8k1olncxs3" path="res://assets/textures/grass.png" id="2_achxo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o8mb8"]
 albedo_texture = ExtResource("1_17vog")
