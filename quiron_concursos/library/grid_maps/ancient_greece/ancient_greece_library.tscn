@@ -1,0 +1,1135 @@
+[gd_scene load_steps=378 format=3 uid="uid://csyvynsa76qjx"]
+
+[ext_resource type="PackedScene" uid="uid://dp6xlp326srkx" path="res://assets/models/ancient_greece/Achiles.fbx" id="1_0fu7j"]
+[ext_resource type="PackedScene" uid="uid://bpddvyg3cchfv" path="res://assets/models/ancient_greece/Afrodita Without arms.fbx" id="2_tqtdd"]
+[ext_resource type="PackedScene" uid="uid://c3lhq50felysl" path="res://assets/models/ancient_greece/Altar.001.fbx" id="3_7cvq3"]
+[ext_resource type="PackedScene" uid="uid://crvxjj1wp4h3b" path="res://assets/models/ancient_greece/Altar.fbx" id="4_201k1"]
+[ext_resource type="PackedScene" uid="uid://bvjas71w3ya16" path="res://assets/models/ancient_greece/Amphitheatre.fbx" id="5_xqkn5"]
+[ext_resource type="PackedScene" uid="uid://c0hn5gn7d1ahh" path="res://assets/models/ancient_greece/Angel.fbx" id="6_to3ci"]
+[ext_resource type="PackedScene" uid="uid://bi72o2tttv700" path="res://assets/models/ancient_greece/Anvil.fbx" id="7_j4x4w"]
+[ext_resource type="PackedScene" uid="uid://clhfd5v357tld" path="res://assets/models/ancient_greece/Aqueduct.fbx" id="8_gsnlv"]
+[ext_resource type="PackedScene" uid="uid://dyofm4jydvo1a" path="res://assets/models/ancient_greece/Arabian Shield.fbx" id="9_cn8qm"]
+[ext_resource type="PackedScene" uid="uid://4ubgvgkc37r7" path="res://assets/models/ancient_greece/Arrow.fbx" id="10_e3rpn"]
+[ext_resource type="PackedScene" uid="uid://b7wdt25rjdr7k" path="res://assets/models/ancient_greece/Artemisa.fbx" id="11_vxa5w"]
+[ext_resource type="PackedScene" uid="uid://bujrw5o86bxuf" path="res://assets/models/ancient_greece/Aserradero.fbx" id="12_ybbxd"]
+[ext_resource type="PackedScene" uid="uid://c01v8rvwpa4y3" path="res://assets/models/ancient_greece/Asian Shield.fbx" id="13_eoen6"]
+[ext_resource type="PackedScene" uid="uid://cblsp6e5o0eoi" path="res://assets/models/ancient_greece/Athenea.fbx" id="14_7j11y"]
+[ext_resource type="PackedScene" uid="uid://d0t1u0cluqc2x" path="res://assets/models/ancient_greece/Auelos.fbx" id="15_t0fm8"]
+[ext_resource type="PackedScene" uid="uid://cgkffffepsiy" path="res://assets/models/ancient_greece/Axe.fbx" id="16_s2ihf"]
+[ext_resource type="PackedScene" uid="uid://dbywim4i83jna" path="res://assets/models/ancient_greece/Bag.fbx" id="17_xas7f"]
+[ext_resource type="PackedScene" uid="uid://b88fyuongmcwt" path="res://assets/models/ancient_greece/Bald and Long Hair.fbx" id="18_tldb7"]
+[ext_resource type="PackedScene" uid="uid://q7i3hf4w4kek" path="res://assets/models/ancient_greece/Balista.001.fbx" id="19_rn8kv"]
+[ext_resource type="PackedScene" uid="uid://c87kkxmx01gf4" path="res://assets/models/ancient_greece/Balista.fbx" id="20_4jtjm"]
+[ext_resource type="PackedScene" uid="uid://cdu6tbmqvlx0o" path="res://assets/models/ancient_greece/Banner.001.fbx" id="21_1ccwp"]
+[ext_resource type="PackedScene" uid="uid://50nc40qhphwr" path="res://assets/models/ancient_greece/Banner.fbx" id="22_g41ip"]
+[ext_resource type="PackedScene" uid="uid://dhy630is826hb" path="res://assets/models/ancient_greece/Barracks.001.fbx" id="23_wrowv"]
+[ext_resource type="PackedScene" uid="uid://cww4rwsdnrlyt" path="res://assets/models/ancient_greece/Barracks.fbx" id="24_ql3xp"]
+[ext_resource type="PackedScene" uid="uid://duxyu3mg3beyp" path="res://assets/models/ancient_greece/Basket.001.fbx" id="25_pg8ev"]
+[ext_resource type="PackedScene" uid="uid://npi6pysr3v8t" path="res://assets/models/ancient_greece/Basket.002.fbx" id="26_shk0j"]
+[ext_resource type="PackedScene" uid="uid://5ubrmue8qhob" path="res://assets/models/ancient_greece/Basket.003.fbx" id="27_4jjos"]
+[ext_resource type="PackedScene" uid="uid://18ikq0raqvx0" path="res://assets/models/ancient_greece/Basket.004.fbx" id="28_3pnj0"]
+[ext_resource type="PackedScene" uid="uid://3qnasq2osg4k" path="res://assets/models/ancient_greece/Basket.005.fbx" id="29_vb82u"]
+[ext_resource type="PackedScene" uid="uid://bxh78dy0ywpk2" path="res://assets/models/ancient_greece/Basket.006.fbx" id="30_w07mw"]
+[ext_resource type="PackedScene" uid="uid://dkb3podw71f87" path="res://assets/models/ancient_greece/Basket.fbx" id="31_k1tbr"]
+[ext_resource type="PackedScene" uid="uid://bdeptfw1ufhn6" path="res://assets/models/ancient_greece/Battering Ram.fbx" id="32_uyik2"]
+[ext_resource type="PackedScene" uid="uid://bug4y26m05hht" path="res://assets/models/ancient_greece/Bench.fbx" id="33_0r5y3"]
+[ext_resource type="PackedScene" uid="uid://bahmtcd6bxksv" path="res://assets/models/ancient_greece/Big Open War Tent.fbx" id="34_qxiym"]
+[ext_resource type="PackedScene" uid="uid://bdshit1xsp0pb" path="res://assets/models/ancient_greece/Big Torch.fbx" id="35_nskso"]
+[ext_resource type="PackedScene" uid="uid://dkdbamuhrd3i8" path="res://assets/models/ancient_greece/Big War Tent.fbx" id="36_lwjys"]
+[ext_resource type="PackedScene" uid="uid://c4bxbtim614wc" path="res://assets/models/ancient_greece/Blacksmith.fbx" id="37_erljd"]
+[ext_resource type="PackedScene" uid="uid://dx50k76clkk3" path="res://assets/models/ancient_greece/Blowe.fbx" id="38_vhxx4"]
+[ext_resource type="PackedScene" uid="uid://bdtkpfjtyp75k" path="res://assets/models/ancient_greece/Blue Jazz Pack.fbx" id="39_6q5hj"]
+[ext_resource type="PackedScene" uid="uid://blj14304yls61" path="res://assets/models/ancient_greece/Blue Jazz.fbx" id="40_vo87j"]
+[ext_resource type="PackedScene" uid="uid://cm2awsmd6yqn0" path="res://assets/models/ancient_greece/Bow.fbx" id="41_oqgyt"]
+[ext_resource type="PackedScene" uid="uid://cnpswijr3o22w" path="res://assets/models/ancient_greece/Boxing bag.fbx" id="42_yah2u"]
+[ext_resource type="PackedScene" uid="uid://chfrjoogp5mr2" path="res://assets/models/ancient_greece/Braid.fbx" id="43_77myg"]
+[ext_resource type="PackedScene" uid="uid://bossaihdphrso" path="res://assets/models/ancient_greece/Bread.fbx" id="44_3u5y4"]
+[ext_resource type="PackedScene" uid="uid://b6aujlcfqbtpn" path="res://assets/models/ancient_greece/Broken 1.fbx" id="45_itrfs"]
+[ext_resource type="PackedScene" uid="uid://dmtxkyelbomi7" path="res://assets/models/ancient_greece/Broken 2.fbx" id="46_n4aet"]
+[ext_resource type="PackedScene" uid="uid://c0duuxste1r0n" path="res://assets/models/ancient_greece/Broken 3.fbx" id="47_ap6ho"]
+[ext_resource type="PackedScene" uid="uid://3taolgelpiih" path="res://assets/models/ancient_greece/Bush for Pot.fbx" id="48_xhxdf"]
+[ext_resource type="PackedScene" uid="uid://b65ngifigyu0s" path="res://assets/models/ancient_greece/Bush.001.fbx" id="49_lxet3"]
+[ext_resource type="PackedScene" uid="uid://cnpxdkxol4s8b" path="res://assets/models/ancient_greece/Bush.fbx" id="50_c7utc"]
+[ext_resource type="PackedScene" uid="uid://ddtcq0627pjnw" path="res://assets/models/ancient_greece/Cage.fbx" id="51_qqsms"]
+[ext_resource type="PackedScene" uid="uid://bmxeuha3a2mp4" path="res://assets/models/ancient_greece/Campfire.fbx" id="52_jncej"]
+[ext_resource type="PackedScene" uid="uid://da5wjol5ueloi" path="res://assets/models/ancient_greece/Carcaj.fbx" id="53_vxa1o"]
+[ext_resource type="PackedScene" uid="uid://cci740rlnfn0x" path="res://assets/models/ancient_greece/Carpet Pack.fbx" id="54_47jbu"]
+[ext_resource type="PackedScene" uid="uid://ca0nvp2v8md40" path="res://assets/models/ancient_greece/Carpet.fbx" id="55_alg2j"]
+[ext_resource type="PackedScene" uid="uid://dyu15cyab5ndh" path="res://assets/models/ancient_greece/Cart.fbx" id="56_0ubnj"]
+[ext_resource type="PackedScene" uid="uid://b3cr5nuuntfvg" path="res://assets/models/ancient_greece/Catapult.fbx" id="57_7us34"]
+[ext_resource type="PackedScene" uid="uid://di80j2dqioyl3" path="res://assets/models/ancient_greece/Chisel.fbx" id="58_s4rh1"]
+[ext_resource type="PackedScene" uid="uid://kdo3dkhqdteq" path="res://assets/models/ancient_greece/Cilinder cuishon.fbx" id="59_3hoxj"]
+[ext_resource type="PackedScene" uid="uid://ddu186js3sphy" path="res://assets/models/ancient_greece/Circle bench.fbx" id="60_pie11"]
+[ext_resource type="PackedScene" uid="uid://b7vxiwftqg61b" path="res://assets/models/ancient_greece/Circular Table.fbx" id="61_cdrjp"]
+[ext_resource type="PackedScene" uid="uid://cisl2ahfs8y46" path="res://assets/models/ancient_greece/Closed Barrel.fbx" id="62_py6y1"]
+[ext_resource type="PackedScene" uid="uid://btngnsqhbcc4k" path="res://assets/models/ancient_greece/Closed Scroll.fbx" id="63_u7mli"]
+[ext_resource type="PackedScene" uid="uid://d1eodt83jigpe" path="res://assets/models/ancient_greece/Clothes line.fbx" id="64_42ygb"]
+[ext_resource type="PackedScene" uid="uid://d0wxgvjmcw57p" path="res://assets/models/ancient_greece/Clover.001.fbx" id="65_i4mn1"]
+[ext_resource type="PackedScene" uid="uid://x058pwlkm732" path="res://assets/models/ancient_greece/Clover.fbx" id="66_ke6xn"]
+[ext_resource type="PackedScene" uid="uid://dbrh6frhie68h" path="res://assets/models/ancient_greece/Coblestone.fbx" id="67_8ggtp"]
+[ext_resource type="PackedScene" uid="uid://db8wyjq1xve7l" path="res://assets/models/ancient_greece/Construction Tool.fbx" id="68_f2qjf"]
+[ext_resource type="PackedScene" uid="uid://b1gnqycw7qf44" path="res://assets/models/ancient_greece/Corintious Helmet.fbx" id="69_ebfew"]
+[ext_resource type="PackedScene" uid="uid://ufy2122mpabu" path="res://assets/models/ancient_greece/Corintius Pilar.fbx" id="70_fup51"]
+[ext_resource type="PackedScene" uid="uid://dgj8h3d58v0gu" path="res://assets/models/ancient_greece/Crown.fbx" id="71_cfu7q"]
+[ext_resource type="PackedScene" uid="uid://co3nnnpa5e56b" path="res://assets/models/ancient_greece/Cuishon.fbx" id="72_m04cn"]
+[ext_resource type="PackedScene" uid="uid://baynwflexicpb" path="res://assets/models/ancient_greece/Cup.fbx" id="73_s35rg"]
+[ext_resource type="PackedScene" uid="uid://dyh6remkgkteg" path="res://assets/models/ancient_greece/Cushion Seat.fbx" id="74_akyug"]
+[ext_resource type="PackedScene" uid="uid://glar1v663kir" path="res://assets/models/ancient_greece/Daisy Pack.fbx" id="75_24efa"]
+[ext_resource type="PackedScene" uid="uid://cff5ih0atee37" path="res://assets/models/ancient_greece/Daisy.fbx" id="76_jmklm"]
+[ext_resource type="PackedScene" uid="uid://yiguxavhufrd" path="res://assets/models/ancient_greece/Dead Hoplite.fbx" id="77_onbfk"]
+[ext_resource type="PackedScene" uid="uid://bhtqpou7lmduk" path="res://assets/models/ancient_greece/Demeter.fbx" id="78_k7xaf"]
+[ext_resource type="PackedScene" uid="uid://b2wcsktrfmayr" path="res://assets/models/ancient_greece/Discobolo.fbx" id="79_oy86h"]
+[ext_resource type="PackedScene" uid="uid://l4l8uw1jwcyl" path="res://assets/models/ancient_greece/Dock.fbx" id="80_3i3m8"]
+[ext_resource type="PackedScene" uid="uid://2334gmy6k1w" path="res://assets/models/ancient_greece/Double Axe.fbx" id="81_famt4"]
+[ext_resource type="PackedScene" uid="uid://cnt3465sawrcr" path="res://assets/models/ancient_greece/Dummie.fbx" id="82_e07rf"]
+[ext_resource type="PackedScene" uid="uid://cuulq5gwtmcsu" path="res://assets/models/ancient_greece/Elephant.fbx" id="83_b43kj"]
+[ext_resource type="PackedScene" uid="uid://cy3qaflsi8ta1" path="res://assets/models/ancient_greece/F Archer Armor.fbx" id="84_2ldft"]
+[ext_resource type="PackedScene" uid="uid://cva231wdqla76" path="res://assets/models/ancient_greece/F Atheniens Hoplite.fbx" id="85_simq1"]
+[ext_resource type="PackedScene" uid="uid://cxadm45nldpc4" path="res://assets/models/ancient_greece/F Cartago Armor.fbx" id="86_qlgl1"]
+[ext_resource type="PackedScene" uid="uid://bbpividd3yd6i" path="res://assets/models/ancient_greece/F Double Part Dress.fbx" id="87_duyxy"]
+[ext_resource type="PackedScene" uid="uid://c6s2kgqopunxl" path="res://assets/models/ancient_greece/F Dress with robe.fbx" id="88_uq8rk"]
+[ext_resource type="PackedScene" uid="uid://urkomq2vgb4x" path="res://assets/models/ancient_greece/F Dress with shoulder robe.fbx" id="89_x8elf"]
+[ext_resource type="PackedScene" uid="uid://b5gxpay72hrb1" path="res://assets/models/ancient_greece/F Gladiator Armor.fbx" id="90_w5j34"]
+[ext_resource type="PackedScene" uid="uid://bky2372wvtdbo" path="res://assets/models/ancient_greece/F Greek Archer.fbx" id="91_ugc5n"]
+[ext_resource type="PackedScene" uid="uid://bykfmyg3a281y" path="res://assets/models/ancient_greece/F Greek Inmortal.fbx" id="92_l6bpv"]
+[ext_resource type="PackedScene" uid="uid://c6ujd51tptedm" path="res://assets/models/ancient_greece/F Greek Pletast.fbx" id="93_x1omx"]
+[ext_resource type="PackedScene" uid="uid://dkv3dnfmt6oqv" path="res://assets/models/ancient_greece/F Post Mario Spartan.fbx" id="94_rdcxa"]
+[ext_resource type="PackedScene" uid="uid://dr675gs7ydop5" path="res://assets/models/ancient_greece/F Pre Mario Spartan.fbx" id="95_wf68f"]
+[ext_resource type="PackedScene" uid="uid://doadqri7ee1ro" path="res://assets/models/ancient_greece/F Priest.fbx" id="96_22cl4"]
+[ext_resource type="PackedScene" uid="uid://cwdm1m4jhcq74" path="res://assets/models/ancient_greece/F Slave.001.fbx" id="97_8if3q"]
+[ext_resource type="PackedScene" uid="uid://d0oy68fiiyoku" path="res://assets/models/ancient_greece/F Slave.fbx" id="98_v2scw"]
+[ext_resource type="PackedScene" uid="uid://yvcwhwt40l5l" path="res://assets/models/ancient_greece/F Splited Dress.fbx" id="99_i8mnh"]
+[ext_resource type="PackedScene" uid="uid://b00lyjgkbnpgo" path="res://assets/models/ancient_greece/Farm Tool.fbx" id="100_q1c02"]
+[ext_resource type="PackedScene" uid="uid://nyovaf827vyr" path="res://assets/models/ancient_greece/Farm.fbx" id="101_3s4ex"]
+[ext_resource type="PackedScene" uid="uid://bxyebsqufklmm" path="res://assets/models/ancient_greece/Farmer Hat.fbx" id="102_o3jjx"]
+[ext_resource type="PackedScene" uid="uid://1l7iq8hswomo" path="res://assets/models/ancient_greece/female.fbx" id="103_xtnn7"]
+[ext_resource type="PackedScene" uid="uid://cgnv3g2uh0yau" path="res://assets/models/ancient_greece/Fern.fbx" id="104_bdmm3"]
+[ext_resource type="PackedScene" uid="uid://c7fmbvpwnhkup" path="res://assets/models/ancient_greece/Fish line.fbx" id="105_74lec"]
+[ext_resource type="PackedScene" uid="uid://cg8tnmjsmeghb" path="res://assets/models/ancient_greece/Fishing boat.fbx" id="106_efqyh"]
+[ext_resource type="PackedScene" uid="uid://d4ipdw1ae150j" path="res://assets/models/ancient_greece/Flag.fbx" id="107_m7nbx"]
+[ext_resource type="PackedScene" uid="uid://cm67wmw3s6b5l" path="res://assets/models/ancient_greece/Floor Torch.fbx" id="108_ad3oc"]
+[ext_resource type="PackedScene" uid="uid://cqmro6ikjexk" path="res://assets/models/ancient_greece/Flower Bush.fbx" id="109_c7iva"]
+[ext_resource type="PackedScene" uid="uid://cpumea2paq2ee" path="res://assets/models/ancient_greece/Fountain.001.fbx" id="110_mib0j"]
+[ext_resource type="PackedScene" uid="uid://cjfqtn481a8gc" path="res://assets/models/ancient_greece/Fountain.002.fbx" id="111_ot7hg"]
+[ext_resource type="PackedScene" uid="uid://bvfi7fnt7uw1n" path="res://assets/models/ancient_greece/Fountain.fbx" id="112_rhkjb"]
+[ext_resource type="PackedScene" uid="uid://ln4mg1ft8whl" path="res://assets/models/ancient_greece/Furnace.fbx" id="113_ik7co"]
+[ext_resource type="PackedScene" uid="uid://1id63juui32w" path="res://assets/models/ancient_greece/Goatee.fbx" id="114_mum2v"]
+[ext_resource type="PackedScene" uid="uid://3wcomr6g5bgm" path="res://assets/models/ancient_greece/Granary.fbx" id="115_jsijo"]
+[ext_resource type="PackedScene" uid="uid://b1is28w54ohnm" path="res://assets/models/ancient_greece/Grape Farm.fbx" id="116_ampno"]
+[ext_resource type="PackedScene" uid="uid://lkk4bx01w41l" path="res://assets/models/ancient_greece/Grass.fbx" id="117_vxbrp"]
+[ext_resource type="PackedScene" uid="uid://b71rhqiovnpuy" path="res://assets/models/ancient_greece/Grindstone.fbx" id="118_4sfxd"]
+[ext_resource type="PackedScene" uid="uid://cf76coaj5gjqn" path="res://assets/models/ancient_greece/Hades.fbx" id="119_2ly1b"]
+[ext_resource type="PackedScene" uid="uid://chu6afic613qv" path="res://assets/models/ancient_greece/Hair Bun High.fbx" id="120_dobnq"]
+[ext_resource type="PackedScene" uid="uid://frmdkwge0gqp" path="res://assets/models/ancient_greece/Hair Bun Low.fbx" id="121_oo4nd"]
+[ext_resource type="PackedScene" uid="uid://ws3wbxxnwkpx" path="res://assets/models/ancient_greece/Hair Bun Mid.001.fbx" id="122_1hgma"]
+[ext_resource type="PackedScene" uid="uid://d0yx4egvgkyvb" path="res://assets/models/ancient_greece/Hair Bun Mid.fbx" id="123_023cw"]
+[ext_resource type="PackedScene" uid="uid://rl067umv5x3c" path="res://assets/models/ancient_greece/Hair Bun Ornament.fbx" id="124_pfhwt"]
+[ext_resource type="PackedScene" uid="uid://buqdsm71eycfi" path="res://assets/models/ancient_greece/Hair Tiara.fbx" id="125_0bn8b"]
+[ext_resource type="PackedScene" uid="uid://v68akvb5d4ye" path="res://assets/models/ancient_greece/Hair Upsweep.001.fbx" id="126_hsmn4"]
+[ext_resource type="PackedScene" uid="uid://be8d0swob8j2f" path="res://assets/models/ancient_greece/Hair Upsweep.fbx" id="127_rghxi"]
+[ext_resource type="PackedScene" uid="uid://57wdy6bywfgt" path="res://assets/models/ancient_greece/Half Bald.fbx" id="128_tpu5d"]
+[ext_resource type="PackedScene" uid="uid://dydevy4p45obb" path="res://assets/models/ancient_greece/Half-done Statue.fbx" id="129_k3msm"]
+[ext_resource type="PackedScene" uid="uid://h3in2v7dkmat" path="res://assets/models/ancient_greece/Hanging Flag.fbx" id="130_d0i5g"]
+[ext_resource type="PackedScene" uid="uid://b0xx3rphsksbu" path="res://assets/models/ancient_greece/Hay bal.fbx" id="131_q2d0m"]
+[ext_resource type="PackedScene" uid="uid://cag0cdkebwigu" path="res://assets/models/ancient_greece/Hay pack.fbx" id="132_fgivj"]
+[ext_resource type="PackedScene" uid="uid://bm1wbm2q76i5y" path="res://assets/models/ancient_greece/Hay.fbx" id="133_akgj8"]
+[ext_resource type="PackedScene" uid="uid://ciden1mjfsr84" path="res://assets/models/ancient_greece/Heavy War Horse.fbx" id="134_sfb08"]
+[ext_resource type="PackedScene" uid="uid://b3e0kx474h2k2" path="res://assets/models/ancient_greece/Helmet 650 BC.fbx" id="135_mt4fl"]
+[ext_resource type="PackedScene" uid="uid://bkojiglckimij" path="res://assets/models/ancient_greece/Helmet Aquiles.fbx" id="136_21jc8"]
+[ext_resource type="PackedScene" uid="uid://dwna8cctterkg" path="res://assets/models/ancient_greece/Helmet Archer.fbx" id="137_s6xh8"]
+[ext_resource type="PackedScene" uid="uid://ctxpn6euc0atu" path="res://assets/models/ancient_greece/Helmet Atheniens.fbx" id="138_mfbmw"]
+[ext_resource type="PackedScene" uid="uid://do1rqaqjhp7c5" path="res://assets/models/ancient_greece/Helmet Face Mask.fbx" id="139_lvem1"]
+[ext_resource type="PackedScene" uid="uid://bur7yaxs77554" path="res://assets/models/ancient_greece/Helmet Horizontal Mohawk.fbx" id="140_qdamu"]
+[ext_resource type="PackedScene" uid="uid://5euh2cy4lbn1" path="res://assets/models/ancient_greece/Helmet Lateral Mohawk.fbx" id="141_u4x32"]
+[ext_resource type="PackedScene" uid="uid://bvu50804ia1fd" path="res://assets/models/ancient_greece/Helmet Long Mohawk.fbx" id="142_mi0hf"]
+[ext_resource type="PackedScene" uid="uid://n0nstwpdggrh" path="res://assets/models/ancient_greece/Helmet Mohawk.fbx" id="143_cyhwt"]
+[ext_resource type="PackedScene" uid="uid://dd64u20n6eopg" path="res://assets/models/ancient_greece/Helmet Without Mohawk.fbx" id="144_aoxmf"]
+[ext_resource type="PackedScene" uid="uid://ddmhs8wonbgu6" path="res://assets/models/ancient_greece/Hera.fbx" id="145_gdv0j"]
+[ext_resource type="PackedScene" uid="uid://vne0ed230m2n" path="res://assets/models/ancient_greece/Hercules.fbx" id="146_m0qtn"]
+[ext_resource type="PackedScene" uid="uid://fnix25lp3iix" path="res://assets/models/ancient_greece/Hermes.001.fbx" id="147_ehlhu"]
+[ext_resource type="PackedScene" uid="uid://b6g5i602evckm" path="res://assets/models/ancient_greece/Hermes.fbx" id="148_bood5"]
+[ext_resource type="PackedScene" uid="uid://xw1gt20p0mbp" path="res://assets/models/ancient_greece/Hidra Jar.fbx" id="149_ja7tw"]
+[ext_resource type="PackedScene" uid="uid://b4k5ou3fhjx4h" path="res://assets/models/ancient_greece/Hippodrome .fbx" id="150_3fgn1"]
+[ext_resource type="PackedScene" uid="uid://cexoohcsxaxfs" path="res://assets/models/ancient_greece/Holding Shield.fbx" id="151_xpl7g"]
+[ext_resource type="PackedScene" uid="uid://b8xvsvhrp3odl" path="res://assets/models/ancient_greece/Hoplita.fbx" id="152_atm0v"]
+[ext_resource type="PackedScene" uid="uid://giovctbqv5yf" path="res://assets/models/ancient_greece/Hornament Crown.fbx" id="153_cbuoq"]
+[ext_resource type="PackedScene" uid="uid://b0g8rjtq3sbev" path="res://assets/models/ancient_greece/Horse Cart.fbx" id="154_en5mj"]
+[ext_resource type="PackedScene" uid="uid://c7d8m7ocoo6v1" path="res://assets/models/ancient_greece/Horse.001.fbx" id="155_5qhm2"]
+[ext_resource type="PackedScene" uid="uid://bejm4sljtqmvh" path="res://assets/models/ancient_greece/Horse.fbx" id="156_ka6ps"]
+[ext_resource type="PackedScene" uid="uid://b5mp70yvoqpft" path="res://assets/models/ancient_greece/House with vegetable garden.fbx" id="157_hordv"]
+[ext_resource type="PackedScene" uid="uid://efss2tdiowb7" path="res://assets/models/ancient_greece/House.001.fbx" id="158_lx8er"]
+[ext_resource type="PackedScene" uid="uid://o1eekolpimny" path="res://assets/models/ancient_greece/House.002.fbx" id="159_j8lwy"]
+[ext_resource type="PackedScene" uid="uid://bcsbts6cjmun5" path="res://assets/models/ancient_greece/House.003.fbx" id="160_xvhlh"]
+[ext_resource type="PackedScene" uid="uid://dlvc74fplexv1" path="res://assets/models/ancient_greece/House.004.fbx" id="161_4w7cb"]
+[ext_resource type="PackedScene" uid="uid://k6pi8bcbh86l" path="res://assets/models/ancient_greece/House.005.fbx" id="162_o16ee"]
+[ext_resource type="PackedScene" uid="uid://hkisfpfusyy2" path="res://assets/models/ancient_greece/House.006.fbx" id="163_k8dcv"]
+[ext_resource type="PackedScene" uid="uid://b62l7lkv2jeh6" path="res://assets/models/ancient_greece/House.fbx" id="164_h3d15"]
+[ext_resource type="PackedScene" uid="uid://ewo2cdfmwpuq" path="res://assets/models/ancient_greece/Impaled.fbx" id="165_jwueg"]
+[ext_resource type="PackedScene" uid="uid://bdmkye6oqvmyr" path="res://assets/models/ancient_greece/Indian shield.fbx" id="166_o0gtu"]
+[ext_resource type="PackedScene" uid="uid://dlljsddmldhl4" path="res://assets/models/ancient_greece/Infantery.fbx" id="167_wm6tu"]
+[ext_resource type="PackedScene" uid="uid://du033bmgmwo82" path="res://assets/models/ancient_greece/Jar on the shelf.fbx" id="168_djtjg"]
+[ext_resource type="PackedScene" uid="uid://c7krdsnfus7ti" path="res://assets/models/ancient_greece/Jar.001.fbx" id="169_1g6gf"]
+[ext_resource type="PackedScene" uid="uid://b0r0gsyv84ab6" path="res://assets/models/ancient_greece/Jar.002.fbx" id="170_lr2vj"]
+[ext_resource type="PackedScene" uid="uid://c0sqorh3576r3" path="res://assets/models/ancient_greece/Jar.003.fbx" id="171_cwi7o"]
+[ext_resource type="PackedScene" uid="uid://be065vvfhwgpw" path="res://assets/models/ancient_greece/Jar.004.fbx" id="172_egir6"]
+[ext_resource type="PackedScene" uid="uid://d30bkeplcbguj" path="res://assets/models/ancient_greece/Jar.005.fbx" id="173_ke4aq"]
+[ext_resource type="PackedScene" uid="uid://7wm1ee23d6sx" path="res://assets/models/ancient_greece/Jar.006.fbx" id="174_h7bd2"]
+[ext_resource type="PackedScene" uid="uid://cw7q77rkldypo" path="res://assets/models/ancient_greece/Jar.007.fbx" id="175_yui53"]
+[ext_resource type="PackedScene" uid="uid://ckjqnksb7l5w5" path="res://assets/models/ancient_greece/Jar.008.fbx" id="176_jxwqb"]
+[ext_resource type="PackedScene" uid="uid://b07lcqapjy7yy" path="res://assets/models/ancient_greece/Jar.009.fbx" id="177_wfwav"]
+[ext_resource type="PackedScene" uid="uid://ci0l2e8w8a3v8" path="res://assets/models/ancient_greece/Jar.fbx" id="178_siijn"]
+[ext_resource type="PackedScene" uid="uid://boh5k3mgqbkc6" path="res://assets/models/ancient_greece/Jardinera.fbx" id="179_x0138"]
+[ext_resource type="PackedScene" uid="uid://j0kgubmdd4jp" path="res://assets/models/ancient_greece/Kegel Illerian.fbx" id="180_hkcrb"]
+[ext_resource type="PackedScene" uid="uid://dwmjw0s18rfxf" path="res://assets/models/ancient_greece/Knife.fbx" id="181_egfnt"]
+[ext_resource type="PackedScene" uid="uid://b3slhheceqv4r" path="res://assets/models/ancient_greece/Large Sword.fbx" id="182_rpk0v"]
+[ext_resource type="PackedScene" uid="uid://cnn242pyyagxe" path="res://assets/models/ancient_greece/Leaf Crown.fbx" id="183_gwfmc"]
+[ext_resource type="PackedScene" uid="uid://d14xlscfdqfds" path="res://assets/models/ancient_greece/Lion Shield.fbx" id="184_wy6w7"]
+[ext_resource type="PackedScene" uid="uid://degh8tjd0eys4" path="res://assets/models/ancient_greece/Lion.fbx" id="185_fn6us"]
+[ext_resource type="PackedScene" uid="uid://hey62nwrr34a" path="res://assets/models/ancient_greece/Lira.fbx" id="186_1becj"]
+[ext_resource type="PackedScene" uid="uid://bgyqmy0vsmo76" path="res://assets/models/ancient_greece/Log.fbx" id="187_nyfg4"]
+[ext_resource type="PackedScene" uid="uid://cad5t6cen72sq" path="res://assets/models/ancient_greece/Long Bread.fbx" id="188_gqwuo"]
+[ext_resource type="PackedScene" uid="uid://dpwms3yiy14qc" path="res://assets/models/ancient_greece/Long Hair.001.fbx" id="189_ilwry"]
+[ext_resource type="PackedScene" uid="uid://c45qb3qr04btw" path="res://assets/models/ancient_greece/Long Hair.fbx" id="190_uj7pt"]
+[ext_resource type="PackedScene" uid="uid://ipb0wmbm4rwq" path="res://assets/models/ancient_greece/Long house with sunshade.fbx" id="191_8upxb"]
+[ext_resource type="PackedScene" uid="uid://bjsnrixiw1b58" path="res://assets/models/ancient_greece/Loom.fbx" id="192_6a1h4"]
+[ext_resource type="PackedScene" uid="uid://cwo7vvcgbiuyj" path="res://assets/models/ancient_greece/Low braid.fbx" id="193_q2ygy"]
+[ext_resource type="PackedScene" uid="uid://nruulp2bfisp" path="res://assets/models/ancient_greece/Low Ponytail.fbx" id="194_jolhv"]
+[ext_resource type="PackedScene" uid="uid://jlr56q8niil3" path="res://assets/models/ancient_greece/M  Pre Mario Spartan.fbx" id="195_cyobs"]
+[ext_resource type="PackedScene" uid="uid://clhrxnu18oclc" path="res://assets/models/ancient_greece/M Achilles.fbx" id="196_ku1qj"]
+[ext_resource type="PackedScene" uid="uid://cktas24ep3xpa" path="res://assets/models/ancient_greece/M Athenian Hoplite.fbx" id="197_sueua"]
+[ext_resource type="PackedScene" uid="uid://cp1fuhbv42n22" path="res://assets/models/ancient_greece/M Cartago Armor.fbx" id="198_modk3"]
+[ext_resource type="PackedScene" uid="uid://jcb622yobddm" path="res://assets/models/ancient_greece/M Citizen Fisherman.fbx" id="199_spdrv"]
+[ext_resource type="PackedScene" uid="uid://chc3vpa37yh28" path="res://assets/models/ancient_greece/M Citizen Shorts.fbx" id="200_tkprd"]
+[ext_resource type="PackedScene" uid="uid://nnfvq5upgrey" path="res://assets/models/ancient_greece/M Citizen Side Robe.fbx" id="201_np13b"]
+[ext_resource type="PackedScene" uid="uid://cq41f3vqynu0a" path="res://assets/models/ancient_greece/M Citizen.fbx" id="202_oj145"]
+[ext_resource type="PackedScene" uid="uid://bk1ga6x4guitd" path="res://assets/models/ancient_greece/M Cretens Archer.fbx" id="203_ggxyw"]
+[ext_resource type="PackedScene" uid="uid://bx2lp2jn4afgr" path="res://assets/models/ancient_greece/M Espartanos Falda.fbx" id="204_aywgh"]
+[ext_resource type="PackedScene" uid="uid://d6um63a7oyav" path="res://assets/models/ancient_greece/M Gladiator Armor.fbx" id="205_r4ip3"]
+[ext_resource type="PackedScene" uid="uid://bu8gm75k78ycj" path="res://assets/models/ancient_greece/M Greek Archer.fbx" id="206_8i7ql"]
+[ext_resource type="PackedScene" uid="uid://tf5jc20dam3i" path="res://assets/models/ancient_greece/M Greek Inmortal.fbx" id="207_u7nh0"]
+[ext_resource type="PackedScene" uid="uid://ws2m3cj8cwp3" path="res://assets/models/ancient_greece/M Greek Peltast.fbx" id="208_vs1tw"]
+[ext_resource type="PackedScene" uid="uid://o48eopye2xbs" path="res://assets/models/ancient_greece/M Normal Citizen .fbx" id="209_sl07e"]
+[ext_resource type="PackedScene" uid="uid://2mvpb3lbj6hm" path="res://assets/models/ancient_greece/M Post Mario Spartan.fbx" id="210_8duvb"]
+[ext_resource type="PackedScene" uid="uid://ddwoqdog6wf2n" path="res://assets/models/ancient_greece/M Skirt.fbx" id="211_25hwa"]
+[ext_resource type="PackedScene" uid="uid://bv0fuifwg7bv1" path="res://assets/models/ancient_greece/M Slave.fbx" id="212_wqr6t"]
+[ext_resource type="PackedScene" uid="uid://s6yj5svcxknp" path="res://assets/models/ancient_greece/M Sword Corintius Hoplite.fbx" id="213_jsk2e"]
+[ext_resource type="PackedScene" uid="uid://bpfyuxmqiyc4y" path="res://assets/models/ancient_greece/M Theatre Dress.fbx" id="214_ud0u5"]
+[ext_resource type="PackedScene" uid="uid://bmtvyrjl603u" path="res://assets/models/ancient_greece/male.fbx" id="215_y4dad"]
+[ext_resource type="PackedScene" uid="uid://c0aevphdf7a2x" path="res://assets/models/ancient_greece/Mallet.001.fbx" id="216_37hkg"]
+[ext_resource type="PackedScene" uid="uid://dt5d2v5l1o1jd" path="res://assets/models/ancient_greece/Mallet.002.fbx" id="217_dihu1"]
+[ext_resource type="PackedScene" uid="uid://by3s8etxxdd3r" path="res://assets/models/ancient_greece/Mallet.fbx" id="218_5e7y7"]
+[ext_resource type="PackedScene" uid="uid://538iv1m8plew" path="res://assets/models/ancient_greece/Map with Table.fbx" id="219_ubnhp"]
+[ext_resource type="PackedScene" uid="uid://dj0xewk75jqnp" path="res://assets/models/ancient_greece/Mazo Grande.fbx" id="220_776tf"]
+[ext_resource type="PackedScene" uid="uid://bq4xnr73seut2" path="res://assets/models/ancient_greece/Medusa Bust.fbx" id="221_4oyn7"]
+[ext_resource type="PackedScene" uid="uid://cetawo7nibf2i" path="res://assets/models/ancient_greece/Mid Hair.fbx" id="222_jmac3"]
+[ext_resource type="PackedScene" uid="uid://bbo6oradfdg6d" path="res://assets/models/ancient_greece/Mill.fbx" id="223_7w32j"]
+[ext_resource type="PackedScene" uid="uid://cg80to47qjkvo" path="res://assets/models/ancient_greece/Money Bag.fbx" id="224_8irye"]
+[ext_resource type="PackedScene" uid="uid://cjptguf8hodkn" path="res://assets/models/ancient_greece/Monumental Jar.fbx" id="225_jkkg8"]
+[ext_resource type="PackedScene" uid="uid://dr8d8yn045kx4" path="res://assets/models/ancient_greece/Monumental Torch.fbx" id="226_occtm"]
+[ext_resource type="PackedScene" uid="uid://cchb05bye3vx5" path="res://assets/models/ancient_greece/Moon Shield.fbx" id="227_btpfq"]
+[ext_resource type="PackedScene" uid="uid://cc325l1rmiak2" path="res://assets/models/ancient_greece/Moustache.fbx" id="228_e6t8f"]
+[ext_resource type="PackedScene" uid="uid://caixrda3xy8qb" path="res://assets/models/ancient_greece/Mushroom.001.fbx" id="229_be3bj"]
+[ext_resource type="PackedScene" uid="uid://dmgc0gm73j8dm" path="res://assets/models/ancient_greece/Mushroom.002.fbx" id="230_e0rxm"]
+[ext_resource type="PackedScene" uid="uid://b0g7v4q6oalgj" path="res://assets/models/ancient_greece/Mushroom.003.fbx" id="231_ocu5u"]
+[ext_resource type="PackedScene" uid="uid://bfyygp612grb3" path="res://assets/models/ancient_greece/Mushroom.004.fbx" id="232_tfyvr"]
+[ext_resource type="PackedScene" uid="uid://da8ht1ymxqmjy" path="res://assets/models/ancient_greece/Mushroom.fbx" id="233_rv1i7"]
+[ext_resource type="PackedScene" uid="uid://dex88o1hl3xfc" path="res://assets/models/ancient_greece/No leaf Tree.001.fbx" id="234_dohma"]
+[ext_resource type="PackedScene" uid="uid://ckpvmh6t4430b" path="res://assets/models/ancient_greece/No leaf Tree.fbx" id="235_1dp82"]
+[ext_resource type="PackedScene" uid="uid://copah4oq8n7io" path="res://assets/models/ancient_greece/Omph.fbx" id="236_pchof"]
+[ext_resource type="PackedScene" uid="uid://d1gnaggf6ik73" path="res://assets/models/ancient_greece/Opened Barrel.fbx" id="237_bpxdb"]
+[ext_resource type="PackedScene" uid="uid://bqi7f6eor6uvn" path="res://assets/models/ancient_greece/Opened Scroll.fbx" id="238_kinq6"]
+[ext_resource type="PackedScene" uid="uid://b347bccl2ny83" path="res://assets/models/ancient_greece/Oraculus.fbx" id="239_v1m8n"]
+[ext_resource type="PackedScene" uid="uid://bqcfhbf7xaifv" path="res://assets/models/ancient_greece/Oud.fbx" id="240_1gy2k"]
+[ext_resource type="PackedScene" uid="uid://gy2dk7d8fw2r" path="res://assets/models/ancient_greece/Palace.fbx" id="241_1bkqq"]
+[ext_resource type="PackedScene" uid="uid://cq1hmw3f0kym5" path="res://assets/models/ancient_greece/Palm.001.fbx" id="242_ppxwa"]
+[ext_resource type="PackedScene" uid="uid://dt5kr2uqi3e1e" path="res://assets/models/ancient_greece/Palm.fbx" id="243_4vtqo"]
+[ext_resource type="PackedScene" uid="uid://bck7plgmh1mbi" path="res://assets/models/ancient_greece/Pan flute.fbx" id="244_5cdll"]
+[ext_resource type="PackedScene" uid="uid://d4nd83lgxxbo1" path="res://assets/models/ancient_greece/Pandereta.fbx" id="245_b7tf4"]
+[ext_resource type="PackedScene" uid="uid://cy0fguhoo2cwa" path="res://assets/models/ancient_greece/Partenon.fbx" id="246_hny6g"]
+[ext_resource type="PackedScene" uid="uid://dj2dse23h6tpv" path="res://assets/models/ancient_greece/Pelo Sin Barva.fbx" id="247_1noc3"]
+[ext_resource type="PackedScene" uid="uid://cpc37dlafxcc3" path="res://assets/models/ancient_greece/PeltastShield.fbx" id="248_n5y2k"]
+[ext_resource type="PackedScene" uid="uid://ccbgbwd5kk865" path="res://assets/models/ancient_greece/Pick.fbx" id="249_jn2m1"]
+[ext_resource type="PackedScene" uid="uid://ghtvg2g8n6co" path="res://assets/models/ancient_greece/Pickaxe.fbx" id="250_r14bj"]
+[ext_resource type="PackedScene" uid="uid://cl4qkscgpwia4" path="res://assets/models/ancient_greece/Pilar.fbx" id="251_pcwgy"]
+[ext_resource type="PackedScene" uid="uid://bssi7pculre1a" path="res://assets/models/ancient_greece/Pine.001.fbx" id="252_ub3eq"]
+[ext_resource type="PackedScene" uid="uid://ci1eiqcfp1bpk" path="res://assets/models/ancient_greece/Pine.002.fbx" id="253_5vabv"]
+[ext_resource type="PackedScene" uid="uid://cc7rw5ldpl77m" path="res://assets/models/ancient_greece/Pine.fbx" id="254_ugm1o"]
+[ext_resource type="PackedScene" uid="uid://cetnfwx5u7kwk" path="res://assets/models/ancient_greece/Poseidon.fbx" id="255_bo4gn"]
+[ext_resource type="PackedScene" uid="uid://cjegj7a81nec3" path="res://assets/models/ancient_greece/Potter.fbx" id="256_r38c7"]
+[ext_resource type="PackedScene" uid="uid://ba6okvy6hlumm" path="res://assets/models/ancient_greece/Preparius Banner.fbx" id="257_6oc5o"]
+[ext_resource type="PackedScene" uid="uid://dj10wcvvds73w" path="res://assets/models/ancient_greece/Puente.fbx" id="258_ifryw"]
+[ext_resource type="PackedScene" uid="uid://cioyyxp001j67" path="res://assets/models/ancient_greece/Puerta De Muralla.fbx" id="259_1wow1"]
+[ext_resource type="PackedScene" uid="uid://pxnhfj521khu" path="res://assets/models/ancient_greece/Railing.fbx" id="260_bswjo"]
+[ext_resource type="PackedScene" uid="uid://crd5faln0sfa4" path="res://assets/models/ancient_greece/Rake.fbx" id="261_0x1h7"]
+[ext_resource type="PackedScene" uid="uid://b6qbdm1udukvj" path="res://assets/models/ancient_greece/Riding Horse.fbx" id="262_nj8nr"]
+[ext_resource type="PackedScene" uid="uid://b06t2keph7npx" path="res://assets/models/ancient_greece/rock.002.fbx" id="263_slwt0"]
+[ext_resource type="PackedScene" uid="uid://b73fjem44mc10" path="res://assets/models/ancient_greece/rock.005.fbx" id="264_ntw3y"]
+[ext_resource type="PackedScene" uid="uid://4i4scroj5q6k" path="res://assets/models/ancient_greece/rock.006.fbx" id="265_03v0m"]
+[ext_resource type="PackedScene" uid="uid://ke14aqgjgr35" path="res://assets/models/ancient_greece/rock.007.fbx" id="266_hvoir"]
+[ext_resource type="PackedScene" uid="uid://dtr0lcn7phhqh" path="res://assets/models/ancient_greece/rock.008.fbx" id="267_5wwgn"]
+[ext_resource type="PackedScene" uid="uid://bgskjxlrbua4c" path="res://assets/models/ancient_greece/rock.009.fbx" id="268_3lf2v"]
+[ext_resource type="PackedScene" uid="uid://ceisxbcxad5db" path="res://assets/models/ancient_greece/rock.010.fbx" id="269_m5hd0"]
+[ext_resource type="PackedScene" uid="uid://b8yoi78ncj8ir" path="res://assets/models/ancient_greece/rock.012.fbx" id="270_7qo7n"]
+[ext_resource type="PackedScene" uid="uid://cynihsa2qiecq" path="res://assets/models/ancient_greece/rock.013.fbx" id="271_x456r"]
+[ext_resource type="PackedScene" uid="uid://bi0uwpn5a3sk6" path="res://assets/models/ancient_greece/rock.014.fbx" id="272_00s7b"]
+[ext_resource type="PackedScene" uid="uid://cdiuesmwuuuwy" path="res://assets/models/ancient_greece/rock.015.fbx" id="273_5sfyj"]
+[ext_resource type="PackedScene" uid="uid://bqdng6f7vigne" path="res://assets/models/ancient_greece/rock.016.fbx" id="274_aex5m"]
+[ext_resource type="PackedScene" uid="uid://dub1w0ic0q8g" path="res://assets/models/ancient_greece/rock.fbx" id="275_8idp2"]
+[ext_resource type="PackedScene" uid="uid://vvlqw6n071g6" path="res://assets/models/ancient_greece/Rodas Colose.fbx" id="276_blfdw"]
+[ext_resource type="PackedScene" uid="uid://b57ia3hj1pcim" path="res://assets/models/ancient_greece/Roman Shield.fbx" id="277_25kqs"]
+[ext_resource type="PackedScene" uid="uid://dr6qg8tm6vxd7" path="res://assets/models/ancient_greece/Rowerboat con cabina.fbx" id="278_jn601"]
+[ext_resource type="PackedScene" uid="uid://c2uotd8fr5g75" path="res://assets/models/ancient_greece/Rowerboat con Toldo.fbx" id="279_uka3r"]
+[ext_resource type="PackedScene" uid="uid://db2hfu0p7l05u" path="res://assets/models/ancient_greece/Ruined Pillar.001.fbx" id="280_xx1t1"]
+[ext_resource type="PackedScene" uid="uid://cjmf0ydvbl3x5" path="res://assets/models/ancient_greece/Ruined Pillar.fbx" id="281_kwman"]
+[ext_resource type="PackedScene" uid="uid://d1r8h8q4pn28p" path="res://assets/models/ancient_greece/Sailboat basic.fbx" id="282_xcdse"]
+[ext_resource type="PackedScene" uid="uid://db1wqy30fgvxy" path="res://assets/models/ancient_greece/Sailboat Duo.fbx" id="283_saf5v"]
+[ext_resource type="PackedScene" uid="uid://cpdlkvpd3wfej" path="res://assets/models/ancient_greece/Sailboat with cublicle.fbx" id="284_abk4y"]
+[ext_resource type="PackedScene" uid="uid://cpu54k2ygqyv0" path="res://assets/models/ancient_greece/Salpinx.fbx" id="285_02u3s"]
+[ext_resource type="PackedScene" uid="uid://7gfy2l3gu765" path="res://assets/models/ancient_greece/Scroll Reader.fbx" id="286_h5pw7"]
+[ext_resource type="PackedScene" uid="uid://7cw802mihhoi" path="res://assets/models/ancient_greece/Scythe.fbx" id="287_dtnga"]
+[ext_resource type="PackedScene" uid="uid://dc5v6yvsp12wv" path="res://assets/models/ancient_greece/Seat Zeus.fbx" id="288_fyvfw"]
+[ext_resource type="PackedScene" uid="uid://c4nj1bavxp0cj" path="res://assets/models/ancient_greece/Seat.001.fbx" id="289_lmiqq"]
+[ext_resource type="PackedScene" uid="uid://clfvpxt716egy" path="res://assets/models/ancient_greece/Seat.fbx" id="290_olb7o"]
+[ext_resource type="PackedScene" uid="uid://btusponrjhhij" path="res://assets/models/ancient_greece/Secondary Seat Olimpus.fbx" id="291_3ufpq"]
+[ext_resource type="PackedScene" uid="uid://bfcbrd15rh212" path="res://assets/models/ancient_greece/Senate.fbx" id="292_lpsiq"]
+[ext_resource type="PackedScene" uid="uid://w64nd0u1d1ma" path="res://assets/models/ancient_greece/Shelves.fbx" id="293_6153u"]
+[ext_resource type="PackedScene" uid="uid://mcqbj31bd1qm" path="res://assets/models/ancient_greece/Shield SquareRound.fbx" id="294_17s7l"]
+[ext_resource type="PackedScene" uid="uid://csylqxfr3m2kc" path="res://assets/models/ancient_greece/Shield.002.fbx" id="295_eg7ic"]
+[ext_resource type="PackedScene" uid="uid://dqyxqf8106iga" path="res://assets/models/ancient_greece/Shield.003.fbx" id="296_dp01g"]
+[ext_resource type="PackedScene" uid="uid://xgkt8atrknye" path="res://assets/models/ancient_greece/Shield.008.fbx" id="297_ppd4h"]
+[ext_resource type="PackedScene" uid="uid://ow45s3jqerf8" path="res://assets/models/ancient_greece/Shop Box.fbx" id="298_tgnh6"]
+[ext_resource type="PackedScene" uid="uid://5p0alnq7s48k" path="res://assets/models/ancient_greece/Shop.001.fbx" id="299_6sijd"]
+[ext_resource type="PackedScene" uid="uid://dxuupfxn5y7vh" path="res://assets/models/ancient_greece/Shop.fbx" id="300_tq5u4"]
+[ext_resource type="PackedScene" uid="uid://cap1slsies772" path="res://assets/models/ancient_greece/Shovel.fbx" id="301_kbf7v"]
+[ext_resource type="PackedScene" uid="uid://c5w0uygcmo10x" path="res://assets/models/ancient_greece/Sideburn.fbx" id="302_6sl28"]
+[ext_resource type="PackedScene" uid="uid://ytrp1p6hnqid" path="res://assets/models/ancient_greece/Siege Tower.fbx" id="303_kv51h"]
+[ext_resource type="PackedScene" uid="uid://bcj46a8icohp3" path="res://assets/models/ancient_greece/Silo.fbx" id="304_0l6iw"]
+[ext_resource type="PackedScene" uid="uid://djql8pry86jvs" path="res://assets/models/ancient_greece/Sistrum.fbx" id="305_tt7yp"]
+[ext_resource type="PackedScene" uid="uid://dqhdqvlegkfv7" path="res://assets/models/ancient_greece/Slope house.fbx" id="306_3tlh0"]
+[ext_resource type="PackedScene" uid="uid://cn2l37pwoj4vo" path="res://assets/models/ancient_greece/Small Tent.fbx" id="307_jr1y4"]
+[ext_resource type="PackedScene" uid="uid://cnrd17bnxqxlr" path="res://assets/models/ancient_greece/Sofa.fbx" id="308_fbhjq"]
+[ext_resource type="PackedScene" uid="uid://t7gbluxdrj7d" path="res://assets/models/ancient_greece/Spartan Mohawk Helmet .fbx" id="309_mncpv"]
+[ext_resource type="PackedScene" uid="uid://c8ngqb5hvqe85" path="res://assets/models/ancient_greece/Spartan Satue.fbx" id="310_vetm5"]
+[ext_resource type="PackedScene" uid="uid://ynyt1pugbuuk" path="res://assets/models/ancient_greece/Spartan Shield.fbx" id="311_176g0"]
+[ext_resource type="PackedScene" uid="uid://6pcrhh52k0rj" path="res://assets/models/ancient_greece/Spartan Sword .001.fbx" id="312_ynt20"]
+[ext_resource type="PackedScene" uid="uid://g3jkh0f032tr" path="res://assets/models/ancient_greece/Spartan Sword .fbx" id="313_doa2c"]
+[ext_resource type="PackedScene" uid="uid://cbok8hrjmehus" path="res://assets/models/ancient_greece/Spear Blade.fbx" id="314_evhlk"]
+[ext_resource type="PackedScene" uid="uid://bu4xyp8k7f3le" path="res://assets/models/ancient_greece/Spear spike.fbx" id="315_4x5oh"]
+[ext_resource type="PackedScene" uid="uid://dmnqo0a6p1n8l" path="res://assets/models/ancient_greece/Spear Thrower.fbx" id="316_3cror"]
+[ext_resource type="PackedScene" uid="uid://d4gcwkdbxwwu6" path="res://assets/models/ancient_greece/Spear.fbx" id="317_sql7x"]
+[ext_resource type="PackedScene" uid="uid://8ry5m4kkrawm" path="res://assets/models/ancient_greece/Special Shield.fbx" id="318_ag203"]
+[ext_resource type="PackedScene" uid="uid://2jwhtgxubcl1" path="res://assets/models/ancient_greece/Spice Bag.fbx" id="319_jdg82"]
+[ext_resource type="PackedScene" uid="uid://ck1yjoxy344xp" path="res://assets/models/ancient_greece/Spice Bucket.001.fbx" id="320_fhp35"]
+[ext_resource type="PackedScene" uid="uid://bedrn247hkknr" path="res://assets/models/ancient_greece/Spice Bucket.002.fbx" id="321_f0xqc"]
+[ext_resource type="PackedScene" uid="uid://x07wu84yvi7b" path="res://assets/models/ancient_greece/Spice Bucket.fbx" id="322_dnyqb"]
+[ext_resource type="PackedScene" uid="uid://ct4o4fjcy2uoh" path="res://assets/models/ancient_greece/Spike Sword.fbx" id="323_jvxo8"]
+[ext_resource type="PackedScene" uid="uid://ds0otlgrb0xcx" path="res://assets/models/ancient_greece/Spikes.fbx" id="324_cjqyk"]
+[ext_resource type="PackedScene" uid="uid://ce3qadsrheln6" path="res://assets/models/ancient_greece/Splited Long Bread.fbx" id="325_ckeqq"]
+[ext_resource type="PackedScene" uid="uid://d2wggqxhh2mix" path="res://assets/models/ancient_greece/Stable.fbx" id="326_50tcj"]
+[ext_resource type="PackedScene" uid="uid://d0urngxq47w0n" path="res://assets/models/ancient_greece/Stairs.fbx" id="327_3d1yt"]
+[ext_resource type="PackedScene" uid="uid://ppq6b1qlpii0" path="res://assets/models/ancient_greece/Statue Base Small.fbx" id="328_uhd3x"]
+[ext_resource type="PackedScene" uid="uid://enp3lv0k4kr2" path="res://assets/models/ancient_greece/Statue Base.001.fbx" id="329_ue1bp"]
+[ext_resource type="PackedScene" uid="uid://6p8qe2hk6wx3" path="res://assets/models/ancient_greece/Statue Base.002.fbx" id="330_v6qd3"]
+[ext_resource type="PackedScene" uid="uid://b8hmelci4o0qw" path="res://assets/models/ancient_greece/Statue Base.fbx" id="331_qi30a"]
+[ext_resource type="PackedScene" uid="uid://dqjvnk5xvyyb4" path="res://assets/models/ancient_greece/Statue.fbx" id="332_2euw0"]
+[ext_resource type="PackedScene" uid="uid://db7vxiwrd8sga" path="res://assets/models/ancient_greece/Stickle.fbx" id="333_dpt40"]
+[ext_resource type="PackedScene" uid="uid://bi1xp0jq13tlx" path="res://assets/models/ancient_greece/straw bale.fbx" id="334_smg40"]
+[ext_resource type="PackedScene" uid="uid://h506g160segb" path="res://assets/models/ancient_greece/Streetlight.fbx" id="335_0b4te"]
+[ext_resource type="PackedScene" uid="uid://byw3hc8vrktd8" path="res://assets/models/ancient_greece/Strubble.fbx" id="336_egihg"]
+[ext_resource type="PackedScene" uid="uid://db7o14soydhdw" path="res://assets/models/ancient_greece/Sun Clock.fbx" id="337_snwfp"]
+[ext_resource type="PackedScene" uid="uid://8n77thfupiu5" path="res://assets/models/ancient_greece/Sword  One Handed.fbx" id="338_ti8oo"]
+[ext_resource type="PackedScene" uid="uid://fc0ss6cvw4qr" path="res://assets/models/ancient_greece/Sword Gold.fbx" id="339_sn4nj"]
+[ext_resource type="PackedScene" uid="uid://dm43lntbp3702" path="res://assets/models/ancient_greece/Sword Larga.fbx" id="340_ats2t"]
+[ext_resource type="PackedScene" uid="uid://diouj536otxrp" path="res://assets/models/ancient_greece/Target.fbx" id="341_fs0iw"]
+[ext_resource type="PackedScene" uid="uid://cc45u3td5n7ss" path="res://assets/models/ancient_greece/Tebanus Helmet.fbx" id="342_4l24b"]
+[ext_resource type="PackedScene" uid="uid://du6vgu75ps2cg" path="res://assets/models/ancient_greece/Tenple.001.fbx" id="343_dapg3"]
+[ext_resource type="PackedScene" uid="uid://cqbd1e1ujhqyh" path="res://assets/models/ancient_greece/Tenple.002.fbx" id="344_7lh6m"]
+[ext_resource type="PackedScene" uid="uid://dtttsxx5rmfvj" path="res://assets/models/ancient_greece/Tenple.fbx" id="345_0ebg2"]
+[ext_resource type="PackedScene" uid="uid://dence51o35pqp" path="res://assets/models/ancient_greece/Theathre mask.fbx" id="346_fvvi8"]
+[ext_resource type="PackedScene" uid="uid://bm7g1lxpt5mb3" path="res://assets/models/ancient_greece/Thinker.fbx" id="347_a2yks"]
+[ext_resource type="PackedScene" uid="uid://c4ph6yw6mlthg" path="res://assets/models/ancient_greece/Tiara.fbx" id="348_imvs4"]
+[ext_resource type="PackedScene" uid="uid://rwvndc5sojbu" path="res://assets/models/ancient_greece/Titus Arch.fbx" id="349_7am8b"]
+[ext_resource type="PackedScene" uid="uid://djycf75oqqdcf" path="res://assets/models/ancient_greece/Tool table.fbx" id="350_ad7fe"]
+[ext_resource type="PackedScene" uid="uid://b81cs8biujc8m" path="res://assets/models/ancient_greece/Trebuchet.fbx" id="351_pl4p7"]
+[ext_resource type="PackedScene" uid="uid://cunxhrrv0d1an" path="res://assets/models/ancient_greece/Tree Fruits.fbx" id="352_hhbec"]
+[ext_resource type="PackedScene" uid="uid://bo63l34uetsrg" path="res://assets/models/ancient_greece/Tree.001.fbx" id="353_udpji"]
+[ext_resource type="PackedScene" uid="uid://kkxsca0gc52b" path="res://assets/models/ancient_greece/Tree.fbx" id="354_yjmc2"]
+[ext_resource type="PackedScene" uid="uid://0kmgl2nvxv2r" path="res://assets/models/ancient_greece/Triangular Sail.fbx" id="355_0acm4"]
+[ext_resource type="PackedScene" uid="uid://cl6v8u8sgp5we" path="res://assets/models/ancient_greece/Trireme basic.fbx" id="356_poynx"]
+[ext_resource type="PackedScene" uid="uid://bk4jpfb80llwx" path="res://assets/models/ancient_greece/Trireme con double Height.fbx" id="357_rlhqg"]
+[ext_resource type="PackedScene" uid="uid://dnuua7aruvriy" path="res://assets/models/ancient_greece/Trireme Without Sail.fbx" id="358_0itv1"]
+[ext_resource type="PackedScene" uid="uid://ckx1l76wnc45u" path="res://assets/models/ancient_greece/Troy Horse.fbx" id="359_5btxe"]
+[ext_resource type="PackedScene" uid="uid://bb4cu6m173f15" path="res://assets/models/ancient_greece/Trre.fbx" id="360_1gdnu"]
+[ext_resource type="PackedScene" uid="uid://dpftggxwy8hhe" path="res://assets/models/ancient_greece/Tulip Pack.fbx" id="361_n1uui"]
+[ext_resource type="PackedScene" uid="uid://c7axdsrkydlnf" path="res://assets/models/ancient_greece/Tulip.fbx" id="362_7ncv8"]
+[ext_resource type="PackedScene" uid="uid://dhijv68yvkcrk" path="res://assets/models/ancient_greece/Two Floored House.fbx" id="363_5xs3r"]
+[ext_resource type="PackedScene" uid="uid://dsgnnxys8h0v3" path="res://assets/models/ancient_greece/University.fbx" id="364_qos5d"]
+[ext_resource type="PackedScene" uid="uid://dhjvslneuj1o2" path="res://assets/models/ancient_greece/Wall Tower.fbx" id="365_oxt0l"]
+[ext_resource type="PackedScene" uid="uid://dtuwo853qy32o" path="res://assets/models/ancient_greece/War Elephant.fbx" id="366_jxbwh"]
+[ext_resource type="PackedScene" uid="uid://dbtra8tcxtej0" path="res://assets/models/ancient_greece/War Heavy Elephant.003.fbx" id="367_2l0ox"]
+[ext_resource type="PackedScene" uid="uid://juoye2x4alf" path="res://assets/models/ancient_greece/Watchtower.fbx" id="368_ovl8a"]
+[ext_resource type="PackedScene" uid="uid://dyh677w4w7mxr" path="res://assets/models/ancient_greece/Water Ily.fbx" id="369_ft0o5"]
+[ext_resource type="PackedScene" uid="uid://cerlvin3qoqyn" path="res://assets/models/ancient_greece/Water Mill.fbx" id="370_y4lw1"]
+[ext_resource type="PackedScene" uid="uid://g4tcg81x1ye1" path="res://assets/models/ancient_greece/Weapon shelf.fbx" id="371_be50w"]
+[ext_resource type="PackedScene" uid="uid://dgn0lat87i846" path="res://assets/models/ancient_greece/Wedge.fbx" id="372_x4xt1"]
+[ext_resource type="PackedScene" uid="uid://ohjehbg3pyfd" path="res://assets/models/ancient_greece/Well.001.fbx" id="373_87e7e"]
+[ext_resource type="PackedScene" uid="uid://buitkopkff615" path="res://assets/models/ancient_greece/Well.002.fbx" id="374_2bda0"]
+[ext_resource type="PackedScene" uid="uid://cytg2hk6l0qk6" path="res://assets/models/ancient_greece/Well.fbx" id="375_fvox0"]
+[ext_resource type="PackedScene" uid="uid://c0fqdpsnhgynl" path="res://assets/models/ancient_greece/Women holding jar.fbx" id="376_x7x0h"]
+[ext_resource type="PackedScene" uid="uid://dpauuedvqdkoj" path="res://assets/models/ancient_greece/Zeus.fbx" id="377_5r0qi"]
+
+[node name="AncientGreeceLibrary" type="Node3D"]
+
+[node name="Achiles" parent="." instance=ExtResource("1_0fu7j")]
+
+[node name="Afrodita Without arms" parent="." instance=ExtResource("2_tqtdd")]
+
+[node name="Altar_001" parent="." instance=ExtResource("3_7cvq3")]
+
+[node name="Altar" parent="." instance=ExtResource("4_201k1")]
+
+[node name="Amphitheatre" parent="." instance=ExtResource("5_xqkn5")]
+
+[node name="Angel" parent="." instance=ExtResource("6_to3ci")]
+
+[node name="Anvil" parent="." instance=ExtResource("7_j4x4w")]
+
+[node name="Aqueduct" parent="." instance=ExtResource("8_gsnlv")]
+
+[node name="Arabian Shield" parent="." instance=ExtResource("9_cn8qm")]
+
+[node name="Arrow" parent="." instance=ExtResource("10_e3rpn")]
+
+[node name="Artemisa" parent="." instance=ExtResource("11_vxa5w")]
+
+[node name="Aserradero" parent="." instance=ExtResource("12_ybbxd")]
+
+[node name="Asian Shield" parent="." instance=ExtResource("13_eoen6")]
+
+[node name="Athenea" parent="." instance=ExtResource("14_7j11y")]
+
+[node name="Auelos" parent="." instance=ExtResource("15_t0fm8")]
+
+[node name="Axe" parent="." instance=ExtResource("16_s2ihf")]
+
+[node name="Bag" parent="." instance=ExtResource("17_xas7f")]
+
+[node name="Bald and Long Hair" parent="." instance=ExtResource("18_tldb7")]
+
+[node name="Balista_001" parent="." instance=ExtResource("19_rn8kv")]
+
+[node name="Balista" parent="." instance=ExtResource("20_4jtjm")]
+
+[node name="Banner_001" parent="." instance=ExtResource("21_1ccwp")]
+
+[node name="Banner" parent="." instance=ExtResource("22_g41ip")]
+
+[node name="Barracks_001" parent="." instance=ExtResource("23_wrowv")]
+
+[node name="Barracks" parent="." instance=ExtResource("24_ql3xp")]
+
+[node name="Basket_001" parent="." instance=ExtResource("25_pg8ev")]
+
+[node name="Basket_002" parent="." instance=ExtResource("26_shk0j")]
+
+[node name="Basket_003" parent="." instance=ExtResource("27_4jjos")]
+
+[node name="Basket_004" parent="." instance=ExtResource("28_3pnj0")]
+
+[node name="Basket_005" parent="." instance=ExtResource("29_vb82u")]
+
+[node name="Basket_006" parent="." instance=ExtResource("30_w07mw")]
+
+[node name="Basket" parent="." instance=ExtResource("31_k1tbr")]
+
+[node name="Battering Ram" parent="." instance=ExtResource("32_uyik2")]
+
+[node name="Bench" parent="." instance=ExtResource("33_0r5y3")]
+
+[node name="Big Open War Tent" parent="." instance=ExtResource("34_qxiym")]
+
+[node name="Big Torch" parent="." instance=ExtResource("35_nskso")]
+
+[node name="Big War Tent" parent="." instance=ExtResource("36_lwjys")]
+
+[node name="Blacksmith" parent="." instance=ExtResource("37_erljd")]
+
+[node name="Blowe" parent="." instance=ExtResource("38_vhxx4")]
+
+[node name="Blue Jazz Pack" parent="." instance=ExtResource("39_6q5hj")]
+
+[node name="Blue Jazz" parent="." instance=ExtResource("40_vo87j")]
+
+[node name="Bow" parent="." instance=ExtResource("41_oqgyt")]
+
+[node name="Boxing bag" parent="." instance=ExtResource("42_yah2u")]
+
+[node name="Braid" parent="." instance=ExtResource("43_77myg")]
+
+[node name="Bread" parent="." instance=ExtResource("44_3u5y4")]
+
+[node name="Broken 1" parent="." instance=ExtResource("45_itrfs")]
+
+[node name="Broken 2" parent="." instance=ExtResource("46_n4aet")]
+
+[node name="Broken 3" parent="." instance=ExtResource("47_ap6ho")]
+
+[node name="Bush for Pot" parent="." instance=ExtResource("48_xhxdf")]
+
+[node name="Bush_001" parent="." instance=ExtResource("49_lxet3")]
+
+[node name="Bush" parent="." instance=ExtResource("50_c7utc")]
+
+[node name="Cage" parent="." instance=ExtResource("51_qqsms")]
+
+[node name="Campfire" parent="." instance=ExtResource("52_jncej")]
+
+[node name="Carcaj" parent="." instance=ExtResource("53_vxa1o")]
+
+[node name="Carpet Pack" parent="." instance=ExtResource("54_47jbu")]
+
+[node name="Carpet" parent="." instance=ExtResource("55_alg2j")]
+
+[node name="Cart" parent="." instance=ExtResource("56_0ubnj")]
+
+[node name="Catapult" parent="." instance=ExtResource("57_7us34")]
+
+[node name="Chisel" parent="." instance=ExtResource("58_s4rh1")]
+
+[node name="Cilinder cuishon" parent="." instance=ExtResource("59_3hoxj")]
+
+[node name="Circle bench" parent="." instance=ExtResource("60_pie11")]
+
+[node name="Circular Table" parent="." instance=ExtResource("61_cdrjp")]
+
+[node name="Closed Barrel" parent="." instance=ExtResource("62_py6y1")]
+
+[node name="Closed Scroll" parent="." instance=ExtResource("63_u7mli")]
+
+[node name="Clothes line" parent="." instance=ExtResource("64_42ygb")]
+
+[node name="Clover_001" parent="." instance=ExtResource("65_i4mn1")]
+
+[node name="Clover" parent="." instance=ExtResource("66_ke6xn")]
+
+[node name="Coblestone" parent="." instance=ExtResource("67_8ggtp")]
+
+[node name="Construction Tool" parent="." instance=ExtResource("68_f2qjf")]
+
+[node name="Corintious Helmet" parent="." instance=ExtResource("69_ebfew")]
+
+[node name="Corintius Pilar" parent="." instance=ExtResource("70_fup51")]
+
+[node name="Crown" parent="." instance=ExtResource("71_cfu7q")]
+
+[node name="Cuishon" parent="." instance=ExtResource("72_m04cn")]
+
+[node name="Cup" parent="." instance=ExtResource("73_s35rg")]
+
+[node name="Cushion Seat" parent="." instance=ExtResource("74_akyug")]
+
+[node name="Daisy Pack" parent="." instance=ExtResource("75_24efa")]
+
+[node name="Daisy" parent="." instance=ExtResource("76_jmklm")]
+
+[node name="Dead Hoplite" parent="." instance=ExtResource("77_onbfk")]
+
+[node name="Demeter" parent="." instance=ExtResource("78_k7xaf")]
+
+[node name="Discobolo" parent="." instance=ExtResource("79_oy86h")]
+
+[node name="Dock" parent="." instance=ExtResource("80_3i3m8")]
+
+[node name="Double Axe" parent="." instance=ExtResource("81_famt4")]
+
+[node name="Dummie" parent="." instance=ExtResource("82_e07rf")]
+
+[node name="Elephant" parent="." instance=ExtResource("83_b43kj")]
+
+[node name="F Archer Armor" parent="." instance=ExtResource("84_2ldft")]
+
+[node name="F Atheniens Hoplite" parent="." instance=ExtResource("85_simq1")]
+
+[node name="F Cartago Armor" parent="." instance=ExtResource("86_qlgl1")]
+
+[node name="F Double Part Dress" parent="." instance=ExtResource("87_duyxy")]
+
+[node name="F Dress with robe" parent="." instance=ExtResource("88_uq8rk")]
+
+[node name="F Dress with shoulder robe" parent="." instance=ExtResource("89_x8elf")]
+
+[node name="F Gladiator Armor" parent="." instance=ExtResource("90_w5j34")]
+
+[node name="F Greek Archer" parent="." instance=ExtResource("91_ugc5n")]
+
+[node name="F Greek Inmortal" parent="." instance=ExtResource("92_l6bpv")]
+
+[node name="F Greek Pletast" parent="." instance=ExtResource("93_x1omx")]
+
+[node name="F Post Mario Spartan" parent="." instance=ExtResource("94_rdcxa")]
+
+[node name="F Pre Mario Spartan" parent="." instance=ExtResource("95_wf68f")]
+
+[node name="F Priest" parent="." instance=ExtResource("96_22cl4")]
+
+[node name="F Slave_001" parent="." instance=ExtResource("97_8if3q")]
+
+[node name="F Slave" parent="." instance=ExtResource("98_v2scw")]
+
+[node name="F Splited Dress" parent="." instance=ExtResource("99_i8mnh")]
+
+[node name="Farm Tool" parent="." instance=ExtResource("100_q1c02")]
+
+[node name="Farm" parent="." instance=ExtResource("101_3s4ex")]
+
+[node name="Farmer Hat" parent="." instance=ExtResource("102_o3jjx")]
+
+[node name="female" parent="." instance=ExtResource("103_xtnn7")]
+
+[node name="Fern" parent="." instance=ExtResource("104_bdmm3")]
+
+[node name="Fish line" parent="." instance=ExtResource("105_74lec")]
+
+[node name="Fishing boat" parent="." instance=ExtResource("106_efqyh")]
+
+[node name="Flag" parent="." instance=ExtResource("107_m7nbx")]
+
+[node name="Floor Torch" parent="." instance=ExtResource("108_ad3oc")]
+
+[node name="Flower Bush" parent="." instance=ExtResource("109_c7iva")]
+
+[node name="Fountain_001" parent="." instance=ExtResource("110_mib0j")]
+
+[node name="Fountain_002" parent="." instance=ExtResource("111_ot7hg")]
+
+[node name="Fountain" parent="." instance=ExtResource("112_rhkjb")]
+
+[node name="Furnace" parent="." instance=ExtResource("113_ik7co")]
+
+[node name="Goatee" parent="." instance=ExtResource("114_mum2v")]
+
+[node name="Granary" parent="." instance=ExtResource("115_jsijo")]
+
+[node name="Grape Farm" parent="." instance=ExtResource("116_ampno")]
+
+[node name="Grass" parent="." instance=ExtResource("117_vxbrp")]
+
+[node name="Grindstone" parent="." instance=ExtResource("118_4sfxd")]
+
+[node name="Hades" parent="." instance=ExtResource("119_2ly1b")]
+
+[node name="Hair Bun High" parent="." instance=ExtResource("120_dobnq")]
+
+[node name="Hair Bun Low" parent="." instance=ExtResource("121_oo4nd")]
+
+[node name="Hair Bun Mid_001" parent="." instance=ExtResource("122_1hgma")]
+
+[node name="Hair Bun Mid" parent="." instance=ExtResource("123_023cw")]
+
+[node name="Hair Bun Ornament" parent="." instance=ExtResource("124_pfhwt")]
+
+[node name="Hair Tiara" parent="." instance=ExtResource("125_0bn8b")]
+
+[node name="Hair Upsweep_001" parent="." instance=ExtResource("126_hsmn4")]
+
+[node name="Hair Upsweep" parent="." instance=ExtResource("127_rghxi")]
+
+[node name="Half Bald" parent="." instance=ExtResource("128_tpu5d")]
+
+[node name="Half-done Statue" parent="." instance=ExtResource("129_k3msm")]
+
+[node name="Hanging Flag" parent="." instance=ExtResource("130_d0i5g")]
+
+[node name="Hay bal" parent="." instance=ExtResource("131_q2d0m")]
+
+[node name="Hay pack" parent="." instance=ExtResource("132_fgivj")]
+
+[node name="Hay" parent="." instance=ExtResource("133_akgj8")]
+
+[node name="Heavy War Horse" parent="." instance=ExtResource("134_sfb08")]
+
+[node name="Helmet 650 BC" parent="." instance=ExtResource("135_mt4fl")]
+
+[node name="Helmet Aquiles" parent="." instance=ExtResource("136_21jc8")]
+
+[node name="Helmet Archer" parent="." instance=ExtResource("137_s6xh8")]
+
+[node name="Helmet Atheniens" parent="." instance=ExtResource("138_mfbmw")]
+
+[node name="Helmet Face Mask" parent="." instance=ExtResource("139_lvem1")]
+
+[node name="Helmet Horizontal Mohawk" parent="." instance=ExtResource("140_qdamu")]
+
+[node name="Helmet Lateral Mohawk" parent="." instance=ExtResource("141_u4x32")]
+
+[node name="Helmet Long Mohawk" parent="." instance=ExtResource("142_mi0hf")]
+
+[node name="Helmet Mohawk" parent="." instance=ExtResource("143_cyhwt")]
+
+[node name="Helmet Without Mohawk" parent="." instance=ExtResource("144_aoxmf")]
+
+[node name="Hera" parent="." instance=ExtResource("145_gdv0j")]
+
+[node name="Hercules" parent="." instance=ExtResource("146_m0qtn")]
+
+[node name="Hermes_001" parent="." instance=ExtResource("147_ehlhu")]
+
+[node name="Hermes" parent="." instance=ExtResource("148_bood5")]
+
+[node name="Hidra Jar" parent="." instance=ExtResource("149_ja7tw")]
+
+[node name="Hippodrome " parent="." instance=ExtResource("150_3fgn1")]
+
+[node name="Holding Shield" parent="." instance=ExtResource("151_xpl7g")]
+
+[node name="Hoplita" parent="." instance=ExtResource("152_atm0v")]
+
+[node name="Hornament Crown" parent="." instance=ExtResource("153_cbuoq")]
+
+[node name="Horse Cart" parent="." instance=ExtResource("154_en5mj")]
+
+[node name="Horse_001" parent="." instance=ExtResource("155_5qhm2")]
+
+[node name="Horse" parent="." instance=ExtResource("156_ka6ps")]
+
+[node name="House with vegetable garden" parent="." instance=ExtResource("157_hordv")]
+
+[node name="House_001" parent="." instance=ExtResource("158_lx8er")]
+
+[node name="House_002" parent="." instance=ExtResource("159_j8lwy")]
+
+[node name="House_003" parent="." instance=ExtResource("160_xvhlh")]
+
+[node name="House_004" parent="." instance=ExtResource("161_4w7cb")]
+
+[node name="House_005" parent="." instance=ExtResource("162_o16ee")]
+
+[node name="House_006" parent="." instance=ExtResource("163_k8dcv")]
+
+[node name="House" parent="." instance=ExtResource("164_h3d15")]
+
+[node name="Impaled" parent="." instance=ExtResource("165_jwueg")]
+
+[node name="Indian shield" parent="." instance=ExtResource("166_o0gtu")]
+
+[node name="Infantery" parent="." instance=ExtResource("167_wm6tu")]
+
+[node name="Jar on the shelf" parent="." instance=ExtResource("168_djtjg")]
+
+[node name="Jar_001" parent="." instance=ExtResource("169_1g6gf")]
+
+[node name="Jar_002" parent="." instance=ExtResource("170_lr2vj")]
+
+[node name="Jar_003" parent="." instance=ExtResource("171_cwi7o")]
+
+[node name="Jar_004" parent="." instance=ExtResource("172_egir6")]
+
+[node name="Jar_005" parent="." instance=ExtResource("173_ke4aq")]
+
+[node name="Jar_006" parent="." instance=ExtResource("174_h7bd2")]
+
+[node name="Jar_007" parent="." instance=ExtResource("175_yui53")]
+
+[node name="Jar_008" parent="." instance=ExtResource("176_jxwqb")]
+
+[node name="Jar_009" parent="." instance=ExtResource("177_wfwav")]
+
+[node name="Jar" parent="." instance=ExtResource("178_siijn")]
+
+[node name="Jardinera" parent="." instance=ExtResource("179_x0138")]
+
+[node name="Kegel Illerian" parent="." instance=ExtResource("180_hkcrb")]
+
+[node name="Knife" parent="." instance=ExtResource("181_egfnt")]
+
+[node name="Large Sword" parent="." instance=ExtResource("182_rpk0v")]
+
+[node name="Leaf Crown" parent="." instance=ExtResource("183_gwfmc")]
+
+[node name="Lion Shield" parent="." instance=ExtResource("184_wy6w7")]
+
+[node name="Lion" parent="." instance=ExtResource("185_fn6us")]
+
+[node name="Lira" parent="." instance=ExtResource("186_1becj")]
+
+[node name="Log" parent="." instance=ExtResource("187_nyfg4")]
+
+[node name="Long Bread" parent="." instance=ExtResource("188_gqwuo")]
+
+[node name="Long Hair_001" parent="." instance=ExtResource("189_ilwry")]
+
+[node name="Long Hair" parent="." instance=ExtResource("190_uj7pt")]
+
+[node name="Long house with sunshade" parent="." instance=ExtResource("191_8upxb")]
+
+[node name="Loom" parent="." instance=ExtResource("192_6a1h4")]
+
+[node name="Low braid" parent="." instance=ExtResource("193_q2ygy")]
+
+[node name="Low Ponytail" parent="." instance=ExtResource("194_jolhv")]
+
+[node name="M  Pre Mario Spartan" parent="." instance=ExtResource("195_cyobs")]
+
+[node name="M Achilles" parent="." instance=ExtResource("196_ku1qj")]
+
+[node name="M Athenian Hoplite" parent="." instance=ExtResource("197_sueua")]
+
+[node name="M Cartago Armor" parent="." instance=ExtResource("198_modk3")]
+
+[node name="M Citizen Fisherman" parent="." instance=ExtResource("199_spdrv")]
+
+[node name="M Citizen Shorts" parent="." instance=ExtResource("200_tkprd")]
+
+[node name="M Citizen Side Robe" parent="." instance=ExtResource("201_np13b")]
+
+[node name="M Citizen" parent="." instance=ExtResource("202_oj145")]
+
+[node name="M Cretens Archer" parent="." instance=ExtResource("203_ggxyw")]
+
+[node name="M Espartanos Falda" parent="." instance=ExtResource("204_aywgh")]
+
+[node name="M Gladiator Armor" parent="." instance=ExtResource("205_r4ip3")]
+
+[node name="M Greek Archer" parent="." instance=ExtResource("206_8i7ql")]
+
+[node name="M Greek Inmortal" parent="." instance=ExtResource("207_u7nh0")]
+
+[node name="M Greek Peltast" parent="." instance=ExtResource("208_vs1tw")]
+
+[node name="M Normal Citizen " parent="." instance=ExtResource("209_sl07e")]
+
+[node name="M Post Mario Spartan" parent="." instance=ExtResource("210_8duvb")]
+
+[node name="M Skirt" parent="." instance=ExtResource("211_25hwa")]
+
+[node name="M Slave" parent="." instance=ExtResource("212_wqr6t")]
+
+[node name="M Sword Corintius Hoplite" parent="." instance=ExtResource("213_jsk2e")]
+
+[node name="M Theatre Dress" parent="." instance=ExtResource("214_ud0u5")]
+
+[node name="male" parent="." instance=ExtResource("215_y4dad")]
+
+[node name="Mallet_001" parent="." instance=ExtResource("216_37hkg")]
+
+[node name="Mallet_002" parent="." instance=ExtResource("217_dihu1")]
+
+[node name="Mallet" parent="." instance=ExtResource("218_5e7y7")]
+
+[node name="Map with Table" parent="." instance=ExtResource("219_ubnhp")]
+
+[node name="Mazo Grande" parent="." instance=ExtResource("220_776tf")]
+
+[node name="Medusa Bust" parent="." instance=ExtResource("221_4oyn7")]
+
+[node name="Mid Hair" parent="." instance=ExtResource("222_jmac3")]
+
+[node name="Mill" parent="." instance=ExtResource("223_7w32j")]
+
+[node name="Money Bag" parent="." instance=ExtResource("224_8irye")]
+
+[node name="Monumental Jar" parent="." instance=ExtResource("225_jkkg8")]
+
+[node name="Monumental Torch" parent="." instance=ExtResource("226_occtm")]
+
+[node name="Moon Shield" parent="." instance=ExtResource("227_btpfq")]
+
+[node name="Moustache" parent="." instance=ExtResource("228_e6t8f")]
+
+[node name="Mushroom_001" parent="." instance=ExtResource("229_be3bj")]
+
+[node name="Mushroom_002" parent="." instance=ExtResource("230_e0rxm")]
+
+[node name="Mushroom_003" parent="." instance=ExtResource("231_ocu5u")]
+
+[node name="Mushroom_004" parent="." instance=ExtResource("232_tfyvr")]
+
+[node name="Mushroom" parent="." instance=ExtResource("233_rv1i7")]
+
+[node name="No leaf Tree_001" parent="." instance=ExtResource("234_dohma")]
+
+[node name="No leaf Tree" parent="." instance=ExtResource("235_1dp82")]
+
+[node name="Omph" parent="." instance=ExtResource("236_pchof")]
+
+[node name="Opened Barrel" parent="." instance=ExtResource("237_bpxdb")]
+
+[node name="Opened Scroll" parent="." instance=ExtResource("238_kinq6")]
+
+[node name="Oraculus" parent="." instance=ExtResource("239_v1m8n")]
+
+[node name="Oud" parent="." instance=ExtResource("240_1gy2k")]
+
+[node name="Palace" parent="." instance=ExtResource("241_1bkqq")]
+
+[node name="Palm_001" parent="." instance=ExtResource("242_ppxwa")]
+
+[node name="Palm" parent="." instance=ExtResource("243_4vtqo")]
+
+[node name="Pan flute" parent="." instance=ExtResource("244_5cdll")]
+
+[node name="Pandereta" parent="." instance=ExtResource("245_b7tf4")]
+
+[node name="Partenon" parent="." instance=ExtResource("246_hny6g")]
+
+[node name="Pelo Sin Barva" parent="." instance=ExtResource("247_1noc3")]
+
+[node name="PeltastShield" parent="." instance=ExtResource("248_n5y2k")]
+
+[node name="Pick" parent="." instance=ExtResource("249_jn2m1")]
+
+[node name="Pickaxe" parent="." instance=ExtResource("250_r14bj")]
+
+[node name="Pilar" parent="." instance=ExtResource("251_pcwgy")]
+
+[node name="Pine_001" parent="." instance=ExtResource("252_ub3eq")]
+
+[node name="Pine_002" parent="." instance=ExtResource("253_5vabv")]
+
+[node name="Pine" parent="." instance=ExtResource("254_ugm1o")]
+
+[node name="Poseidon" parent="." instance=ExtResource("255_bo4gn")]
+
+[node name="Potter" parent="." instance=ExtResource("256_r38c7")]
+
+[node name="Preparius Banner" parent="." instance=ExtResource("257_6oc5o")]
+
+[node name="Puente" parent="." instance=ExtResource("258_ifryw")]
+
+[node name="Puerta De Muralla" parent="." instance=ExtResource("259_1wow1")]
+
+[node name="Railing" parent="." instance=ExtResource("260_bswjo")]
+
+[node name="Rake" parent="." instance=ExtResource("261_0x1h7")]
+
+[node name="Riding Horse" parent="." instance=ExtResource("262_nj8nr")]
+
+[node name="rock_002" parent="." instance=ExtResource("263_slwt0")]
+
+[node name="rock_005" parent="." instance=ExtResource("264_ntw3y")]
+
+[node name="rock_006" parent="." instance=ExtResource("265_03v0m")]
+
+[node name="rock_007" parent="." instance=ExtResource("266_hvoir")]
+
+[node name="rock_008" parent="." instance=ExtResource("267_5wwgn")]
+
+[node name="rock_009" parent="." instance=ExtResource("268_3lf2v")]
+
+[node name="rock_010" parent="." instance=ExtResource("269_m5hd0")]
+
+[node name="rock_012" parent="." instance=ExtResource("270_7qo7n")]
+
+[node name="rock_013" parent="." instance=ExtResource("271_x456r")]
+
+[node name="rock_014" parent="." instance=ExtResource("272_00s7b")]
+
+[node name="rock_015" parent="." instance=ExtResource("273_5sfyj")]
+
+[node name="rock_016" parent="." instance=ExtResource("274_aex5m")]
+
+[node name="rock" parent="." instance=ExtResource("275_8idp2")]
+
+[node name="Rodas Colose" parent="." instance=ExtResource("276_blfdw")]
+
+[node name="Roman Shield" parent="." instance=ExtResource("277_25kqs")]
+
+[node name="Rowerboat con cabina" parent="." instance=ExtResource("278_jn601")]
+
+[node name="Rowerboat con Toldo" parent="." instance=ExtResource("279_uka3r")]
+
+[node name="Ruined Pillar_001" parent="." instance=ExtResource("280_xx1t1")]
+
+[node name="Ruined Pillar" parent="." instance=ExtResource("281_kwman")]
+
+[node name="Sailboat basic" parent="." instance=ExtResource("282_xcdse")]
+
+[node name="Sailboat Duo" parent="." instance=ExtResource("283_saf5v")]
+
+[node name="Sailboat with cublicle" parent="." instance=ExtResource("284_abk4y")]
+
+[node name="Salpinx" parent="." instance=ExtResource("285_02u3s")]
+
+[node name="Scroll Reader" parent="." instance=ExtResource("286_h5pw7")]
+
+[node name="Scythe" parent="." instance=ExtResource("287_dtnga")]
+
+[node name="Seat Zeus" parent="." instance=ExtResource("288_fyvfw")]
+
+[node name="Seat_001" parent="." instance=ExtResource("289_lmiqq")]
+
+[node name="Seat" parent="." instance=ExtResource("290_olb7o")]
+
+[node name="Secondary Seat Olimpus" parent="." instance=ExtResource("291_3ufpq")]
+
+[node name="Senate" parent="." instance=ExtResource("292_lpsiq")]
+
+[node name="Shelves" parent="." instance=ExtResource("293_6153u")]
+
+[node name="Shield SquareRound" parent="." instance=ExtResource("294_17s7l")]
+
+[node name="Shield_002" parent="." instance=ExtResource("295_eg7ic")]
+
+[node name="Shield_003" parent="." instance=ExtResource("296_dp01g")]
+
+[node name="Shield_008" parent="." instance=ExtResource("297_ppd4h")]
+
+[node name="Shop Box" parent="." instance=ExtResource("298_tgnh6")]
+
+[node name="Shop_001" parent="." instance=ExtResource("299_6sijd")]
+
+[node name="Shop" parent="." instance=ExtResource("300_tq5u4")]
+
+[node name="Shovel" parent="." instance=ExtResource("301_kbf7v")]
+
+[node name="Sideburn" parent="." instance=ExtResource("302_6sl28")]
+
+[node name="Siege Tower" parent="." instance=ExtResource("303_kv51h")]
+
+[node name="Silo" parent="." instance=ExtResource("304_0l6iw")]
+
+[node name="Sistrum" parent="." instance=ExtResource("305_tt7yp")]
+
+[node name="Slope house" parent="." instance=ExtResource("306_3tlh0")]
+
+[node name="Small Tent" parent="." instance=ExtResource("307_jr1y4")]
+
+[node name="Sofa" parent="." instance=ExtResource("308_fbhjq")]
+
+[node name="Spartan Mohawk Helmet " parent="." instance=ExtResource("309_mncpv")]
+
+[node name="Spartan Satue" parent="." instance=ExtResource("310_vetm5")]
+
+[node name="Spartan Shield" parent="." instance=ExtResource("311_176g0")]
+
+[node name="Spartan Sword _001" parent="." instance=ExtResource("312_ynt20")]
+
+[node name="Spartan Sword " parent="." instance=ExtResource("313_doa2c")]
+
+[node name="Spear Blade" parent="." instance=ExtResource("314_evhlk")]
+
+[node name="Spear spike" parent="." instance=ExtResource("315_4x5oh")]
+
+[node name="Spear Thrower" parent="." instance=ExtResource("316_3cror")]
+
+[node name="Spear" parent="." instance=ExtResource("317_sql7x")]
+
+[node name="Special Shield" parent="." instance=ExtResource("318_ag203")]
+
+[node name="Spice Bag" parent="." instance=ExtResource("319_jdg82")]
+
+[node name="Spice Bucket_001" parent="." instance=ExtResource("320_fhp35")]
+
+[node name="Spice Bucket_002" parent="." instance=ExtResource("321_f0xqc")]
+
+[node name="Spice Bucket" parent="." instance=ExtResource("322_dnyqb")]
+
+[node name="Spike Sword" parent="." instance=ExtResource("323_jvxo8")]
+
+[node name="Spikes" parent="." instance=ExtResource("324_cjqyk")]
+
+[node name="Splited Long Bread" parent="." instance=ExtResource("325_ckeqq")]
+
+[node name="Stable" parent="." instance=ExtResource("326_50tcj")]
+
+[node name="Stairs" parent="." instance=ExtResource("327_3d1yt")]
+
+[node name="Statue Base Small" parent="." instance=ExtResource("328_uhd3x")]
+
+[node name="Statue Base_001" parent="." instance=ExtResource("329_ue1bp")]
+
+[node name="Statue Base_002" parent="." instance=ExtResource("330_v6qd3")]
+
+[node name="Statue Base" parent="." instance=ExtResource("331_qi30a")]
+
+[node name="Statue" parent="." instance=ExtResource("332_2euw0")]
+
+[node name="Stickle" parent="." instance=ExtResource("333_dpt40")]
+
+[node name="straw bale" parent="." instance=ExtResource("334_smg40")]
+
+[node name="Streetlight" parent="." instance=ExtResource("335_0b4te")]
+
+[node name="Strubble" parent="." instance=ExtResource("336_egihg")]
+
+[node name="Sun Clock" parent="." instance=ExtResource("337_snwfp")]
+
+[node name="Sword  One Handed" parent="." instance=ExtResource("338_ti8oo")]
+
+[node name="Sword Gold" parent="." instance=ExtResource("339_sn4nj")]
+
+[node name="Sword Larga" parent="." instance=ExtResource("340_ats2t")]
+
+[node name="Target" parent="." instance=ExtResource("341_fs0iw")]
+
+[node name="Tebanus Helmet" parent="." instance=ExtResource("342_4l24b")]
+
+[node name="Tenple_001" parent="." instance=ExtResource("343_dapg3")]
+
+[node name="Tenple_002" parent="." instance=ExtResource("344_7lh6m")]
+
+[node name="Tenple" parent="." instance=ExtResource("345_0ebg2")]
+
+[node name="Theathre mask" parent="." instance=ExtResource("346_fvvi8")]
+
+[node name="Thinker" parent="." instance=ExtResource("347_a2yks")]
+
+[node name="Tiara" parent="." instance=ExtResource("348_imvs4")]
+
+[node name="Titus Arch" parent="." instance=ExtResource("349_7am8b")]
+
+[node name="Tool table" parent="." instance=ExtResource("350_ad7fe")]
+
+[node name="Trebuchet" parent="." instance=ExtResource("351_pl4p7")]
+
+[node name="Tree Fruits" parent="." instance=ExtResource("352_hhbec")]
+
+[node name="Tree_001" parent="." instance=ExtResource("353_udpji")]
+
+[node name="Tree" parent="." instance=ExtResource("354_yjmc2")]
+
+[node name="Triangular Sail" parent="." instance=ExtResource("355_0acm4")]
+
+[node name="Trireme basic" parent="." instance=ExtResource("356_poynx")]
+
+[node name="Trireme con double Height" parent="." instance=ExtResource("357_rlhqg")]
+
+[node name="Trireme Without Sail" parent="." instance=ExtResource("358_0itv1")]
+
+[node name="Troy Horse" parent="." instance=ExtResource("359_5btxe")]
+
+[node name="Trre" parent="." instance=ExtResource("360_1gdnu")]
+
+[node name="Tulip Pack" parent="." instance=ExtResource("361_n1uui")]
+
+[node name="Tulip" parent="." instance=ExtResource("362_7ncv8")]
+
+[node name="Two Floored House" parent="." instance=ExtResource("363_5xs3r")]
+
+[node name="University" parent="." instance=ExtResource("364_qos5d")]
+
+[node name="Wall Tower" parent="." instance=ExtResource("365_oxt0l")]
+
+[node name="War Elephant" parent="." instance=ExtResource("366_jxbwh")]
+
+[node name="War Heavy Elephant_003" parent="." instance=ExtResource("367_2l0ox")]
+
+[node name="Watchtower" parent="." instance=ExtResource("368_ovl8a")]
+
+[node name="Water Ily" parent="." instance=ExtResource("369_ft0o5")]
+
+[node name="Water Mill" parent="." instance=ExtResource("370_y4lw1")]
+
+[node name="Weapon shelf" parent="." instance=ExtResource("371_be50w")]
+
+[node name="Wedge" parent="." instance=ExtResource("372_x4xt1")]
+
+[node name="Well_001" parent="." instance=ExtResource("373_87e7e")]
+
+[node name="Well_002" parent="." instance=ExtResource("374_2bda0")]
+
+[node name="Well" parent="." instance=ExtResource("375_fvox0")]
+
+[node name="Women holding jar" parent="." instance=ExtResource("376_x7x0h")]
+
+[node name="Zeus" parent="." instance=ExtResource("377_5r0qi")]
