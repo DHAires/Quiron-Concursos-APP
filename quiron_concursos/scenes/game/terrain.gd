@@ -36,7 +36,7 @@ func _spwan_terrain(offset: float) -> void:
 	elif _terrain_generated % 2 == 0:
 		new_terrain = _terrains[1].instantiate()
 	else:
-		new_terrain = _terrains[randi_range(2, 3)].instantiate()
+		new_terrain = _terrains[2].instantiate()
 	
 	new_terrain.position.z = offset
 	

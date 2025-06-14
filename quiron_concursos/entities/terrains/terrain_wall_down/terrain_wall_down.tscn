@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://28ehvkwppwwr"]
 
 [ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://entities/terrains/terrain.tscn" id="1_bpbe5"]
-[ext_resource type="PackedScene" uid="uid://b8sf2gy2ada4g" path="res://entities/obstacles/column/column.tscn" id="2_rrp5j"]
+[ext_resource type="PackedScene" uid="uid://b8sf2gy2ada4g" path="res://entities/obstacles/pilar/pilar.tscn" id="2_rrp5j"]
 
 [node name="TerrainWallDown" type="Node3D"]
 
