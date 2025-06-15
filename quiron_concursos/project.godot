@@ -14,7 +14,7 @@ config/name="Quiron Concursos"
 run/main_scene="uid://bv4ms2osfdvna"
 config/features=PackedStringArray("4.4", "Mobile")
 run/max_fps=30
-config/icon="res://icon.svg"
+config/icon="uid://3g6jc2qijd2f"
 
 [autoload]
 
