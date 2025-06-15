@@ -1,0 +1,73 @@
+[gd_scene load_steps=11 format=3 uid="uid://btloavxjymfr3"]
+
+[ext_resource type="Texture2D" uid="uid://dsqye8xraalpt" path="res://assets/textures/bricks.png" id="1_4hpam"]
+[ext_resource type="Texture2D" uid="uid://c4q8k1olncxs3" path="res://assets/textures/grass.png" id="2_1y5tg"]
+[ext_resource type="MeshLibrary" uid="uid://xh3ap5famcau" path="res://library/grid_maps/ancient_greece/ancient_greece_library.tres" id="3_1y5tg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o8mb8"]
+albedo_texture = ExtResource("1_4hpam")
+uv1_triplanar = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ywsww"]
+material = SubResource("StandardMaterial3D_o8mb8")
+size = Vector2(10, 30)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_lqt8k"]
+data = PackedVector3Array(5, 0, 15, -5, 0, 15, 5, 0, -15, -5, 0, 15, -5, 0, -15, 5, 0, -15)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4hpam"]
+albedo_texture = ExtResource("2_1y5tg")
+uv1_triplanar = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_tkgkw"]
+material = SubResource("StandardMaterial3D_4hpam")
+size = Vector2(30, 30)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_17vog"]
+albedo_texture = ExtResource("1_4hpam")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_em14m"]
+material = SubResource("StandardMaterial3D_17vog")
+size = Vector3(1, 1, 30)
+
+[node name="TerrainProps" type="Node3D"]
+
+[node name="Floors" type="Node3D" parent="."]
+
+[node name="Floor" type="MeshInstance3D" parent="Floors"]
+mesh = SubResource("PlaneMesh_ywsww")
+skeleton = NodePath("../..")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Floors/Floor"]
+collision_mask = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floors/Floor/StaticBody3D"]
+shape = SubResource("ConcavePolygonShape3D_lqt8k")
+
+[node name="FloorGrassLeft" type="MeshInstance3D" parent="Floors"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, 0)
+mesh = SubResource("PlaneMesh_tkgkw")
+skeleton = NodePath("../..")
+
+[node name="FloorGrassRight" type="MeshInstance3D" parent="Floors"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 0)
+mesh = SubResource("PlaneMesh_tkgkw")
+skeleton = NodePath("../..")
+
+[node name="Props" type="Node3D" parent="."]
+
+[node name="BrickLeft" type="MeshInstance3D" parent="Props"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 0)
+mesh = SubResource("BoxMesh_em14m")
+
+[node name="BrickRight" type="MeshInstance3D" parent="Props"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
+mesh = SubResource("BoxMesh_em14m")
+
+[node name="GridMap" type="GridMap" parent="."]
+mesh_library = ExtResource("3_1y5tg")
+cell_size = Vector3(1, 1, 1)
+cell_center_x = false
+cell_center_y = false
+cell_center_z = false

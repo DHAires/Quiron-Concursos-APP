@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://ddchxmbhvo6wa"]
+
+[ext_resource type="PackedScene" uid="uid://btloavxjymfr3" path="res://entities/terrains/terrain_props.tscn" id="1_a1560"]
+
+[node name="TerrainProps03" instance=ExtResource("1_a1560")]
+
+[node name="GridMap" parent="." index="2"]
+data = {
+"cells": PackedInt32Array(24, 65535, 3, 65513, 3, 1048612, 65522, 9, 1048631, 12, 8, 1048623, 11, 65526, 1048623, 65524, 65533, 1048623, 65519, 65534, 1048637, 65521, 65532, 1048637, 65527, 7, 1048637, 65523, 65526, 104, 11, 65530, 116, 9, 4, 116, 65528, 65530, 116, 65526, 1, 116)
+}

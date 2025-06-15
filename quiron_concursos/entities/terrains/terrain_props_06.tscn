@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://p173cx4pj5ml"]
+
+[ext_resource type="PackedScene" uid="uid://btloavxjymfr3" path="res://entities/terrains/terrain_props.tscn" id="1_cog65"]
+
+[node name="TerrainProps06" instance=ExtResource("1_cog65")]
+
+[node name="GridMap" parent="." index="2"]
+data = {
+"cells": PackedInt32Array(65511, 65535, 1441949, 27, 65535, 1048926, 13, 65526, 349, 22, 65526, 349, 18, 8, 372)
+}
+metadata/_editor_floor_ = Vector3(0, 0, 0)

@@ -1,82 +1,28 @@
-[gd_scene load_steps=12 format=3 uid="uid://dcquwsg4jvhsf"]
+[gd_scene load_steps=13 format=3 uid="uid://dcquwsg4jvhsf"]
 
-[ext_resource type="Texture2D" uid="uid://dsqye8xraalpt" path="res://assets/textures/bricks.png" id="1_17vog"]
-[ext_resource type="Texture2D" uid="uid://c4q8k1olncxs3" path="res://assets/textures/grass.png" id="2_achxo"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o8mb8"]
-albedo_texture = ExtResource("1_17vog")
-uv1_triplanar = true
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_o2n1y"]
-material = SubResource("StandardMaterial3D_o8mb8")
-size = Vector2(10, 30)
-
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_6r3ac"]
-data = PackedVector3Array(5, 0, 15, -5, 0, 15, 5, 0, -15, -5, 0, 15, -5, 0, -15, 5, 0, -15)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_knfyq"]
-albedo_texture = ExtResource("2_achxo")
-uv1_triplanar = true
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_8ut04"]
-material = SubResource("StandardMaterial3D_knfyq")
-size = Vector2(50, 30)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_17vog"]
-albedo_texture = ExtResource("1_17vog")
-uv1_triplanar = true
-
-[sub_resource type="BoxMesh" id="BoxMesh_17vog"]
-material = SubResource("StandardMaterial3D_17vog")
-size = Vector3(1, 1, 30)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o2n1y"]
-albedo_texture = ExtResource("1_17vog")
-uv1_triplanar = true
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_17vog"]
-material = SubResource("StandardMaterial3D_o2n1y")
-radius = 1.0
-height = 40.0
+[ext_resource type="MeshLibrary" uid="uid://xh3ap5famcau" path="res://library/grid_maps/ancient_greece/ancient_greece_library.tres" id="1_17vog"]
+[ext_resource type="PackedScene" uid="uid://dq8nkryli2fwd" path="res://entities/terrains/terrain_props_01.tscn" id="1_jdmkc"]
+[ext_resource type="Script" uid="uid://yxn8h2o8aged" path="res://entities/terrains/terrain.gd" id="1_rr17t"]
+[ext_resource type="PackedScene" uid="uid://djpcavon4cv1c" path="res://entities/terrains/terrain_props_02.tscn" id="3_achxo"]
+[ext_resource type="PackedScene" uid="uid://ddchxmbhvo6wa" path="res://entities/terrains/terrain_props_03.tscn" id="4_o2n1y"]
+[ext_resource type="PackedScene" uid="uid://cpi1tmd2x6l26" path="res://entities/terrains/terrain_props_04.tscn" id="5_6r3ac"]
+[ext_resource type="PackedScene" uid="uid://dwiuava025buo" path="res://entities/terrains/terrain_props_05.tscn" id="6_8ut04"]
+[ext_resource type="PackedScene" uid="uid://p173cx4pj5ml" path="res://entities/terrains/terrain_props_06.tscn" id="7_vjpf2"]
+[ext_resource type="PackedScene" uid="uid://1fei2htxrvno" path="res://entities/terrains/terrain_props_07.tscn" id="8_02ani"]
+[ext_resource type="PackedScene" uid="uid://2fewugtehbd7" path="res://entities/terrains/terrain_props_08.tscn" id="9_fp0mf"]
+[ext_resource type="PackedScene" uid="uid://cuphp5csto6eo" path="res://entities/terrains/terrain_props_09.tscn" id="9_j74br"]
+[ext_resource type="PackedScene" uid="uid://bedklnd7gxppf" path="res://entities/terrains/terrain_props_10.tscn" id="11_ipqnl"]
 
 [node name="Terrain" type="Node3D"]
+script = ExtResource("1_rr17t")
+_terrains = Array[PackedScene]([ExtResource("1_jdmkc"), ExtResource("3_achxo"), ExtResource("4_o2n1y"), ExtResource("5_6r3ac"), ExtResource("6_8ut04"), ExtResource("7_vjpf2"), ExtResource("8_02ani"), ExtResource("9_fp0mf"), ExtResource("9_j74br"), ExtResource("11_ipqnl")])
 
-[node name="Floors" type="Node3D" parent="."]
-
-[node name="Floor" type="MeshInstance3D" parent="Floors"]
-mesh = SubResource("PlaneMesh_o2n1y")
-skeleton = NodePath("../..")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Floors/Floor"]
-collision_mask = 0
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Floors/Floor/StaticBody3D"]
-shape = SubResource("ConcavePolygonShape3D_6r3ac")
-
-[node name="FloorGrassLeft" type="MeshInstance3D" parent="Floors"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 0, 0)
-mesh = SubResource("PlaneMesh_8ut04")
-skeleton = NodePath("../..")
-
-[node name="FloorGrassRight" type="MeshInstance3D" parent="Floors"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 0, 0)
-mesh = SubResource("PlaneMesh_8ut04")
-skeleton = NodePath("../..")
-
-[node name="Props" type="Node3D" parent="."]
-
-[node name="BrickLeft" type="MeshInstance3D" parent="Props"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5, 0, 0)
-mesh = SubResource("BoxMesh_17vog")
-
-[node name="BrickRight" type="MeshInstance3D" parent="Props"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0, 0)
-mesh = SubResource("BoxMesh_17vog")
-
-[node name="WallLeft" type="MeshInstance3D" parent="Props"]
-transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, -55, 0, 0)
-mesh = SubResource("CapsuleMesh_17vog")
-
-[node name="WallRight" type="MeshInstance3D" parent="Props"]
-transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 55, 0, 0)
-mesh = SubResource("CapsuleMesh_17vog")
+[node name="GridMap" type="GridMap" parent="."]
+mesh_library = ExtResource("1_17vog")
+cell_size = Vector3(1, 1, 1)
+cell_center_x = false
+cell_center_y = false
+cell_center_z = false
+data = {
+"cells": PackedInt32Array(39, 65523, 364, 39, 13, 364, 39, 65530, 1048940, 39, 6, 1048940, 39, 0, 1048940, 65497, 65523, 364, 65497, 13, 364, 65497, 6, 364, 65497, 65530, 364, 65497, 65535, 364)
+}
