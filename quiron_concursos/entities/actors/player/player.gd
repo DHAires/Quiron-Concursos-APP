@@ -9,7 +9,7 @@ enum State {
 	SPRINT,
 	JUMP,
 	ROLL,
-	DANCE
+	VICTORY
 }
 
 var _state: Player.State
@@ -19,6 +19,7 @@ var _speed_normal: float = 5.0
 var _speed_sprint: float = 8.0
 
 var _jump_velocity: float = 6
+var _is_jumping: bool = false
 
 var _tier: int = -1
 
@@ -39,8 +40,8 @@ func _physics_process(delta: float) -> void:
 			_jump_state(delta)
 		Player.State.ROLL:
 			_roll_state(delta)
-		Player.State.DANCE:
-			_dance_state(delta)
+		Player.State.VICTORY:
+			_victory_state(delta)
 	
 	move_and_slide()
 
@@ -58,26 +59,28 @@ func change_state(new_state: Player.State) -> void:
 	match new_state:
 		Player.State.IDLE:
 			_speed = 0
-			_animation_player.play("Idle")
+			_animation_player.play("idle")
 		Player.State.RUN:
 			_speed = _speed_normal
-			_animation_player.play("Jog_Fwd")
+			_animation_player.play("run")
 		Player.State.SPRINT:
 			_speed = _speed_sprint
-			_animation_player.play("Sprint")
+			_animation_player.play("sprint")
 		Player.State.JUMP:
 			if not _state == Player.State.RUN and not _state == Player.State.SPRINT:
 				return
 			
-			_animation_player.play("Jump_Start")
+			_is_jumping = true
+			_jump()
+			_animation_player.play("jump")
 		Player.State.ROLL:
 			if not _state == Player.State.RUN and not _state == Player.State.SPRINT:
 				return
 			
-			_animation_player.play("Roll")
-		Player.State.DANCE:
+			_animation_player.play("roll")
+		Player.State.VICTORY:
 			_speed = 0
-			_animation_player.play("Dance")
+			_animation_player.play("victory")
 	
 	_state = new_state
 
@@ -91,12 +94,18 @@ func _sprint_state(_delta: float) -> void:
 	pass
 
 func _jump_state(_delta: float) -> void:
-	pass
+	if not _is_jumping and is_on_floor():
+		_is_jumping = false
+		
+		if _speed == _speed_normal:
+			change_state(Player.State.RUN)
+		else:
+			change_state(Player.State.SPRINT)
 
 func _roll_state(_delta: float) -> void:
 	pass
 
-func _dance_state(_delta: float) -> void:
+func _victory_state(_delta: float) -> void:
 	pass
 
 func _apply_gravity(delta: float) -> void:
@@ -115,13 +124,12 @@ func _on_swipe_detection_swipe_horizontal_up() -> void:
 
 func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 	match anim_name:
-		"Jump_Start":
+		"jump":
+			_is_jumping = false
+		"roll":
 			if _speed == _speed_normal:
 				change_state(Player.State.RUN)
 			else:
 				change_state(Player.State.SPRINT)
-		"Roll":
-			if _speed == _speed_normal:
-				change_state(Player.State.RUN)
-			else:
-				change_state(Player.State.SPRINT)
+		"victory":
+			change_state(Player.State.IDLE)
