@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://umimi1gubet3" path="res://entities/actors/player/player.gd" id="1_oyoe2"]
 [ext_resource type="Script" uid="uid://cppvshxkbt40u" path="res://entities/actors/player/swipe_detection.gd" id="2_de8g0"]
-[ext_resource type="Texture2D" uid="uid://8v5sxl2mi8x1" path="res://assets/models/player/player_TexturaLowPoly.png" id="3_ehwgt"]
+[ext_resource type="Texture2D" uid="uid://8v5sxl2mi8x1" path="res://assets/models/actors/player/player_TexturaLowPoly.png" id="3_ehwgt"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ehwgt"]
 radius = 0.25
