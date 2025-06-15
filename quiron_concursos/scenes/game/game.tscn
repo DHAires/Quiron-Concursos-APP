@@ -389,9 +389,8 @@ _terrains = Array[PackedScene]([ExtResource("3_87uf6"), ExtResource("2_5i0tg"), 
 
 [node name="Player" parent="." instance=ExtResource("6_5i0tg")]
 unique_name_in_owner = true
-transform = Transform3D(0.999987, 0, -0.00276644, 0, 1, 0, 0.00276644, 0, 0.999987, 0, 0, 0)
 
 [node name="Camera3D" type="Camera3D" parent="Player"]
-transform = Transform3D(-1.00001, 0.00174536, -8.26107e-08, 0.00164926, 0.944949, 0.327221, 0.000571196, 0.327218, -0.944957, 0.007, 2.239, -2.461)
+transform = Transform3D(-0.999996, 0.000840109, 0.00261408, 0.00191014, 0.896763, 0.442507, -0.00197246, 0.442511, -0.896761, 0.0138082, 3.35164, -3.53816)
 
 [connection signal="pressed" from="HUD/BackgroundCongratulations/VBoxContainer/MainMenuButton" to="." method="_on_main_menu_button_pressed"]
