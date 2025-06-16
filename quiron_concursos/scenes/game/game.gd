@@ -5,6 +5,8 @@ class_name Game extends Node
 
 @onready var _animation_player: AnimationPlayer = %AnimationPlayer
 
+@onready var _fps_label: Label = %FPSLabel
+
 @onready var _old_tier_label: Label = %OldTierLabel
 @onready var _new_tier_label: Label = %NewTierLabel
 
@@ -16,6 +18,9 @@ func _ready() -> void:
 	_player.set_tier(-1, _tiers[0])
 	
 	TransitionScreen.fade_out()
+
+func _process(_delta: float) -> void:
+	_fps_label.text = "FPS: %d" % Engine.get_frames_per_second()
 
 func on_terrain_check_race_body_entered(player: Player) -> void:
 	if player.get_tier() + 1 < _tiers.size():
