@@ -1,6 +1,7 @@
-[gd_scene load_steps=17 format=3 uid="uid://b7hl3hfnnx6sn"]
+[gd_scene load_steps=18 format=3 uid="uid://b7hl3hfnnx6sn"]
 
 [ext_resource type="Script" uid="uid://uagos0okwiog" path="res://scenes/game/game.gd" id="1_sul5r"]
+[ext_resource type="AudioStream" uid="uid://be14q46d8mjs2" path="res://scenes/game/musics/lyre_game.wav" id="2_2a8rs"]
 [ext_resource type="PackedScene" uid="uid://c4v65h7gpa8gb" path="res://entities/terrains/terrain_quiz/terrain_quiz.tscn" id="2_5i0tg"]
 [ext_resource type="Texture2D" uid="uid://dv46nekhf7lk1" path="res://scenes/game/textures/sky.png" id="2_87uf6"]
 [ext_resource type="PackedScene" uid="uid://2cr686p6nvqw" path="res://entities/terrains/terrain_check_race/terrain_check_race.tscn" id="3_87uf6"]
@@ -233,6 +234,11 @@ _tiers = Array[String](["Estudante", "Estagíário", "Profissional"])
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = SubResource("Environment_bdhmt")
+
+[node name="MusicBackground" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+stream = ExtResource("2_2a8rs")
+autoplay = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 unique_name_in_owner = true

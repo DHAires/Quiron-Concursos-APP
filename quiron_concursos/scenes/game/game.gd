@@ -3,6 +3,7 @@ class_name Game extends Node
 @export_group("Info")
 @export var _tiers: Array[String]
 
+@onready var _music_background: AudioStreamPlayer = %MusicBackground
 @onready var _animation_player: AnimationPlayer = %AnimationPlayer
 
 @onready var _fps_label: Label = %FPSLabel
@@ -44,5 +45,7 @@ func _show_fps() -> void:
 	_fps_label.text = "FPS: %d" % Engine.get_frames_per_second()
 
 func _on_main_menu_button_pressed() -> void:
+	_music_background.stop()
 	_main_menu_button.disabled = true
+	
 	TransitionScreen.fade_in("uid://bv4ms2osfdvna")

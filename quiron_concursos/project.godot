@@ -13,7 +13,7 @@ config_version=5
 config/name="Quiron Concursos"
 run/main_scene="uid://bv4ms2osfdvna"
 config/features=PackedStringArray("4.4", "Mobile")
-config/icon="res://icon.svg"
+config/icon="uid://bg7itfythfvw8"
 
 [autoload]
 
