@@ -5,7 +5,6 @@
 [node name="Debug" type="CanvasLayer"]
 layer = 20
 script = ExtResource("1_62b1y")
-_show_fps = true
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
 anchors_preset = 15

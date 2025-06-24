@@ -18,6 +18,7 @@ var _speed: float = 0.0
 var _speed_normal: float = 5.0
 var _speed_sprint: float = 8.0
 
+var _has_jumped: bool = false
 var _jump_velocity: float = 6
 
 var _tier: int = -1
@@ -71,6 +72,7 @@ func change_state(new_state: Player.State) -> void:
 			
 			_jump()
 			
+			_has_jumped = true
 			_animation_player.play("jump")
 		Player.State.ROLL:
 			if not _state == Player.State.RUN and not _state == Player.State.SPRINT:
@@ -93,7 +95,9 @@ func _sprint_state(_delta: float) -> void:
 	pass
 
 func _jump_state(_delta: float) -> void:
-	if is_on_floor():
+	if _has_jumped:
+		_has_jumped = false
+	elif is_on_floor():
 		if _speed == _speed_normal:
 			change_state(Player.State.RUN)
 		else:
