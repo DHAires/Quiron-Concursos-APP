@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3 uid="uid://ty11s824yme1"]
+
+[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://entities/terrains/terrain.tscn" id="1_0iqba"]
+[ext_resource type="PackedScene" uid="uid://b8sf2gy2ada4g" path="res://entities/obstacles/column/column.tscn" id="2_24aoy"]
+[ext_resource type="PackedScene" uid="uid://mlmfmx2xb2i8" path="res://assets/models/tree/tree_fruits/tree_fruits.glb" id="3_j05ey"]
+
+[node name="TerrainWallUp" type="Node3D"]
+
+[node name="Terrain" parent="." instance=ExtResource("1_0iqba")]
+
+[node name="Column" parent="." instance=ExtResource("2_24aoy")]
+
+[node name="Trees" type="Node3D" parent="."]
+
+[node name="tree_fruits" parent="Trees" instance=ExtResource("3_j05ey")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -36.555, 0, -10.0799)
+
+[node name="tree_fruits2" parent="Trees" instance=ExtResource("3_j05ey")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.1391, 0, -6.31515)
+
+[node name="tree_fruits3" parent="Trees" instance=ExtResource("3_j05ey")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35.3405, 0, 4.97925)
+
+[node name="tree_fruits4" parent="Trees" instance=ExtResource("3_j05ey")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.0976, 0, 0)
+
+[node name="tree_fruits5" parent="Trees" instance=ExtResource("3_j05ey")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.4028, 0, -10.0799)
+
+[node name="tree_fruits6" parent="Trees" instance=ExtResource("3_j05ey")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.9093, 0, 7.65104)

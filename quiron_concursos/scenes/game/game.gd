@@ -42,7 +42,7 @@ func on_terrain_check_race_body_entered(player: Player) -> void:
 			
 			_animation_player.play("tier_up")
 	elif player.get_tier() > 0:
-		player.change_state(Player.State.DANCE)
+		player.change_state(Player.State.VICTORY)
 		_animation_player.play("congratulations")
 
 func _start_race() -> void:

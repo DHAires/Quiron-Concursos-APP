@@ -2,12 +2,12 @@
 
 [ext_resource type="Script" uid="uid://uagos0okwiog" path="res://scenes/game/game.gd" id="1_sul5r"]
 [ext_resource type="AudioStream" uid="uid://be14q46d8mjs2" path="res://scenes/game/musics/lyre_game.wav" id="2_2a8rs"]
-[ext_resource type="PackedScene" uid="uid://c4v65h7gpa8gb" path="res://entities/terrains/terrain_quiz/terrain_quiz.tscn" id="2_5i0tg"]
+[ext_resource type="PackedScene" uid="uid://c4v65h7gpa8gb" path="res://entities/terrains/terrain_quiz.tscn" id="2_5i0tg"]
 [ext_resource type="Texture2D" uid="uid://dv46nekhf7lk1" path="res://assets/textures/sky.png" id="2_87uf6"]
-[ext_resource type="PackedScene" uid="uid://2cr686p6nvqw" path="res://entities/terrains/terrain_check_race/terrain_check_race.tscn" id="3_87uf6"]
-[ext_resource type="PackedScene" uid="uid://28ehvkwppwwr" path="res://entities/terrains/terrain_wall_down/terrain_wall_down.tscn" id="3_bdhmt"]
+[ext_resource type="PackedScene" uid="uid://2cr686p6nvqw" path="res://entities/terrains/terrain_check_race.tscn" id="3_87uf6"]
+[ext_resource type="PackedScene" uid="uid://28ehvkwppwwr" path="res://entities/terrains/terrain_wall_down.tscn" id="3_bdhmt"]
 [ext_resource type="PackedScene" uid="uid://8dsb2s8sjjw2" path="res://ui/button.tscn" id="4_4j704"]
-[ext_resource type="PackedScene" uid="uid://ty11s824yme1" path="res://entities/terrains/terrain_wall_up/terrain_wall_up.tscn" id="4_87uf6"]
+[ext_resource type="PackedScene" uid="uid://ty11s824yme1" path="res://entities/terrains/terrain_wall_up.tscn" id="4_87uf6"]
 [ext_resource type="Script" uid="uid://dfnf7sfnyjxut" path="res://scenes/game/terrain.gd" id="5_bdhmt"]
 [ext_resource type="PackedScene" uid="uid://bfkqsygq8n402" path="res://entities/actors/player/player.tscn" id="6_5i0tg"]
 

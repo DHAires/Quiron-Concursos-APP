@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdtf68l6f8mpq"
-path.s3tc="res://.godot/imported/Stone_13-128x128.png-a238fba8d1df9cb40e8253588b96e0a1.s3tc.ctex"
-path.etc2="res://.godot/imported/Stone_13-128x128.png-a238fba8d1df9cb40e8253588b96e0a1.etc2.ctex"
+path.s3tc="res://.godot/imported/Stone_13-128x128.png-19efc583fa7141fdd688efa94c35de7a.s3tc.ctex"
+path.etc2="res://.godot/imported/Stone_13-128x128.png-19efc583fa7141fdd688efa94c35de7a.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://entities/terrains/terrain_check_race/textures/Stone_13-128x128.png"
-dest_files=["res://.godot/imported/Stone_13-128x128.png-a238fba8d1df9cb40e8253588b96e0a1.s3tc.ctex", "res://.godot/imported/Stone_13-128x128.png-a238fba8d1df9cb40e8253588b96e0a1.etc2.ctex"]
+source_file="res://assets/textures/Stone_13-128x128.png"
+dest_files=["res://.godot/imported/Stone_13-128x128.png-19efc583fa7141fdd688efa94c35de7a.s3tc.ctex", "res://.godot/imported/Stone_13-128x128.png-19efc583fa7141fdd688efa94c35de7a.etc2.ctex"]
 
 [params]
 

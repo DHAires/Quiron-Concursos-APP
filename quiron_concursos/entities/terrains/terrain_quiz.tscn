@@ -1,16 +1,17 @@
-[gd_scene load_steps=13 format=4 uid="uid://c4v65h7gpa8gb"]
+[gd_scene load_steps=14 format=4 uid="uid://c4v65h7gpa8gb"]
 
-[ext_resource type="Script" uid="uid://e05i8nav1s6i" path="res://entities/terrains/terrain_quiz/terrain_quiz.gd" id="1_a45ag"]
-[ext_resource type="PackedScene" uid="uid://b7dpci6mi2wof" path="res://entities/triggers/quiz_trigger/quiz_trigger.tscn" id="3_6g84n"]
-[ext_resource type="Texture2D" uid="uid://oqbe63ovqd8v" path="res://assets/models/temple/ancient_temple_temple4kdif.png" id="4_li1jc"]
-[ext_resource type="Texture2D" uid="uid://bi2rii31ir0ea" path="res://assets/models/temple/ancient_temple_temple4knormalmap.png" id="5_1rub0"]
-[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://entities/terrains/terrain.tscn" id="6_a45ag"]
-[ext_resource type="Texture2D" uid="uid://de1c1qwknbj2v" path="res://assets/models/stone_temple/medievalstonetemple_Stone.jpg" id="7_6g84n"]
+[ext_resource type="Script" uid="uid://e05i8nav1s6i" path="res://entities/terrains/terrain_quiz.gd" id="1_h2i7f"]
+[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://entities/terrains/terrain.tscn" id="2_b6c7p"]
+[ext_resource type="PackedScene" uid="uid://b7dpci6mi2wof" path="res://entities/triggers/quiz_trigger/quiz_trigger.tscn" id="3_u3hid"]
+[ext_resource type="Texture2D" uid="uid://de1c1qwknbj2v" path="res://assets/models/stone_temple/medievalstonetemple_Stone.jpg" id="4_xs4uu"]
+[ext_resource type="Texture2D" uid="uid://oqbe63ovqd8v" path="res://assets/models/temple/ancient_temple_temple4kdif.png" id="5_fueen"]
+[ext_resource type="Texture2D" uid="uid://bi2rii31ir0ea" path="res://assets/models/temple/ancient_temple_temple4knormalmap.png" id="6_cyket"]
+[ext_resource type="PackedScene" uid="uid://di87gepmui26o" path="res://assets/models/tree/no_leaf_tree/no_leaf_tree.glb" id="7_b6c7p"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ancec"]
 resource_name = "Stone"
 cull_mode = 2
-albedo_texture = ExtResource("7_6g84n")
+albedo_texture = ExtResource("4_xs4uu")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_33pvl"]
@@ -50,11 +51,11 @@ shadow_mesh = SubResource("ArrayMesh_33pvl")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5swxb"]
 resource_name = "mtemple"
 cull_mode = 2
-albedo_texture = ExtResource("4_li1jc")
+albedo_texture = ExtResource("5_fueen")
 roughness = 0.5
 normal_enabled = true
 normal_scale = 0.4
-normal_texture = ExtResource("5_1rub0")
+normal_texture = ExtResource("6_cyket")
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_lve8n"]
 _surfaces = [{
@@ -91,11 +92,11 @@ blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_lve8n")
 
 [node name="TerrainQuiz" type="Node3D"]
-script = ExtResource("1_a45ag")
+script = ExtResource("1_h2i7f")
 
-[node name="Terrain" parent="." instance=ExtResource("6_a45ag")]
+[node name="Terrain" parent="." instance=ExtResource("2_b6c7p")]
 
-[node name="QuizTrigger" parent="." instance=ExtResource("3_6g84n")]
+[node name="QuizTrigger" parent="." instance=ExtResource("3_u3hid")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 
 [node name="StoneTemple" type="MeshInstance3D" parent="."]
@@ -109,3 +110,17 @@ unique_name_in_owner = true
 transform = Transform3D(0.0520944, 0, 0.295442, 0, 0.3, 0, -0.295442, 0, 0.0520944, 27, 0.9, 0)
 mesh = SubResource("ArrayMesh_ov7lx")
 skeleton = NodePath("")
+
+[node name="Trees" type="Node3D" parent="."]
+
+[node name="no_leaf_tree" parent="Trees" instance=ExtResource("7_b6c7p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.6349, 0, -10.3228)
+
+[node name="no_leaf_tree2" parent="Trees" instance=ExtResource("7_b6c7p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.5342, 0, 8.6226)
+
+[node name="no_leaf_tree3" parent="Trees" instance=ExtResource("7_b6c7p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.9378, 0, -10.2014)
+
+[node name="no_leaf_tree4" parent="Trees" instance=ExtResource("7_b6c7p")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.9424, 0, 4.49347)

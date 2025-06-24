@@ -2,18 +2,21 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c55jqjuyun48"
-path.s3tc="res://.godot/imported/stone.png-fc22108b696aabaf481704b5e0907b6f.s3tc.ctex"
-path.etc2="res://.godot/imported/stone.png-fc22108b696aabaf481704b5e0907b6f.etc2.ctex"
+uid="uid://bknkxadlll33h"
+path.s3tc="res://.godot/imported/tree_TexturaLowPoly.png-0baf93cf121160f30d362a1dca0c188d.s3tc.ctex"
+path.etc2="res://.godot/imported/tree_TexturaLowPoly.png-0baf93cf121160f30d362a1dca0c188d.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
+generator_parameters={
+"md5": "b372036ba33f8a8b13323f65b24df434"
+}
 
 [deps]
 
-source_file="res://entities/terrains/terrain_check_race/textures/stone.png"
-dest_files=["res://.godot/imported/stone.png-fc22108b696aabaf481704b5e0907b6f.s3tc.ctex", "res://.godot/imported/stone.png-fc22108b696aabaf481704b5e0907b6f.etc2.ctex"]
+source_file="res://assets/models/tree/tree/tree_TexturaLowPoly.png"
+dest_files=["res://.godot/imported/tree_TexturaLowPoly.png-0baf93cf121160f30d362a1dca0c188d.s3tc.ctex", "res://.godot/imported/tree_TexturaLowPoly.png-0baf93cf121160f30d362a1dca0c188d.etc2.ctex"]
 
 [params]
 

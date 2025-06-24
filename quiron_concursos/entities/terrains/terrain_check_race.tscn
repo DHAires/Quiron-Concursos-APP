@@ -1,7 +1,10 @@
-[gd_scene load_steps=7 format=4 uid="uid://2cr686p6nvqw"]
+[gd_scene load_steps=10 format=4 uid="uid://2cr686p6nvqw"]
 
-[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://entities/terrains/terrain.tscn" id="2_laiuv"]
-[ext_resource type="Texture2D" uid="uid://cdtf68l6f8mpq" path="res://entities/terrains/terrain_check_race/textures/Stone_13-128x128.png" id="3_ju7we"]
+[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://entities/terrains/terrain.tscn" id="1_hfuwt"]
+[ext_resource type="Texture2D" uid="uid://cdtf68l6f8mpq" path="res://assets/textures/Stone_13-128x128.png" id="2_p52jf"]
+[ext_resource type="PackedScene" uid="uid://di87gepmui26o" path="res://assets/models/tree/no_leaf_tree/no_leaf_tree.glb" id="3_knfyq"]
+[ext_resource type="PackedScene" uid="uid://b7y1sa10nm5g" path="res://assets/models/tree/tree/tree.glb" id="4_vm2eg"]
+[ext_resource type="PackedScene" uid="uid://mlmfmx2xb2i8" path="res://assets/models/tree/tree_fruits/tree_fruits.glb" id="5_11nsf"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hfuwt"]
 size = Vector3(18, 4, 1)
@@ -11,7 +14,7 @@ resource_name = "Marble"
 cull_mode = 2
 vertex_color_use_as_albedo = true
 albedo_color = Color(0.906332, 0.906332, 0.906332, 1)
-albedo_texture = ExtResource("3_ju7we")
+albedo_texture = ExtResource("2_p52jf")
 roughness = 0.5
 uv1_triplanar = true
 
@@ -51,7 +54,7 @@ shadow_mesh = SubResource("ArrayMesh_3u003")
 
 [node name="TerrainCheckRace" type="Node3D"]
 
-[node name="Terrain" parent="." instance=ExtResource("2_laiuv")]
+[node name="Terrain" parent="." instance=ExtResource("1_hfuwt")]
 
 [node name="CheckRaceArea" type="Area3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
@@ -70,3 +73,23 @@ skeleton = NodePath("")
 transform = Transform3D(-1.31134e-08, 0, -0.3, 0, 0.3, 0, 0.3, 0, -1.31134e-08, 8, 3, 0)
 mesh = SubResource("ArrayMesh_b7b5t")
 skeleton = NodePath("")
+
+[node name="Trees" type="Node3D" parent="."]
+
+[node name="no_leaf_tree" parent="Trees" instance=ExtResource("3_knfyq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.9455, 0, -9.22984)
+
+[node name="no_leaf_tree2" parent="Trees" instance=ExtResource("3_knfyq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.1883, 0, 8.13683)
+
+[node name="tree" parent="Trees" instance=ExtResource("4_vm2eg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -47.3636, 0, 5.82937)
+
+[node name="tree2" parent="Trees" instance=ExtResource("4_vm2eg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.6557, 0, -8.01538)
+
+[node name="tree_fruits" parent="Trees" instance=ExtResource("5_11nsf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.2683, 0, 0)
+
+[node name="tree_fruits2" parent="Trees" instance=ExtResource("5_11nsf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.904, 0, 0)
