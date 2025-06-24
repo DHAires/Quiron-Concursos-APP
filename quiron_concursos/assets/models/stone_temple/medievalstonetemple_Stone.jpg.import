@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://de1c1qwknbj2v"
-path.s3tc="res://.godot/imported/medievalstonetemple_Stone.jpg-2f849534a83eea73e35eaf2417457145.s3tc.ctex"
-path.etc2="res://.godot/imported/medievalstonetemple_Stone.jpg-2f849534a83eea73e35eaf2417457145.etc2.ctex"
+path.s3tc="res://.godot/imported/medievalstonetemple_Stone.jpg-a6f6460eb4504a86586ae7ed11a4832e.s3tc.ctex"
+path.etc2="res://.godot/imported/medievalstonetemple_Stone.jpg-a6f6460eb4504a86586ae7ed11a4832e.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://entities/terrains/terrain_quiz/models/stone_temple/medievalstonetemple_Stone.jpg"
-dest_files=["res://.godot/imported/medievalstonetemple_Stone.jpg-2f849534a83eea73e35eaf2417457145.s3tc.ctex", "res://.godot/imported/medievalstonetemple_Stone.jpg-2f849534a83eea73e35eaf2417457145.etc2.ctex"]
+source_file="res://assets/models/stone_temple/medievalstonetemple_Stone.jpg"
+dest_files=["res://.godot/imported/medievalstonetemple_Stone.jpg-a6f6460eb4504a86586ae7ed11a4832e.s3tc.ctex", "res://.godot/imported/medievalstonetemple_Stone.jpg-a6f6460eb4504a86586ae7ed11a4832e.etc2.ctex"]
 
 [params]
 

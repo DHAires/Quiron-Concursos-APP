@@ -2,9 +2,9 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dv46nekhf7lk1"
-path.s3tc="res://.godot/imported/sky.png-4974b62dbd1fa69f157eb19bee924322.s3tc.ctex"
-path.etc2="res://.godot/imported/sky.png-4974b62dbd1fa69f157eb19bee924322.etc2.ctex"
+uid="uid://c4q8k1olncxs3"
+path.s3tc="res://.godot/imported/grass.png-44de1b601ed5e0482c9aa195977ab90c.s3tc.ctex"
+path.etc2="res://.godot/imported/grass.png-44de1b601ed5e0482c9aa195977ab90c.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://scenes/game/textures/sky.png"
-dest_files=["res://.godot/imported/sky.png-4974b62dbd1fa69f157eb19bee924322.s3tc.ctex", "res://.godot/imported/sky.png-4974b62dbd1fa69f157eb19bee924322.etc2.ctex"]
+source_file="res://assets/textures/grass.png"
+dest_files=["res://.godot/imported/grass.png-44de1b601ed5e0482c9aa195977ab90c.s3tc.ctex", "res://.godot/imported/grass.png-44de1b601ed5e0482c9aa195977ab90c.etc2.ctex"]
 
 [params]
 

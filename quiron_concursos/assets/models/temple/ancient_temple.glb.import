@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d3myoackn2wvy"
-path="res://.godot/imported/ancient_temple.glb-c2d3f031b549bafa97f50226a16643b8.scn"
+path="res://.godot/imported/ancient_temple.glb-689bb4e5ca107e92c45279ff1132abff.scn"
 
 [deps]
 
-source_file="res://entities/terrains/terrain_quiz/models/temple/ancient_temple.glb"
-dest_files=["res://.godot/imported/ancient_temple.glb-c2d3f031b549bafa97f50226a16643b8.scn"]
+source_file="res://assets/models/temple/ancient_temple.glb"
+dest_files=["res://.godot/imported/ancient_temple.glb-689bb4e5ca107e92c45279ff1132abff.scn"]
 
 [params]
 

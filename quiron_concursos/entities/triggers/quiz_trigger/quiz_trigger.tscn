@@ -1,7 +1,24 @@
-[gd_scene load_steps=40 format=4 uid="uid://b7dpci6mi2wof"]
+[gd_scene load_steps=41 format=4 uid="uid://b7dpci6mi2wof"]
 
 [ext_resource type="Script" uid="uid://cg774qwy43twc" path="res://entities/triggers/quiz_trigger/quiz_trigger.gd" id="1_navmx"]
 [ext_resource type="Texture2D" uid="uid://cv8f6luf8erk5" path="res://entities/triggers/quiz_trigger/models/booksexport_booksD.png" id="2_navmx"]
+[ext_resource type="PackedScene" uid="uid://8dsb2s8sjjw2" path="res://ui/button.tscn" id="2_pxkyv"]
+
+[sub_resource type="Animation" id="Animation_pxkyv"]
+length = 0.001
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Books:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1.0472, 0, 0)]
+}
 
 [sub_resource type="Animation" id="Animation_navmx"]
 resource_name = "idle"
@@ -19,22 +36,6 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector3(1.0472, 0, 0), Vector3(1.0472, 6.28319, 0)]
-}
-
-[sub_resource type="Animation" id="Animation_pxkyv"]
-length = 0.001
-step = 0.1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Books:rotation")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector3(1.0472, 0, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_pxkyv"]
@@ -624,6 +625,7 @@ grow_vertical = 2
 color = Color(0, 0, 0, 0.392157)
 
 [node name="QuestionContainer" type="VBoxContainer" parent="HUD/QuestionBackground"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(500, 100)
 layout_mode = 1
 anchors_preset = 8
@@ -669,32 +671,67 @@ text = "Tempo: 30"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Option01Button" type="Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer"]
+[node name="Option01Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer" instance=ExtResource("2_pxkyv")]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(300, 100)
 layout_mode = 2
-focus_mode = 0
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 10
-theme_override_font_sizes/font_size = 50
 text = "Option 01"
 
-[node name="Option02Button" type="Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer"]
+[node name="Option02Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer" instance=ExtResource("2_pxkyv")]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(300, 100)
 layout_mode = 2
-focus_mode = 0
+text = "Option 02"
+
+[node name="ExplanationContainer" type="VBoxContainer" parent="HUD/QuestionBackground"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -267.5
+offset_right = 500.0
+offset_bottom = 267.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleExplanationLabel" type="Label" parent="HUD/QuestionBackground/ExplanationContainer"]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 75
+text = "Explicação:"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ExplanationLabel" type="Label" parent="HUD/QuestionBackground/ExplanationContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1000, 500)
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_constants/shadow_outline_size = 10
 theme_override_font_sizes/font_size = 50
-text = "Option 02"
+text = "Explanation"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="ContinueButton" parent="HUD/QuestionBackground/ExplanationContainer" instance=ExtResource("2_pxkyv")]
+layout_mode = 2
+text = "Continuar"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 shape = SubResource("CapsuleShape3D_navmx")
 
 [node name="Books" type="Node3D" parent="."]
 unique_name_in_owner = true
-transform = Transform3D(1, 0, 0, 0, 0.5, -0.866025, 0, 0.866025, 0.5, 0, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 0.499998, -0.866026, 0, 0.866026, 0.499998, 0, 0, 0)
 
 [node name="book10Open" type="MeshInstance3D" parent="Books"]
 mesh = SubResource("ArrayMesh_4rbx6")
@@ -779,3 +816,4 @@ skeleton = NodePath("")
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="pressed" from="HUD/QuestionBackground/QuestionContainer/ButtonContainer/Option01Button" to="." method="_on_option_01_button_pressed"]
 [connection signal="pressed" from="HUD/QuestionBackground/QuestionContainer/ButtonContainer/Option02Button" to="." method="_on_option_02_button_pressed"]
+[connection signal="pressed" from="HUD/QuestionBackground/ExplanationContainer/ContinueButton" to="." method="_on_continue_button_pressed"]

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bi2rii31ir0ea"
-path.s3tc="res://.godot/imported/ancient_temple_temple4knormalmap.png-0fe9e188b028c89f015f41e5e187bdd2.s3tc.ctex"
-path.etc2="res://.godot/imported/ancient_temple_temple4knormalmap.png-0fe9e188b028c89f015f41e5e187bdd2.etc2.ctex"
+path.s3tc="res://.godot/imported/ancient_temple_temple4knormalmap.png-f504036208ab19e53032d900f322b11c.s3tc.ctex"
+path.etc2="res://.godot/imported/ancient_temple_temple4knormalmap.png-f504036208ab19e53032d900f322b11c.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://entities/terrains/terrain_quiz/models/temple/ancient_temple_temple4knormalmap.png"
-dest_files=["res://.godot/imported/ancient_temple_temple4knormalmap.png-0fe9e188b028c89f015f41e5e187bdd2.s3tc.ctex", "res://.godot/imported/ancient_temple_temple4knormalmap.png-0fe9e188b028c89f015f41e5e187bdd2.etc2.ctex"]
+source_file="res://assets/models/temple/ancient_temple_temple4knormalmap.png"
+dest_files=["res://.godot/imported/ancient_temple_temple4knormalmap.png-f504036208ab19e53032d900f322b11c.s3tc.ctex", "res://.godot/imported/ancient_temple_temple4knormalmap.png-f504036208ab19e53032d900f322b11c.etc2.ctex"]
 
 [params]
 

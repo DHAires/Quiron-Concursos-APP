@@ -6,22 +6,29 @@ class_name Game extends Node
 @onready var _music_background: AudioStreamPlayer = %MusicBackground
 @onready var _animation_player: AnimationPlayer = %AnimationPlayer
 
-@onready var _fps_label: Label = %FPSLabel
-
 @onready var _old_tier_label: Label = %OldTierLabel
 @onready var _new_tier_label: Label = %NewTierLabel
 
 @onready var _main_menu_button: Button = %MainMenuButton
 
+@onready var _pause_background: ColorRect = %PauseBackground
+
+@onready var _resume_button: Button = %ResumeButton
+@onready var _pause_main_menu_button: Button = %PauseMainMenuButton
+@onready var _exit_button: Button = %ExitButton
+
 @onready var _player: Player = %Player
 
+func _unhandled_key_input(event: InputEvent) -> void:
+	if event.is_action_pressed("pause"):
+		_pause_background.visible = not _pause_background.visible
+
 func _ready() -> void:
+	QuizTrigger.load_questions()
+	
 	_player.set_tier(-1, _tiers[0])
 	
 	TransitionScreen.fade_out()
-
-func _process(_delta: float) -> void:
-	_show_fps()
 
 func on_terrain_check_race_body_entered(player: Player) -> void:
 	if player.get_tier() + 1 < _tiers.size():
@@ -41,11 +48,27 @@ func on_terrain_check_race_body_entered(player: Player) -> void:
 func _start_race() -> void:
 	_player.change_state(Player.State.SPRINT)
 
-func _show_fps() -> void:
-	_fps_label.text = "FPS: %d" % Engine.get_frames_per_second()
-
 func _on_main_menu_button_pressed() -> void:
 	_music_background.stop()
 	_main_menu_button.disabled = true
 	
 	TransitionScreen.fade_in("uid://bv4ms2osfdvna")
+
+func _on_resume_button_pressed() -> void:
+	_pause_background.visible = false
+
+func _on_pause_main_menu_button_pressed() -> void:
+	_music_background.stop()
+	
+	_resume_button.disabled = true
+	_pause_main_menu_button.disabled = true
+	_exit_button.disabled = true
+	
+	TransitionScreen.fade_in("uid://bv4ms2osfdvna")
+
+func _on_exit_button_pressed() -> void:
+	_resume_button.disabled = true
+	_pause_main_menu_button.disabled = true
+	_exit_button.disabled = true
+	
+	get_tree().quit()

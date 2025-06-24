@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cmsil3kjflx32"
-path="res://.godot/imported/medievalstonetemple.glb-5e88fbd0015795924e9c179488557f5b.scn"
+path="res://.godot/imported/medievalstonetemple.glb-9ef845a18f6db19297869f6e138cb41e.scn"
 
 [deps]
 
-source_file="res://entities/terrains/terrain_quiz/models/stone_temple/medievalstonetemple.glb"
-dest_files=["res://.godot/imported/medievalstonetemple.glb-5e88fbd0015795924e9c179488557f5b.scn"]
+source_file="res://assets/models/stone_temple/medievalstonetemple.glb"
+dest_files=["res://.godot/imported/medievalstonetemple.glb-9ef845a18f6db19297869f6e138cb41e.scn"]
 
 [params]
 
