@@ -27,6 +27,8 @@ func _ready() -> void:
 	QuizTrigger.load_questions()
 	
 	_player.set_tier(-1, _tiers[0])
+	print("Player ID")
+	_player.id = "AAAA"
 	
 	TransitionScreen.fade_out()
 

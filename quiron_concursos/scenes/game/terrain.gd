@@ -16,14 +16,12 @@ var _offset: int = 30
 
 func _ready() -> void:
 	for i: int in _terrain_amount:
-		_spwan_terrain(i * _offset)
+		_spwan_terrain(_terrain_generated * _offset)
 
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	for terrain: Node3D in get_children():
-		terrain.position.z -= _player.get_speed() * delta
-		
-		if terrain.position.z < -30:
-			_spwan_terrain((_terrain_amount - 1) * _offset)
+		if terrain.position.z < _player.position.z - 30:
+			_spwan_terrain(_terrain_generated * _offset)
 			terrain.queue_free()
 
 func _spwan_terrain(offset: float) -> void:
@@ -47,7 +45,7 @@ func _spwan_terrain(offset: float) -> void:
 		
 		_quiz_amount += 1
 		
-		if _quiz_amount == 30 or _quiz_amount == 60 or _quiz_amount == 90:
+		if _quiz_amount == 10 or _quiz_amount == 20 or _quiz_amount == 30:
 			_can_spwan_race = true
 	else:
 		_last_spwan_is_race = false

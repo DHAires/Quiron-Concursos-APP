@@ -97,7 +97,7 @@ script = ExtResource("1_h2i7f")
 [node name="Terrain" parent="." instance=ExtResource("2_b6c7p")]
 
 [node name="QuizTrigger" parent="." instance=ExtResource("3_u3hid")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.5, 0)
 
 [node name="StoneTemple" type="MeshInstance3D" parent="."]
 unique_name_in_owner = true

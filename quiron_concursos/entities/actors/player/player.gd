@@ -15,19 +15,22 @@ enum State {
 var _state: Player.State
 
 var _speed: float = 0.0
-var _speed_normal: float = 5.0
-var _speed_sprint: float = 8.0
+var _speed_normal: float = 300.0
+var _speed_sprint: float = 480.0
 
 var _has_jumped: bool = false
 var _jump_velocity: float = 6
 
 var _tier: int = -1
 
+var id: String = ""
+
 func _ready() -> void:
 	change_state(Player.State.IDLE)
 
 func _physics_process(delta: float) -> void:
 	_apply_gravity(delta)
+	_move(delta)
 	
 	match _state:
 		Player.State.IDLE:
@@ -112,6 +115,13 @@ func _victory_state(_delta: float) -> void:
 func _apply_gravity(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+	
+	if position.y < 0:
+		position.y = 0
+		velocity.y = 0
+
+func _move(delta: float) -> void:
+	velocity.z = _speed * delta
 
 func _jump() -> void:
 	if is_on_floor():
