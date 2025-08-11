@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c0relhpnv63mv"]
+
+[node name="CustomTitleLabel" type="Label"]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0.839216, 0.709804, 0.313726, 1)
+theme_override_font_sizes/font_size = 100
+text = "CustomTitleLabel"
+horizontal_alignment = 1
+vertical_alignment = 1

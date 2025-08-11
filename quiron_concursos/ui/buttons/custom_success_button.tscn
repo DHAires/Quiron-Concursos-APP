@@ -1,0 +1,48 @@
+[gd_scene load_steps=4 format=3 uid="uid://dlq4x4fhgiwh4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_64jmh"]
+content_margin_left = 30.0
+content_margin_top = 15.0
+content_margin_right = 30.0
+content_margin_bottom = 15.0
+bg_color = Color(0.419608, 0.560784, 0.356863, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dr0pg"]
+content_margin_left = 30.0
+content_margin_top = 15.0
+content_margin_right = 30.0
+content_margin_bottom = 15.0
+bg_color = Color(0.358461, 0.485879, 0.301595, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y7nmy"]
+content_margin_left = 30.0
+content_margin_top = 15.0
+content_margin_right = 30.0
+content_margin_bottom = 15.0
+bg_color = Color(0.419608, 0.560784, 0.356863, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[node name="CustomSuccessButton" type="Button"]
+custom_minimum_size = Vector2(500, 100)
+offset_right = 8.0
+offset_bottom = 8.0
+focus_mode = 0
+theme_override_colors/font_hover_color = Color(0.105882, 0.164706, 0.254902, 1)
+theme_override_colors/font_color = Color(0.105882, 0.164706, 0.254902, 1)
+theme_override_colors/font_pressed_color = Color(0.105882, 0.164706, 0.254902, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/hover = SubResource("StyleBoxFlat_64jmh")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dr0pg")
+theme_override_styles/normal = SubResource("StyleBoxFlat_y7nmy")
+text = "Button"

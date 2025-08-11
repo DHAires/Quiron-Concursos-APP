@@ -21,9 +21,9 @@ config/icon="uid://bg7itfythfvw8"
 
 [autoload]
 
-WebSocket="*res://globals/web_socket/web_socket.gd"
-TransitionScreen="*res://globals/transition_screen/transition_screen.tscn"
-Debug="*res://globals/debug/debug.tscn"
+WebSocket="res://globals/web_socket/web_socket.gd"
+TransitionScreen="res://globals/transition_screen/transition_screen.tscn"
+Debug="res://globals/debug/debug.tscn"
 
 [debug]
 

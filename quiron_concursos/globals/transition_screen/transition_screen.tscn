@@ -149,6 +149,7 @@ _data = {
 
 [node name="TransitionScreen" type="CanvasLayer" node_paths=PackedStringArray("_animation_player")]
 layer = 10
+visible = false
 script = ExtResource("1_v4h4k")
 _animation_player = NodePath("AnimationPlayer")
 
