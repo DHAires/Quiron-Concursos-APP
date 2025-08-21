@@ -23,6 +23,7 @@ config/icon="uid://bg7itfythfvw8"
 
 TransitionScreen="*res://globals/transition_screen.tscn"
 Constants="*res://scripts/globals/constants.gd"
+WebSocket="*res://globals/web_socket.tscn"
 
 [debug]
 

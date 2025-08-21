@@ -10,7 +10,7 @@ func _ready() -> void:
 func _on_http_request_request_completed(_result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
 	if response_code == 200:
 		var json: Dictionary = JSON.parse_string(body.get_string_from_utf8())
-		print(json["ticketToken"])
+		WebSocket.connect_server(json["ticketToken"])
 	else:
 		_modal_error.visible = true
 
