@@ -134,7 +134,7 @@ layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 theme_override_colors/font_color = Color(0, 1, 0, 1)
-text = "30ms"
+text = "0ms"
 horizontal_alignment = 1
 
 [node name="PlayersOnlineLabel" parent="CustomBackground/HBoxContainer/LobbyContainer/MarginContainer" instance=ExtResource("5_pc087")]

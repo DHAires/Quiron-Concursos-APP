@@ -65,7 +65,7 @@ func _handle_message(json_string: String) -> void:
 				if _last_ping_time > 0:
 					var ping_ms: int = _last_pong_time - _last_ping_time
 					ping_ms_event.emit(ping_ms)
-			"SERVER_INFO":
+			"SERVER_INFO_EVENT":
 				server_info_event.emit(message.data)
 			"CHAT_EVENT":
 				chat_event.emit(message.data)
