@@ -1,9 +1,16 @@
 extends Control
 
+@onready var _display_chat: RichTextLabel = $CustomBackground/HBoxContainer/Chat/MarginContainer/ChatContainer/DisplayChat
+@onready var _chat_input_text: LineEdit = $CustomBackground/HBoxContainer/Chat/MarginContainer/ChatContainer/HBoxContainer/ChatInputText
+
 @onready var _ping_ms_label: Label = $CustomBackground/HBoxContainer/LobbyContainer/MarginContainer/PingMSLabel
 @onready var _players_online_label: Label = $CustomBackground/HBoxContainer/LobbyContainer/MarginContainer/PlayersOnlineLabel
 
 func _ready() -> void:
+	WebSocket.disconnected_event.connect(func() -> void:
+		get_tree().quit()
+	)
+	
 	WebSocket.ping_ms_event.connect(func(ping_ms: int) -> void:
 		var color: Color
 		
@@ -22,6 +29,34 @@ func _ready() -> void:
 		_players_online_label.text = "%d Online" % int(data.playersOnline)
 	)
 	
+	WebSocket.chat_event.connect(func(data: Dictionary) -> void:
+		var username: String = "[color=yellow][b]%s[/b][/color]" % (data.username + ":")
+		var message: String = "%s" % data.message
+		
+		_display_chat.append_text("%s %s\n" % [username, message])
+		_display_chat.scroll_to_line(_display_chat.get_line_count() - 1)
+	)
+	
 	WebSocket.send_message("SERVER_INFO_EVENT", {})
 	
 	TransitionScreen.fade_out()
+
+func _send_message_by_chat() -> void:
+	if _chat_input_text.text.length() >= 3:
+		var chat_event_dto: Dictionary = {
+			"username": "",
+			"channel": "GLOBAL",
+			"recipient": "",
+			"message": _chat_input_text.text,
+			"timestamp": ""
+		}
+		
+		WebSocket.send_message("CHAT_EVENT", chat_event_dto)
+		
+		_chat_input_text.text = ""
+
+func _on_chat_input_text_text_submitted(_new_text: String) -> void:
+	_send_message_by_chat()
+
+func _on_send_chat_button_pressed() -> void:
+	_send_message_by_chat()

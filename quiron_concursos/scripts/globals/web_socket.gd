@@ -38,6 +38,7 @@ func connect_server(ticket_token: String) -> void:
 	if not _is_connected:
 		_is_connected = true
 		_socket.connect_to_url("%s?ticket=%s" % [Constants.SERVER_BASE_URL_WS, ticket_token])
+		_ping_pong_timer.stop()
 		_ping_pong_timer.start()
 
 func send_message(event: String, data: Dictionary) -> void:
@@ -81,6 +82,7 @@ func _on_ping_pong_timer_timeout() -> void:
 	if delta < 10000:
 		_last_ping_time = current_time
 		send_message("PING_PONG_EVENT", { "message": "ping" })
+		_ping_pong_timer.stop()
 		_ping_pong_timer.start()
 	else:
 		_is_connected = false
