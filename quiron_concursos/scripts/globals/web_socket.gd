@@ -37,7 +37,12 @@ func _process(_delta: float) -> void:
 func connect_server(ticket_token: String) -> void:
 	if not _is_connected:
 		_is_connected = true
+		
+		_last_ping_time = Time.get_ticks_msec()
+		_last_pong_time = Time.get_ticks_msec()
+		
 		_socket.connect_to_url("%s?ticket=%s" % [Constants.SERVER_BASE_URL_WS, ticket_token])
+		
 		_ping_pong_timer.stop()
 		_ping_pong_timer.start()
 
