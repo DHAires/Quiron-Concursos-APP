@@ -2,17 +2,17 @@ extends Node
 
 @onready var _music_background: AudioStreamPlayer = %MusicBackground
 
-@onready var _players_online: Label = %PlayersOnline
+# @onready var _players_online: Label = %PlayersOnline
 
 @onready var _play_button: Button = %PlayButton
 @onready var _exit_button: Button = %ExitButton
 
 func _ready() -> void:
-	WebSocket.server_info.connect(func(data: Dictionary) -> void:
-		_players_online.text = "%d Online" % int(data.playersOnline)
-	)
+	# WebSocket.server_info.connect(func(data: Dictionary) -> void:
+		# _players_online.text = "%d Online" % int(data.playersOnline)
+	# )
 	
-	WebSocket.send_message("SERVER_INFO", {})
+	# WebSocket.send_message("SERVER_INFO", {})
 	
 	TransitionScreen.fade_out()
 

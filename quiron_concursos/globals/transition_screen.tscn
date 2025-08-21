@@ -1,7 +1,7 @@
 [gd_scene load_steps=8 format=3 uid="uid://cx8tshv7tp38t"]
 
 [ext_resource type="Script" uid="uid://cfr7v41vxps7r" path="res://scripts/globals/transition_screen.gd" id="1_of1yr"]
-[ext_resource type="PackedScene" uid="uid://c0vopo8t3f5d6" path="res://prefabs/labels/custom_text_label.tscn" id="2_4ov8d"]
+[ext_resource type="PackedScene" uid="uid://c0vopo8t3f5d6" path="res://prefabs/ui/labels/custom_text_label.tscn" id="2_4ov8d"]
 
 [sub_resource type="Animation" id="Animation_v4h4k"]
 length = 0.001

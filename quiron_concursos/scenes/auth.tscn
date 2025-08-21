@@ -1,8 +1,10 @@
-[gd_scene load_steps=4 format=3 uid="uid://ddcfe7su2ou4u"]
+[gd_scene load_steps=6 format=3 uid="uid://ddcfe7su2ou4u"]
 
 [ext_resource type="Script" uid="uid://bb5y1wpkoe81n" path="res://scripts/scenes/auth.gd" id="1_air3p"]
-[ext_resource type="PackedScene" uid="uid://c0relhpnv63mv" path="res://prefabs/labels/custom_title_label.tscn" id="1_ro4lu"]
-[ext_resource type="PackedScene" uid="uid://dsssfsmw4puxx" path="res://prefabs/backgrounds/custom_background.tscn" id="2_bqik1"]
+[ext_resource type="PackedScene" uid="uid://c0relhpnv63mv" path="res://prefabs/ui/labels/custom_title_label.tscn" id="1_ro4lu"]
+[ext_resource type="PackedScene" uid="uid://dsssfsmw4puxx" path="res://prefabs/ui/backgrounds/custom_background.tscn" id="2_bqik1"]
+[ext_resource type="PackedScene" uid="uid://c0vopo8t3f5d6" path="res://prefabs/ui/labels/custom_text_label.tscn" id="5_y6olf"]
+[ext_resource type="PackedScene" uid="uid://dfejkicv2ishk" path="res://prefabs/ui/buttons/custom_action_button.tscn" id="6_htpnr"]
 
 [node name="Auth" type="Control"]
 layout_mode = 3
@@ -13,20 +15,76 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_air3p")
 
+[node name="HTTPRequest" type="HTTPRequest" parent="."]
+
 [node name="CustomBackground" parent="." instance=ExtResource("2_bqik1")]
 layout_mode = 1
 
-[node name="CustomTitleLabel" parent="CustomBackground" instance=ExtResource("1_ro4lu")]
+[node name="MarginContainer" type="MarginContainer" parent="CustomBackground"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="TitleLabel" parent="CustomBackground/MarginContainer" instance=ExtResource("1_ro4lu")]
+layout_mode = 2
+size_flags_vertical = 0
+text = "Quiron Concursos"
+
+[node name="LoginButton" parent="CustomBackground/MarginContainer" instance=ExtResource("6_htpnr")]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Entrar"
+
+[node name="ModalError" type="Control" parent="CustomBackground/MarginContainer"]
+visible = false
+custom_minimum_size = Vector2(1000, 500)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="BackgroundModal" type="ColorRect" parent="CustomBackground/MarginContainer/ModalError"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.105882, 0.164706, 0.254902, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CustomBackground/MarginContainer/ModalError"]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -433.0
-offset_top = -68.5
-offset_right = 433.0
-offset_bottom = 68.5
+offset_left = -20.0
+offset_top = -34.5
+offset_right = 20.0
+offset_bottom = 34.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "Quiron Concursos"
+theme_override_constants/separation = 100
+
+[node name="ErrorLabel" parent="CustomBackground/MarginContainer/ModalError/VBoxContainer" instance=ExtResource("5_y6olf")]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+text = "Erro ao se conectar com o servidor..."
+horizontal_alignment = 1
+
+[node name="CloseModalButton" parent="CustomBackground/MarginContainer/ModalError/VBoxContainer" instance=ExtResource("6_htpnr")]
+layout_mode = 2
+text = "Fechar"
+
+[connection signal="request_completed" from="HTTPRequest" to="." method="_on_http_request_request_completed"]
+[connection signal="pressed" from="CustomBackground/MarginContainer/LoginButton" to="." method="_on_login_button_pressed"]
+[connection signal="pressed" from="CustomBackground/MarginContainer/ModalError/VBoxContainer/CloseModalButton" to="." method="_on_close_modal_button_pressed"]
