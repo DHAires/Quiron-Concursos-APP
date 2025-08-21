@@ -11,6 +11,7 @@ func _on_http_request_request_completed(_result: int, response_code: int, _heade
 	if response_code == 200:
 		var json: Dictionary = JSON.parse_string(body.get_string_from_utf8())
 		WebSocket.connect_server(json["ticketToken"])
+		TransitionScreen.fade_in(Constants.Scenes.LOBBY)
 	else:
 		_modal_error.visible = true
 

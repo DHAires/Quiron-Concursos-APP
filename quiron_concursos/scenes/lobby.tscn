@@ -1,7 +1,42 @@
-[gd_scene load_steps=3 format=3 uid="uid://3lo442a5yw8j"]
+[gd_scene load_steps=8 format=3 uid="uid://3lo442a5yw8j"]
 
+[ext_resource type="Script" uid="uid://dcmb0i2pyvhyn" path="res://scripts/scenes/lobby.gd" id="1_nqcc7"]
 [ext_resource type="PackedScene" uid="uid://dsssfsmw4puxx" path="res://prefabs/ui/backgrounds/custom_background.tscn" id="1_o1atq"]
-[ext_resource type="PackedScene" uid="uid://c0relhpnv63mv" path="res://prefabs/ui/labels/custom_title_label.tscn" id="2_5gu6x"]
+[ext_resource type="PackedScene" uid="uid://ddxbhwnrlgdcm" path="res://prefabs/ui/inputs/custom_input_text.tscn" id="2_5gu6x"]
+[ext_resource type="PackedScene" uid="uid://c0vopo8t3f5d6" path="res://prefabs/ui/labels/custom_text_label.tscn" id="5_pc087"]
+[ext_resource type="PackedScene" uid="uid://dfejkicv2ishk" path="res://prefabs/ui/buttons/custom_action_button.tscn" id="6_apkv3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nqcc7"]
+content_margin_left = 30.0
+content_margin_top = 15.0
+content_margin_right = 30.0
+content_margin_bottom = 15.0
+bg_color = Color(0.105882, 0.164706, 0.254902, 0)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.839216, 0.709804, 0.313726, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_apkv3"]
+content_margin_left = 30.0
+content_margin_top = 15.0
+content_margin_right = 30.0
+content_margin_bottom = 15.0
+bg_color = Color(0, 0, 0, 0.345098)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.839216, 0.709804, 0.313726, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
 
 [node name="Lobby" type="Control"]
 layout_mode = 3
@@ -10,21 +45,107 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_nqcc7")
 
 [node name="CustomBackground" parent="." instance=ExtResource("1_o1atq")]
 layout_mode = 1
 
-[node name="CustomTitleLabel" parent="CustomBackground" instance=ExtResource("2_5gu6x")]
+[node name="HBoxContainer" type="HBoxContainer" parent="CustomBackground"]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -147.0
-offset_top = -68.5
-offset_right = 147.0
-offset_bottom = 68.5
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "Lobby"
+
+[node name="Chat" type="Control" parent="CustomBackground/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Background" type="ColorRect" parent="CustomBackground/HBoxContainer/Chat"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.345098)
+
+[node name="MarginContainer" type="MarginContainer" parent="CustomBackground/HBoxContainer/Chat"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="ChatContainer" type="VBoxContainer" parent="CustomBackground/HBoxContainer/Chat/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Display" type="TextEdit" parent="CustomBackground/HBoxContainer/Chat/MarginContainer/ChatContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_readonly_color = Color(0.901961, 0.894118, 0.878431, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_nqcc7")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_apkv3")
+editable = false
+wrap_mode = 1
+scroll_fit_content_width = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CustomBackground/HBoxContainer/Chat/MarginContainer/ChatContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ChatInputText" parent="CustomBackground/HBoxContainer/Chat/MarginContainer/ChatContainer/HBoxContainer" instance=ExtResource("2_5gu6x")]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Chat..."
+max_length = 400
+
+[node name="SendChatButton" parent="CustomBackground/HBoxContainer/Chat/MarginContainer/ChatContainer/HBoxContainer" instance=ExtResource("6_apkv3")]
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+text = "Enviar"
+
+[node name="LobbyContainer" type="Control" parent="CustomBackground/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="CustomBackground/HBoxContainer/LobbyContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="PingMSLabel" parent="CustomBackground/HBoxContainer/LobbyContainer/MarginContainer" instance=ExtResource("5_pc087")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+text = "30ms"
+horizontal_alignment = 1
+
+[node name="PlayersOnlineLabel" parent="CustomBackground/HBoxContainer/LobbyContainer/MarginContainer" instance=ExtResource("5_pc087")]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+text = "0 Online"
+horizontal_alignment = 1
+
+[node name="PlayButton" parent="CustomBackground/HBoxContainer/LobbyContainer/MarginContainer" instance=ExtResource("6_apkv3")]
+layout_mode = 2
+size_flags_vertical = 8
+text = "Jogar Online"

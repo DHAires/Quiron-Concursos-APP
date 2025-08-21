@@ -11,5 +11,6 @@ var SERVER_BASE_URL_WS: String:
 		return "ws://localhost:8080/ws" if _is_dev else "ws://localhost:8080/ws" 
 
 const Scenes: Dictionary = {
-	AUTH = "uid://ddcfe7su2ou4u"
+	AUTH = "uid://ddcfe7su2ou4u",
+	LOBBY = "uid://3lo442a5yw8j"
 }
