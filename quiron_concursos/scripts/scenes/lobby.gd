@@ -6,13 +6,19 @@ extends Control
 @onready var _ping_ms_label: Label = $CustomBackground/HBoxContainer/LobbyContainer/MarginContainer/PingMSLabel
 @onready var _players_online_label: Label = $CustomBackground/HBoxContainer/LobbyContainer/MarginContainer/PlayersOnlineLabel
 
+@onready var _disconnected_modal: Control = $DisconnectedModal
+@onready var _reconnect_button: Button = $DisconnectedModal/VBoxContainer/ReconnectButton
+
 func _ready() -> void:
 	WebSocket.disconnected_event.connect(func() -> void:
-		get_tree().quit()
+		_disconnected_modal.visible = true
 	)
 	
 	WebSocket.ping_ms_event.connect(func(ping_ms: int) -> void:
 		var color: Color
+		
+		if ping_ms > 999:
+			ping_ms = 999
 		
 		if ping_ms <= 100:
 			color = Color("green")
@@ -60,3 +66,7 @@ func _on_chat_input_text_text_submitted(_new_text: String) -> void:
 
 func _on_send_chat_button_pressed() -> void:
 	_send_message_by_chat()
+
+func _on_reconnect_button_pressed() -> void:
+	_reconnect_button.disabled = true
+	TransitionScreen.fade_in(Constants.Scenes.AUTH)
