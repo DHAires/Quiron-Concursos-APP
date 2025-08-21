@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://djdmb3sfhktg0"
-path="res://.godot/imported/lyre_menu.wav-b5c7a6269578e10acdca6fd32110fc47.sample"
+path="res://.godot/imported/lyre_lobby.wav-7c58ac80dd1c4853b45c87f8a54bc568.sample"
 
 [deps]
 
-source_file="res://old/scenes/menu/musics/lyre_menu.wav"
-dest_files=["res://.godot/imported/lyre_menu.wav-b5c7a6269578e10acdca6fd32110fc47.sample"]
+source_file="res://assets/audios/musics/lyre_lobby.wav"
+dest_files=["res://.godot/imported/lyre_lobby.wav-7c58ac80dd1c4853b45c87f8a54bc568.sample"]
 
 [params]
 

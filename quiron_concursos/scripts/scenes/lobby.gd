@@ -9,6 +9,10 @@ extends Control
 @onready var _disconnected_modal: Control = $DisconnectedModal
 @onready var _reconnect_button: Button = $DisconnectedModal/VBoxContainer/ReconnectButton
 
+func _unhandled_key_input(event: InputEvent) -> void:
+	if event.is_action_pressed("quit_game"):
+		get_tree().quit()
+
 func _ready() -> void:
 	WebSocket.disconnected_event.connect(func() -> void:
 		_disconnected_modal.visible = true

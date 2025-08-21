@@ -1,8 +1,9 @@
-[gd_scene load_steps=7 format=3 uid="uid://3lo442a5yw8j"]
+[gd_scene load_steps=8 format=3 uid="uid://3lo442a5yw8j"]
 
 [ext_resource type="Script" uid="uid://dcmb0i2pyvhyn" path="res://scripts/scenes/lobby.gd" id="1_nqcc7"]
 [ext_resource type="PackedScene" uid="uid://dsssfsmw4puxx" path="res://prefabs/ui/backgrounds/custom_background.tscn" id="1_o1atq"]
 [ext_resource type="PackedScene" uid="uid://ddxbhwnrlgdcm" path="res://prefabs/ui/inputs/custom_input_text.tscn" id="2_5gu6x"]
+[ext_resource type="AudioStream" uid="uid://djdmb3sfhktg0" path="res://assets/audios/musics/lyre_lobby.wav" id="2_apkv3"]
 [ext_resource type="PackedScene" uid="uid://c0vopo8t3f5d6" path="res://prefabs/ui/labels/custom_text_label.tscn" id="5_pc087"]
 [ext_resource type="PackedScene" uid="uid://dfejkicv2ishk" path="res://prefabs/ui/buttons/custom_action_button.tscn" id="6_apkv3"]
 
@@ -30,6 +31,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_nqcc7")
+
+[node name="MusicBackground" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_apkv3")
+autoplay = true
 
 [node name="CustomBackground" parent="." instance=ExtResource("1_o1atq")]
 layout_mode = 1
