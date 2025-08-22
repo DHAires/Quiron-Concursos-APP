@@ -6,6 +6,8 @@ extends Control
 @onready var _ping_ms_label: Label = $CustomBackground/HBoxContainer/LobbyContainer/MarginContainer/PingMSLabel
 @onready var _players_online_label: Label = $CustomBackground/HBoxContainer/LobbyContainer/MarginContainer/PlayersOnlineLabel
 
+@onready var _matchmaking_modal: Control = $MatchmakingModal
+
 @onready var _disconnected_modal: Control = $DisconnectedModal
 @onready var _reconnect_button: Button = $DisconnectedModal/VBoxContainer/ReconnectButton
 
@@ -40,11 +42,21 @@ func _ready() -> void:
 	)
 	
 	WebSocket.chat_event.connect(func(data: Dictionary) -> void:
-		var username: String = "[color=yellow][b]%s[/b][/color]" % (data.username + ":")
+		var username: String
 		var message: String = "%s" % data.message
+		
+		if WebSocket.player_username == data.username:
+			username = "[color=green][b]%s[/b][/color]" % (data.username + ":")
+		else:
+			username = "[color=yellow][b]%s[/b][/color]" % (data.username + ":")
 		
 		_display_chat.append_text("%s %s\n" % [username, message])
 		_display_chat.scroll_to_line(_display_chat.get_line_count() - 1)
+	)
+	
+	WebSocket.game_event.connect(func(data: Dictionary) -> void:
+		print(data)
+		TransitionScreen.fade_in(Constants.Scenes.AUTH)
 	)
 	
 	WebSocket.send_message("SERVER_INFO_EVENT", {})
@@ -74,3 +86,21 @@ func _on_send_chat_button_pressed() -> void:
 func _on_reconnect_button_pressed() -> void:
 	_reconnect_button.disabled = true
 	TransitionScreen.fade_in(Constants.Scenes.AUTH)
+
+func _on_play_button_pressed() -> void:
+	_matchmaking_modal.visible = true
+	
+	var matchmaking_event_dto: Dictionary = {
+		"join": true
+	}
+	
+	WebSocket.send_message("MATCHMAKING_EVENT", matchmaking_event_dto)
+
+func _on_matchmaking_cancel_button_pressed() -> void:
+	_matchmaking_modal.visible = false
+	
+	var matchmaking_event_dto: Dictionary = {
+		"join": false
+	}
+	
+	WebSocket.send_message("MATCHMAKING_EVENT", matchmaking_event_dto)

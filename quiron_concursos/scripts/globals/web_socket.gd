@@ -4,12 +4,16 @@ signal ping_ms_event(ping_ms: int)
 
 signal server_info_event(data: Dictionary)
 signal chat_event(data: Dictionary)
+signal matchmaking_event(data: Dictionary)
+signal game_event(data: Dictionary)
 
 signal error_event(message: String)
 signal unknown_type_event(message: String)
 signal disconnected_event()
 
 @onready var _ping_pong_timer: Timer = $PingPongTimer
+
+var player_username: String = ""
 
 var _last_ping_time: int
 var _last_pong_time: int
@@ -72,6 +76,10 @@ func _handle_message(json_string: String) -> void:
 				server_info_event.emit(message.data)
 			"CHAT_EVENT":
 				chat_event.emit(message.data)
+			"MATCHMAKING_EVENT":
+				matchmaking_event.emit(message.data)
+			"GAME_EVENT":
+				game_event.emit(message.data)
 			"ERROR":
 				error_event.emit(message.data)
 			_:
