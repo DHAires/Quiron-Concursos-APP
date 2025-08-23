@@ -23,7 +23,7 @@ var _jump_velocity: float = 6
 
 var _tier: int = -1
 
-var id: String = ""
+var username: String = ""
 
 func _ready() -> void:
 	change_state(Player.State.IDLE)
@@ -87,6 +87,32 @@ func change_state(new_state: Player.State) -> void:
 			_animation_player.play("victory")
 	
 	_state = new_state
+
+func _send_state_to_server(state: Player.State) -> void:
+	var current_state: String = "IDLE"
+	
+	match state:
+		Player.State.IDLE:
+			current_state = "IDLE"
+		Player.State.RUN:
+			current_state = "RUN"
+		Player.State.SPRINT:
+			current_state = "SPRINT"
+		Player.State.JUMP:
+			current_state = "JUMP"
+		Player.State.ROLL:
+			current_state = "ROLL"
+		Player.State.VICTORY:
+			current_state = "VICTORY"
+	
+	var game_event_dto: Dictionary = {
+		"event": "PLAYER_STATE",
+		"playerUsername": WebSocket.player_username,
+		"playerAction": "",
+		"playerState": current_state
+	}
+	
+	WebSocket.send_message("GAME_EVENT", game_event_dto)
 
 func _idle_state(_delta: float) -> void:
 	pass

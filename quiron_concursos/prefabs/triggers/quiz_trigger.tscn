@@ -1,8 +1,8 @@
 [gd_scene load_steps=41 format=4 uid="uid://b7dpci6mi2wof"]
 
-[ext_resource type="Script" uid="uid://cg774qwy43twc" path="res://old/entities/triggers/quiz_trigger/quiz_trigger.gd" id="1_navmx"]
-[ext_resource type="Texture2D" uid="uid://cv8f6luf8erk5" path="res://old/entities/triggers/quiz_trigger/models/booksexport_booksD.png" id="2_navmx"]
-[ext_resource type="PackedScene" uid="uid://8dsb2s8sjjw2" path="res://old/ui/button.tscn" id="2_pxkyv"]
+[ext_resource type="Script" uid="uid://cg774qwy43twc" path="res://scripts/prefabs/triggers/quiz_trigger.gd" id="1_rml8o"]
+[ext_resource type="PackedScene" uid="uid://8dsb2s8sjjw2" path="res://prefabs/ui/buttons/button.tscn" id="2_p7olc"]
+[ext_resource type="Texture2D" uid="uid://cv8f6luf8erk5" path="res://assets/models/booksexport/booksexport_booksD.png" id="3_7xi2u"]
 
 [sub_resource type="Animation" id="Animation_pxkyv"]
 length = 0.001
@@ -49,7 +49,7 @@ height = 4.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g2ti7"]
 resource_name = "books"
-albedo_texture = ExtResource("2_navmx")
+albedo_texture = ExtResource("3_7xi2u")
 roughness = 0.5
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_01ug7"]
@@ -599,7 +599,7 @@ shadow_mesh = SubResource("ArrayMesh_wivny")
 [node name="QuizTrigger" type="Area3D"]
 collision_layer = 0
 collision_mask = 2
-script = ExtResource("1_navmx")
+script = ExtResource("1_rml8o")
 
 [node name="Timer" type="Timer" parent="."]
 unique_name_in_owner = true
@@ -671,12 +671,12 @@ text = "Tempo: 30"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Option01Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer" instance=ExtResource("2_pxkyv")]
+[node name="Option01Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer" instance=ExtResource("2_p7olc")]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Option 01"
 
-[node name="Option02Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer" instance=ExtResource("2_pxkyv")]
+[node name="Option02Button" parent="HUD/QuestionBackground/QuestionContainer/ButtonContainer" instance=ExtResource("2_p7olc")]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Option 02"
@@ -722,7 +722,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="ContinueButton" parent="HUD/QuestionBackground/ExplanationContainer" instance=ExtResource("2_pxkyv")]
+[node name="ContinueButton" parent="HUD/QuestionBackground/ExplanationContainer" instance=ExtResource("2_p7olc")]
 layout_mode = 2
 text = "Continuar"
 

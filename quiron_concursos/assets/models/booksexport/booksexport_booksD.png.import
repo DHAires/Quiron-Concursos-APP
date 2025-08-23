@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cv8f6luf8erk5"
-path.s3tc="res://.godot/imported/booksexport_booksD.png-b04c788053dcbe6d4f95e5ad0ff23f13.s3tc.ctex"
-path.etc2="res://.godot/imported/booksexport_booksD.png-b04c788053dcbe6d4f95e5ad0ff23f13.etc2.ctex"
+path.s3tc="res://.godot/imported/booksexport_booksD.png-27e5711f5dacb56b6dc6927f4c496c4a.s3tc.ctex"
+path.etc2="res://.godot/imported/booksexport_booksD.png-27e5711f5dacb56b6dc6927f4c496c4a.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://old/entities/triggers/quiz_trigger/models/booksexport_booksD.png"
-dest_files=["res://.godot/imported/booksexport_booksD.png-b04c788053dcbe6d4f95e5ad0ff23f13.s3tc.ctex", "res://.godot/imported/booksexport_booksD.png-b04c788053dcbe6d4f95e5ad0ff23f13.etc2.ctex"]
+source_file="res://assets/models/booksexport/booksexport_booksD.png"
+dest_files=["res://.godot/imported/booksexport_booksD.png-27e5711f5dacb56b6dc6927f4c496c4a.s3tc.ctex", "res://.godot/imported/booksexport_booksD.png-27e5711f5dacb56b6dc6927f4c496c4a.etc2.ctex"]
 
 [params]
 

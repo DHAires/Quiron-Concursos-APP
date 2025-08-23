@@ -1,8 +1,8 @@
 [gd_scene load_steps=14 format=4 uid="uid://c4v65h7gpa8gb"]
 
-[ext_resource type="Script" uid="uid://e05i8nav1s6i" path="res://old/entities/terrains/terrain_quiz.gd" id="1_h2i7f"]
-[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://old/entities/terrains/terrain.tscn" id="2_b6c7p"]
-[ext_resource type="PackedScene" uid="uid://b7dpci6mi2wof" path="res://old/entities/triggers/quiz_trigger/quiz_trigger.tscn" id="3_u3hid"]
+[ext_resource type="Script" uid="uid://e05i8nav1s6i" path="res://scripts/prefabs/terrains/terrain_quiz.gd" id="1_h2i7f"]
+[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://prefabs/terrains/terrain.tscn" id="2_b6c7p"]
+[ext_resource type="PackedScene" uid="uid://b7dpci6mi2wof" path="res://prefabs/triggers/quiz_trigger.tscn" id="3_u3hid"]
 [ext_resource type="Texture2D" uid="uid://de1c1qwknbj2v" path="res://assets/models/stone_temple/medievalstonetemple_Stone.jpg" id="4_xs4uu"]
 [ext_resource type="Texture2D" uid="uid://oqbe63ovqd8v" path="res://assets/models/temple/ancient_temple_temple4kdif.png" id="5_fueen"]
 [ext_resource type="Texture2D" uid="uid://bi2rii31ir0ea" path="res://assets/models/temple/ancient_temple_temple4knormalmap.png" id="6_cyket"]

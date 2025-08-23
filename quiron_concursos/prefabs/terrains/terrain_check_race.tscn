@@ -1,6 +1,6 @@
 [gd_scene load_steps=10 format=4 uid="uid://2cr686p6nvqw"]
 
-[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://old/entities/terrains/terrain.tscn" id="1_hfuwt"]
+[ext_resource type="PackedScene" uid="uid://dcquwsg4jvhsf" path="res://prefabs/terrains/terrain.tscn" id="1_hfuwt"]
 [ext_resource type="Texture2D" uid="uid://cdtf68l6f8mpq" path="res://assets/textures/Stone_13-128x128.png" id="2_p52jf"]
 [ext_resource type="PackedScene" uid="uid://di87gepmui26o" path="res://assets/models/tree/no_leaf_tree/no_leaf_tree.glb" id="3_knfyq"]
 [ext_resource type="PackedScene" uid="uid://b7y1sa10nm5g" path="res://assets/models/tree/tree/tree.glb" id="4_vm2eg"]

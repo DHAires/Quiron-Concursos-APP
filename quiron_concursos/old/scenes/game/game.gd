@@ -11,26 +11,33 @@ class_name Game extends Node
 
 @onready var _main_menu_button: Button = %MainMenuButton
 
-@onready var _pause_background: ColorRect = %PauseBackground
-
-@onready var _resume_button: Button = %ResumeButton
-@onready var _pause_main_menu_button: Button = %PauseMainMenuButton
-@onready var _exit_button: Button = %ExitButton
-
 @onready var _player: Player = %Player
 
-func _unhandled_key_input(event: InputEvent) -> void:
-	if event.is_action_pressed("pause"):
-		_pause_background.visible = not _pause_background.visible
+@onready var _player2: Player = %Player2
+@onready var _player3: Player = %Player3
+@onready var _player4: Player = %Player4
 
 func _ready() -> void:
 	QuizTrigger.load_questions()
 	
 	_player.set_tier(-1, _tiers[0])
-	print("Player ID")
-	_player.id = "AAAA"
 	
 	TransitionScreen.fade_out()
+	
+	_player.username = WebSocket.player_username
+	
+	WebSocket.game_event.connect(func(data: Dictionary) -> void:
+		pass
+	)
+	
+	var game_event_dto: Dictionary = {
+		"event": "READY",
+		"playerUsername": WebSocket.player_username,
+		"playerAction": "",
+		"playerState": ""
+	}
+	
+	WebSocket.send_message("GAME_EVENT", game_event_dto)
 
 func on_terrain_check_race_body_entered(player: Player) -> void:
 	if player.get_tier() + 1 < _tiers.size():
@@ -49,28 +56,13 @@ func on_terrain_check_race_body_entered(player: Player) -> void:
 
 func _start_race() -> void:
 	_player.change_state(Player.State.SPRINT)
+	
+	$Players/Player2.change_state(Player.State.SPRINT)
+	$Players/Player3.change_state(Player.State.SPRINT)
+	$Players/Player4.change_state(Player.State.SPRINT)
 
 func _on_main_menu_button_pressed() -> void:
 	_music_background.stop()
 	_main_menu_button.disabled = true
 	
-	TransitionScreen.fade_in("uid://bv4ms2osfdvna")
-
-func _on_resume_button_pressed() -> void:
-	_pause_background.visible = false
-
-func _on_pause_main_menu_button_pressed() -> void:
-	_music_background.stop()
-	
-	_resume_button.disabled = true
-	_pause_main_menu_button.disabled = true
-	_exit_button.disabled = true
-	
-	TransitionScreen.fade_in("uid://bv4ms2osfdvna")
-
-func _on_exit_button_pressed() -> void:
-	_resume_button.disabled = true
-	_pause_main_menu_button.disabled = true
-	_exit_button.disabled = true
-	
-	get_tree().quit()
+	TransitionScreen.fade_in(Constants.Scenes.LOBBY)

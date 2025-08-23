@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://2gcvdovbchb"
-path="res://.godot/imported/booksexport.glb-a6c98ef2b04d57338b297b2c4cb00c9b.scn"
+uid="uid://b305h7vgvdx66"
+path="res://.godot/imported/ancient_temple_collumn.glb-a1036aedcb7c7804c9a3c11bed3f2880.scn"
 
 [deps]
 
-source_file="res://old/entities/triggers/quiz_trigger/models/booksexport.glb"
-dest_files=["res://.godot/imported/booksexport.glb-a6c98ef2b04d57338b297b2c4cb00c9b.scn"]
+source_file="res://assets/models/ancient_temple_collumn/ancient_temple_collumn.glb"
+dest_files=["res://.godot/imported/ancient_temple_collumn.glb-a1036aedcb7c7804c9a3c11bed3f2880.scn"]
 
 [params]
 

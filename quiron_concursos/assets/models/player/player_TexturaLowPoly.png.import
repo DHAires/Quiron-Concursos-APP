@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://s8yxhivlxbed"
-path.s3tc="res://.godot/imported/player_TexturaLowPoly.png-69127a833db41e29ea773bd0875e5fc4.s3tc.ctex"
-path.etc2="res://.godot/imported/player_TexturaLowPoly.png-69127a833db41e29ea773bd0875e5fc4.etc2.ctex"
+path.s3tc="res://.godot/imported/player_TexturaLowPoly.png-aea57832f2ca5684b48534a75f64ef19.s3tc.ctex"
+path.etc2="res://.godot/imported/player_TexturaLowPoly.png-aea57832f2ca5684b48534a75f64ef19.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/models/actors/player/player_TexturaLowPoly.png"
-dest_files=["res://.godot/imported/player_TexturaLowPoly.png-69127a833db41e29ea773bd0875e5fc4.s3tc.ctex", "res://.godot/imported/player_TexturaLowPoly.png-69127a833db41e29ea773bd0875e5fc4.etc2.ctex"]
+source_file="res://assets/models/player/player_TexturaLowPoly.png"
+dest_files=["res://.godot/imported/player_TexturaLowPoly.png-aea57832f2ca5684b48534a75f64ef19.s3tc.ctex", "res://.godot/imported/player_TexturaLowPoly.png-aea57832f2ca5684b48534a75f64ef19.etc2.ctex"]
 
 [params]
 

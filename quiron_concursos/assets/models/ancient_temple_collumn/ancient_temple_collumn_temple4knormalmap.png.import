@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c73dstxom2kwx"
-path.s3tc="res://.godot/imported/ancient_temple_collumn_temple4knormalmap.png-c7f0b3029969edf8b95e859776738429.s3tc.ctex"
-path.etc2="res://.godot/imported/ancient_temple_collumn_temple4knormalmap.png-c7f0b3029969edf8b95e859776738429.etc2.ctex"
+path.s3tc="res://.godot/imported/ancient_temple_collumn_temple4knormalmap.png-07eb41d90fe57b01b6bbec4eb8d9117b.s3tc.ctex"
+path.etc2="res://.godot/imported/ancient_temple_collumn_temple4knormalmap.png-07eb41d90fe57b01b6bbec4eb8d9117b.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://old/entities/obstacles/column/models/ancient_temple_collumn_temple4knormalmap.png"
-dest_files=["res://.godot/imported/ancient_temple_collumn_temple4knormalmap.png-c7f0b3029969edf8b95e859776738429.s3tc.ctex", "res://.godot/imported/ancient_temple_collumn_temple4knormalmap.png-c7f0b3029969edf8b95e859776738429.etc2.ctex"]
+source_file="res://assets/models/ancient_temple_collumn/ancient_temple_collumn_temple4knormalmap.png"
+dest_files=["res://.godot/imported/ancient_temple_collumn_temple4knormalmap.png-07eb41d90fe57b01b6bbec4eb8d9117b.s3tc.ctex", "res://.godot/imported/ancient_temple_collumn_temple4knormalmap.png-07eb41d90fe57b01b6bbec4eb8d9117b.etc2.ctex"]
 
 [params]
 
