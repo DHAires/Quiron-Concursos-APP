@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://dx3gnbwn6ya4w"]
 
 [ext_resource type="Script" uid="uid://bc6mkw8hr4jqo" path="res://scripts/scenes/boot_splash.gd" id="1_pr58l"]
-[ext_resource type="VideoStream" uid="uid://b4k8xpxo5y743" path="res://assets/videos/boot_splash.ogv" id="4_7fg05"]
+[ext_resource type="VideoStream" uid="uid://7va1dxu16oyb" path="res://assets/videos/boot_splash.ogv" id="4_7fg05"]
 
 [node name="BootSplash" type="Control"]
 layout_mode = 3

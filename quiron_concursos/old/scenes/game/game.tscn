@@ -239,7 +239,6 @@ environment = SubResource("Environment_bdhmt")
 [node name="MusicBackground" type="AudioStreamPlayer" parent="."]
 unique_name_in_owner = true
 stream = ExtResource("2_2a8rs")
-autoplay = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 unique_name_in_owner = true
@@ -247,7 +246,6 @@ root_node = NodePath("../HUD/MarginContainer/TierUpContainer")
 libraries = {
 &"": SubResource("AnimationLibrary_sbwsb")
 }
-autoplay = "start_race"
 
 [node name="HUD" type="CanvasLayer" parent="."]
 
@@ -383,6 +381,11 @@ vertical_alignment = 1
 unique_name_in_owner = true
 layout_mode = 2
 text = "Menu Principal"
+
+[node name="PlayersNamesLabel" type="Label" parent="HUD"]
+offset_right = 350.0
+offset_bottom = 285.0
+theme_override_font_sizes/font_size = 50
 
 [node name="Terrain" type="Node3D" parent="."]
 script = ExtResource("5_bdhmt")

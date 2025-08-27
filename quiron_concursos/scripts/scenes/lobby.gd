@@ -1,5 +1,7 @@
 extends Control
 
+@onready var _music_background: AudioStreamPlayer = $MusicBackground
+
 @onready var _display_chat: RichTextLabel = $CustomBackground/HBoxContainer/Chat/MarginContainer/ChatContainer/DisplayChat
 @onready var _chat_input_text: LineEdit = $CustomBackground/HBoxContainer/Chat/MarginContainer/ChatContainer/HBoxContainer/ChatInputText
 
@@ -41,7 +43,7 @@ func _ready() -> void:
 		_players_online_label.text = "%d Online" % int(data.playersOnline)
 	)
 	
-	WebSocket.chat_event.connect(func(data: Dictionary) -> void:
+	WebSocket.chat_global_event.connect(func(data: Dictionary) -> void:
 		var username: String
 		var message: String = "%s" % data.message
 		
@@ -55,8 +57,10 @@ func _ready() -> void:
 	)
 	
 	WebSocket.game_event.connect(func(data: Dictionary) -> void:
-		print(data)
-		TransitionScreen.fade_in(Constants.Scenes.AUTH)
+		if data.event == "GAME_CREATED":
+			_music_background.stop()
+			
+			TransitionScreen.fade_in(Constants.Scenes.GAME)
 	)
 	
 	WebSocket.send_message("SERVER_INFO_EVENT", {})
@@ -65,15 +69,13 @@ func _ready() -> void:
 
 func _send_message_by_chat() -> void:
 	if _chat_input_text.text.length() >= 3:
-		var chat_event_dto: Dictionary = {
+		var chat_global_event_dto: Dictionary = {
 			"username": "",
-			"channel": "GLOBAL",
-			"recipient": "",
 			"message": _chat_input_text.text,
 			"timestamp": ""
 		}
 		
-		WebSocket.send_message("CHAT_EVENT", chat_event_dto)
+		WebSocket.send_message("CHAT_GLOBAL_EVENT", chat_global_event_dto)
 		
 		_chat_input_text.text = ""
 
@@ -85,6 +87,8 @@ func _on_send_chat_button_pressed() -> void:
 
 func _on_reconnect_button_pressed() -> void:
 	_reconnect_button.disabled = true
+	_music_background.stop()
+	
 	TransitionScreen.fade_in(Constants.Scenes.AUTH)
 
 func _on_play_button_pressed() -> void:

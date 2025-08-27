@@ -11,6 +11,8 @@ class_name Game extends Node
 
 @onready var _main_menu_button: Button = %MainMenuButton
 
+@onready var _players_names_label: Label = $HUD/PlayersNamesLabel
+
 @onready var _player: Player = %Player
 
 @onready var _player2: Player = %Player2
@@ -27,13 +29,30 @@ func _ready() -> void:
 	_player.username = WebSocket.player_username
 	
 	WebSocket.game_event.connect(func(data: Dictionary) -> void:
-		pass
+		if data.event == "GAME_START":
+			_animation_player.play("start_race")
+		elif data.event == "PLAYER_ACTION":
+			if data.playerAction == "READY":
+				var player_username: String = data.playerUsername
+				
+				if not _username_is_already_in_use(player_username):
+					if _player2.username == "":
+						_player2.username = player_username
+					elif _player3.username == "":
+						_player3.username = player_username
+					elif _player4.username == "":
+						_player4.username = player_username
+				
+				if _player.username != "" and _player2.username != "" and _player3.username != "" and _player4.username != "":
+					pass
+		
+		_players_names_label.text = "%s\n%s\n%s\n%s" % [_player.username, _player2.username, _player3.username, _player4.username]
 	)
 	
 	var game_event_dto: Dictionary = {
-		"event": "READY",
+		"event": "PLAYER_ACTION",
 		"playerUsername": WebSocket.player_username,
-		"playerAction": "",
+		"playerAction": "READY",
 		"playerState": ""
 	}
 	
@@ -53,6 +72,18 @@ func on_terrain_check_race_body_entered(player: Player) -> void:
 	elif player.get_tier() > 0:
 		player.change_state(Player.State.VICTORY)
 		_animation_player.play("congratulations")
+
+func _username_is_already_in_use(username: String) -> bool:
+	if _player.username == username:
+		return true
+	if _player2.username == username:
+		return true
+	if _player3.username == username:
+		return true
+	if _player4.username == username:
+		return true
+	
+	return false
 
 func _start_race() -> void:
 	_player.change_state(Player.State.SPRINT)

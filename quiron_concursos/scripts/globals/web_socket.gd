@@ -3,7 +3,7 @@ extends Node
 signal ping_ms_event(ping_ms: int)
 
 signal server_info_event(data: Dictionary)
-signal chat_event(data: Dictionary)
+signal chat_global_event(data: Dictionary)
 signal matchmaking_event(data: Dictionary)
 signal game_event(data: Dictionary)
 
@@ -74,8 +74,8 @@ func _handle_message(json_string: String) -> void:
 					ping_ms_event.emit(ping_ms)
 			"SERVER_INFO_EVENT":
 				server_info_event.emit(message.data)
-			"CHAT_EVENT":
-				chat_event.emit(message.data)
+			"CHAT_GLOBAL_EVENT":
+				chat_global_event.emit(message.data)
 			"MATCHMAKING_EVENT":
 				matchmaking_event.emit(message.data)
 			"GAME_EVENT":
