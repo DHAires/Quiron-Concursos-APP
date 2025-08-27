@@ -102,4 +102,5 @@ func _on_ping_pong_timer_timeout() -> void:
 			_last_ping_time = current_time
 			send_message("PING_PONG_EVENT", { "message": "ping" })
 		else:
+			print("_handle_disconnection: " + WebSocket.player_username)
 			_handle_disconnection()
