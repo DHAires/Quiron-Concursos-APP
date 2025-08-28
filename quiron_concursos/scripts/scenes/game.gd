@@ -28,30 +28,109 @@ func _ready() -> void:
 	
 	_player.username = WebSocket.player_username
 	
+	_player2.username = ""
+	_player3.username = ""
+	_player4.username = ""
+	
 	WebSocket.game_event.connect(func(data: Dictionary) -> void:
 		if data.event == "GAME_START":
+			var usernames: PackedStringArray = data.playerUsername.split(";")
+			var other_players: Array[String] = []
+			
+			for username: String in usernames:
+				if username != _player.username:
+					other_players.push_back(username)
+			
+			if other_players.size() >= 1:
+				_player2.username = other_players[0]
+			if other_players.size() >= 2:
+				_player3.username = other_players[1]
+			if other_players.size() >= 3:
+				_player4.username = other_players[2]
+			
 			_animation_player.play("start_race")
 		elif data.event == "PLAYER_ACTION":
-			if data.playerAction == "READY":
-				var player_username: String = data.playerUsername
-				
-				if not _username_is_already_in_use(player_username):
-					if _player2.username == "":
-						_player2.username = player_username
-					elif _player3.username == "":
-						_player3.username = player_username
-					elif _player4.username == "":
-						_player4.username = player_username
-				
-				if _player.username != "" and _player2.username != "" and _player3.username != "" and _player4.username != "":
-					pass
+			match data.playerAction:
+				"IDLE":
+					if data.playerUsername == _player2.username:
+						_player2.change_state(Player.State.IDLE)
+						_player2.position.z = data.playerPositionZ
+					elif data.playerUsername == _player3.username:
+						_player3.change_state(Player.State.IDLE)
+						_player3.position.z = data.playerPositionZ
+					elif data.playerUsername == _player4.username:
+						_player4.change_state(Player.State.IDLE)
+						_player4.position.z = data.playerPositionZ
+				"RUN":
+					if data.playerUsername == _player2.username:
+						_player2.change_state(Player.State.RUN)
+						_player2.position.z = data.playerPositionZ
+					elif data.playerUsername == _player3.username:
+						_player3.change_state(Player.State.RUN)
+						_player3.position.z = data.playerPositionZ
+					elif data.playerUsername == _player4.username:
+						_player4.change_state(Player.State.RUN)
+						_player4.position.z = data.playerPositionZ
+				"SPRINT":
+					if data.playerUsername == _player2.username:
+						_player2.change_state(Player.State.SPRINT)
+						_player2.position.z = data.playerPositionZ
+					elif data.playerUsername == _player3.username:
+						_player3.change_state(Player.State.SPRINT)
+						_player3.position.z = data.playerPositionZ
+					elif data.playerUsername == _player4.username:
+						_player4.change_state(Player.State.SPRINT)
+						_player4.position.z = data.playerPositionZ
+				"JUMP":
+					if data.playerUsername == _player2.username:
+						_player2.change_state(Player.State.JUMP)
+						_player2.position.z = data.playerPositionZ
+					elif data.playerUsername == _player3.username:
+						_player3.change_state(Player.State.JUMP)
+						_player3.position.z = data.playerPositionZ
+					elif data.playerUsername == _player4.username:
+						_player4.change_state(Player.State.JUMP)
+						_player4.position.z = data.playerPositionZ
+				"ROLL":
+					if data.playerUsername == _player2.username:
+						_player2.change_state(Player.State.ROLL)
+						_player2.position.z = data.playerPositionZ
+					elif data.playerUsername == _player3.username:
+						_player3.change_state(Player.State.ROLL)
+						_player3.position.z = data.playerPositionZ
+					elif data.playerUsername == _player4.username:
+						_player4.change_state(Player.State.ROLL)
+						_player4.position.z = data.playerPositionZ
+				"VICTORY":
+					if data.playerUsername == _player2.username:
+						_player2.change_state(Player.State.VICTORY)
+						_player2.position.z = data.playerPositionZ
+					elif data.playerUsername == _player3.username:
+						_player3.change_state(Player.State.VICTORY)
+						_player3.position.z = data.playerPositionZ
+					elif data.playerUsername == _player4.username:
+						_player4.change_state(Player.State.VICTORY)
+						_player4.position.z = data.playerPositionZ
+				"QUIT":
+					if data.playerAction == "QUIT":
+						if data.playerUsername == _player2.username:
+							_player2.username = "Desconectado..."
+							_player2.change_state(Player.State.IDLE)
+						elif data.playerUsername == _player3.username:
+							_player3.username = "Desconectado..."
+							_player3.change_state(Player.State.IDLE)
+						elif data.playerUsername == _player4.username:
+							_player4.username = "Desconectado..."
+							_player4.change_state(Player.State.IDLE)
 		
 		_players_names_label.text = "%s\n%s\n%s\n%s" % [_player.username, _player2.username, _player3.username, _player4.username]
 	)
 	
+	await get_tree().create_timer(1.0).timeout
+	
 	var game_event_dto: Dictionary = {
 		"event": "PLAYER_ACTION",
-		"playerUsername": WebSocket.player_username,
+		"playerUsername": "",
 		"playerAction": "READY",
 		"playerState": ""
 	}
@@ -73,24 +152,12 @@ func on_terrain_check_race_body_entered(player: Player) -> void:
 		player.change_state(Player.State.VICTORY)
 		_animation_player.play("congratulations")
 
-func _username_is_already_in_use(username: String) -> bool:
-	if _player.username == username:
-		return true
-	if _player2.username == username:
-		return true
-	if _player3.username == username:
-		return true
-	if _player4.username == username:
-		return true
-	
-	return false
-
 func _start_race() -> void:
 	_player.change_state(Player.State.SPRINT)
 	
-	$Players/Player2.change_state(Player.State.SPRINT)
-	$Players/Player3.change_state(Player.State.SPRINT)
-	$Players/Player4.change_state(Player.State.SPRINT)
+	_player2.change_state(Player.State.SPRINT)
+	_player3.change_state(Player.State.SPRINT)
+	_player4.change_state(Player.State.SPRINT)
 
 func _on_main_menu_button_pressed() -> void:
 	_music_background.stop()

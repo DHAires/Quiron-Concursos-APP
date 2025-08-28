@@ -23,7 +23,10 @@ var _jump_velocity: float = 6
 
 var _tier: int = -1
 
-var username: String = ""
+var username: String = "":
+	set(value):
+		username = value
+		_tier_label.visible = true if username == WebSocket.player_username else false
 
 func _ready() -> void:
 	change_state(Player.State.IDLE)
@@ -87,6 +90,9 @@ func change_state(new_state: Player.State) -> void:
 			_animation_player.play("victory")
 	
 	_state = new_state
+	
+	if username == WebSocket.player_username:
+		_send_state_to_server(new_state)
 
 func _send_state_to_server(state: Player.State) -> void:
 	var current_state: String = "IDLE"
@@ -106,10 +112,10 @@ func _send_state_to_server(state: Player.State) -> void:
 			current_state = "VICTORY"
 	
 	var game_event_dto: Dictionary = {
-		"event": "PLAYER_STATE",
-		"playerUsername": WebSocket.player_username,
-		"playerAction": "",
-		"playerState": current_state
+		"event": "PLAYER_ACTION",
+		"playerUsername": "",
+		"playerAction": current_state,
+		"playerPositionZ": position.z
 	}
 	
 	WebSocket.send_message("GAME_EVENT", game_event_dto)
@@ -154,10 +160,12 @@ func _jump() -> void:
 		velocity.y = _jump_velocity
 
 func _on_swipe_detection_swipe_horizontal_down() -> void:
-	change_state(Player.State.ROLL)
+	if username == WebSocket.player_username:
+		change_state(Player.State.ROLL)
 
 func _on_swipe_detection_swipe_horizontal_up() -> void:
-	change_state(Player.State.JUMP)
+	if username == WebSocket.player_username:
+		change_state(Player.State.JUMP)
 
 func _on_animation_player_animation_finished(anim_name: StringName) -> void:
 	match anim_name:
