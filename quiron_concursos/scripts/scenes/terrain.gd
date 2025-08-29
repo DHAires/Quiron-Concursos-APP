@@ -36,9 +36,10 @@ func _spwan_terrain(offset: float) -> void:
 		var check_race_area: Area3D = new_terrain.find_child("CheckRaceArea")
 		
 		check_race_area.body_entered.connect(func(player: Player) -> void:
-			get_parent().on_terrain_check_race_body_entered(player)
+			if player.username == WebSocket.player_username:
+				get_parent().on_terrain_check_race_body_entered(player)
 		)
-	elif _terrain_generated % 2 == 0 and _quiz_amount < 90 and not _last_spwan_is_race:
+	elif _terrain_generated % 2 == 0 and _quiz_amount < 30 and not _last_spwan_is_race:
 		_last_spwan_is_race = false
 		
 		new_terrain = _terrains[1].instantiate()

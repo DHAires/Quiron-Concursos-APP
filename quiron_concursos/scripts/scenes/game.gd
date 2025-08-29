@@ -12,7 +12,7 @@ class_name Game extends Node
 
 @onready var _main_menu_button: Button = %MainMenuButton
 
-@onready var _players_names_label: Label = $HUD/PlayersNamesLabel
+@onready var _players_names_label: Label = $HUD/MarginContainer/PlayersNamesLabel
 
 @onready var _player: Player = %Player
 
@@ -131,8 +131,6 @@ func _ready() -> void:
 						elif data.playerUsername == _player4.username:
 							_player4.username = "Desconectado..."
 							_player4.change_state(Player.State.IDLE)
-		
-		_players_names_label.text = "%s\n%s\n%s\n%s" % [_player.username, _player2.username, _player3.username, _player4.username]
 	)
 	
 	_game_started_timer.start()
@@ -154,9 +152,55 @@ func on_terrain_check_race_body_entered(player: Player) -> void:
 func _start_race() -> void:
 	_player.change_state(Player.State.SPRINT)
 	
-	_player2.change_state(Player.State.SPRINT)
-	_player3.change_state(Player.State.SPRINT)
-	_player4.change_state(Player.State.SPRINT)
+	if _player2.username != "" and _player2.username != "Desconectado...":
+		_player2.change_state(Player.State.SPRINT)
+	
+	if _player3.username != "" and _player3.username != "Desconectado...":
+		_player3.change_state(Player.State.SPRINT)
+	
+	if _player4.username != "" and _player4.username != "Desconectado...":
+		_player4.change_state(Player.State.SPRINT)
+
+func _update_players_ranking() -> void:
+	var players_data: Array[Dictionary] = []
+	
+	players_data.append({"username": _player.username, "position_z": _player.position.z})
+	
+	if _player2.username != "" and _player2.username != "Desconectado...":
+		players_data.append({"username": _player2.username, "position_z": _player2.position.z})
+	
+	if _player3.username != "" and _player3.username != "Desconectado...":
+		players_data.append({"username": _player3.username, "position_z": _player3.position.z})
+	
+	if _player4.username != "" and _player4.username != "Desconectado...":
+		players_data.append({"username": _player4.username, "position_z": _player4.position.z})
+	
+	players_data.sort_custom(func(a: Dictionary, b: Dictionary) -> bool:
+		return a.position_z > b.position_z
+	)
+	
+	var ranking_text: String = ""
+	
+	for i: int in range(players_data.size()):
+		var position_number: int = i + 1
+		var position_emoji: String = _get_position_emoji(position_number)
+		
+		ranking_text += "%s %s\n" % [position_emoji, players_data[i].username]
+	
+	_players_names_label.text = ranking_text
+
+func _get_position_emoji(position: int) -> String:
+	match position:
+		1:
+			return "1."
+		2:
+			return "2."
+		3:
+			return "3."
+		4:
+			return "4."
+		_:
+			return "%dº" % position
 
 func _on_game_started_timer_timeout() -> void:
 	if not _game_started:
@@ -176,3 +220,6 @@ func _on_main_menu_button_pressed() -> void:
 	_main_menu_button.disabled = true
 	
 	TransitionScreen.fade_in(Constants.Scenes.LOBBY)
+
+func _on_rank_timer_timeout() -> void:
+	_update_players_ranking()
