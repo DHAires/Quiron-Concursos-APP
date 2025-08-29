@@ -3,6 +3,7 @@ class_name Game extends Node
 @export_group("Info")
 @export var _tiers: Array[String]
 
+@onready var _game_started_timer: Timer = $GameStartedTimer
 @onready var _music_background: AudioStreamPlayer = %MusicBackground
 @onready var _animation_player: AnimationPlayer = %AnimationPlayer
 
@@ -19,7 +20,11 @@ class_name Game extends Node
 @onready var _player3: Player = %Player3
 @onready var _player4: Player = %Player4
 
+var _game_started: bool
+
 func _ready() -> void:
+	_game_started = false
+	
 	QuizTrigger.load_questions()
 	
 	_player.set_tier(-1, _tiers[0])
@@ -33,7 +38,9 @@ func _ready() -> void:
 	_player4.username = ""
 	
 	WebSocket.game_event.connect(func(data: Dictionary) -> void:
-		if data.event == "GAME_START":
+		if data.event == "GAME_START" and not _game_started:
+			_game_started = true
+			
 			var usernames: PackedStringArray = data.playerUsername.split(";")
 			var other_players: Array[String] = []
 			
@@ -102,7 +109,9 @@ func _ready() -> void:
 						_player4.change_state(Player.State.ROLL)
 						_player4.position.z = data.playerPositionZ
 				"VICTORY":
-					if data.playerUsername == _player2.username:
+					if data.playerUsername == WebSocket.player_username:
+						_animation_player.play("congratulations")
+					elif data.playerUsername == _player2.username:
 						_player2.change_state(Player.State.VICTORY)
 						_player2.position.z = data.playerPositionZ
 					elif data.playerUsername == _player3.username:
@@ -126,16 +135,7 @@ func _ready() -> void:
 		_players_names_label.text = "%s\n%s\n%s\n%s" % [_player.username, _player2.username, _player3.username, _player4.username]
 	)
 	
-	await get_tree().create_timer(1.0).timeout
-	
-	var game_event_dto: Dictionary = {
-		"event": "PLAYER_ACTION",
-		"playerUsername": "",
-		"playerAction": "READY",
-		"playerState": ""
-	}
-	
-	WebSocket.send_message("GAME_EVENT", game_event_dto)
+	_game_started_timer.start()
 
 func on_terrain_check_race_body_entered(player: Player) -> void:
 	if player.get_tier() + 1 < _tiers.size():
@@ -150,7 +150,6 @@ func on_terrain_check_race_body_entered(player: Player) -> void:
 			_animation_player.play("tier_up")
 	elif player.get_tier() > 0:
 		player.change_state(Player.State.VICTORY)
-		_animation_player.play("congratulations")
 
 func _start_race() -> void:
 	_player.change_state(Player.State.SPRINT)
@@ -158,6 +157,19 @@ func _start_race() -> void:
 	_player2.change_state(Player.State.SPRINT)
 	_player3.change_state(Player.State.SPRINT)
 	_player4.change_state(Player.State.SPRINT)
+
+func _on_game_started_timer_timeout() -> void:
+	if not _game_started:
+		var game_event_dto: Dictionary = {
+			"event": "PLAYER_ACTION",
+			"playerUsername": "",
+			"playerAction": "READY",
+			"playerState": ""
+		}
+		
+		WebSocket.send_message("GAME_EVENT", game_event_dto)
+		
+		_game_started_timer.start()
 
 func _on_main_menu_button_pressed() -> void:
 	_music_background.stop()
