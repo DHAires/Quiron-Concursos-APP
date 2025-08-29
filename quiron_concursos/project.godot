@@ -15,8 +15,8 @@ run/main_scene="uid://dx3gnbwn6ya4w"
 config/quit_on_go_back=false
 config/features=PackedStringArray("4.4", "Mobile")
 run/max_fps=30
-boot_splash/bg_color=Color(0.105882, 0.164706, 0.254902, 1)
-boot_splash/image="uid://dq34q54h3a4mo"
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/image="uid://dw2ts5h2ovp8w"
 config/icon="uid://bg7itfythfvw8"
 
 [autoload]

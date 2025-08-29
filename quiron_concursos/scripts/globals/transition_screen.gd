@@ -1,7 +1,8 @@
 extends CanvasLayer
 
-@onready var _loading_label: Label = $Background/VBoxContainer/LoadingLabel
-@onready var _progress_bar: ProgressBar = $Background/VBoxContainer/ProgressBar
+@onready var _loading_label: Label = $MarginContainer/VBoxContainer/LoadingLabel
+@onready var _progress_bar: ProgressBar = $MarginContainer/VBoxContainer/ProgressBar
+
 @onready var _animation_player: AnimationPlayer = $AnimationPlayer
 
 var _next_scene: String = ""
