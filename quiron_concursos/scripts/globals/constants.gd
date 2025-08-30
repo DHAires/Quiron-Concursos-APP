@@ -1,6 +1,6 @@
 extends Node
 
-var _is_dev: bool = false
+var _is_dev: bool = true
 
 const _PROD_SERVER_IP: String = "18.228.157.110"
 
