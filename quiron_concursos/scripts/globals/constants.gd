@@ -1,14 +1,16 @@
 extends Node
 
-var _is_dev: bool = true
+var _is_dev: bool = false
+
+const _PROD_SERVER_IP: String = "18.228.157.110"
 
 var SERVER_BASE_URL_API: String:
 	get:
-		return "http://localhost:8080/api" if _is_dev else "https://server-qxtj.onrender.com/api"
+		return "http://localhost:8080/api" if _is_dev else "http://%s:8080/api" % _PROD_SERVER_IP
 
 var SERVER_BASE_URL_WS: String:
 	get:
-		return "ws://localhost:8080/ws" if _is_dev else "wss://server-qxtj.onrender.com/ws"
+		return "ws://localhost:8080/ws" if _is_dev else "ws://%s:8080/ws" % _PROD_SERVER_IP
 
 const Scenes: Dictionary = {
 	AUTH = "uid://ddcfe7su2ou4u",
