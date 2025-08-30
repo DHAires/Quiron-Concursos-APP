@@ -14,6 +14,9 @@ class_name Game extends Node
 
 @onready var _players_names_label: Label = $HUD/MarginContainer/PlayersNamesLabel
 
+@onready var _disconnected_modal: Control = $HUD/DisconnectedModal
+@onready var _reconnect_button: Button = $HUD/DisconnectedModal/Background/VBoxContainer/ReconnectButton
+
 @onready var _player: Player = %Player
 
 @onready var _player2: Player = %Player2
@@ -36,6 +39,10 @@ func _ready() -> void:
 	_player2.username = ""
 	_player3.username = ""
 	_player4.username = ""
+	
+	WebSocket.disconnected_event.connect(func() -> void:
+		_disconnected_modal.visible = true
+	)
 	
 	WebSocket.game_event.connect(func(data: Dictionary) -> void:
 		if data.event == "GAME_START" and not _game_started:
@@ -125,12 +132,15 @@ func _ready() -> void:
 						if data.playerUsername == _player2.username:
 							_player2.username = "Desconectado..."
 							_player2.change_state(Player.State.IDLE)
+							_player2.position.z = 0.0
 						elif data.playerUsername == _player3.username:
 							_player3.username = "Desconectado..."
 							_player3.change_state(Player.State.IDLE)
+							_player3.position.z = 0.0
 						elif data.playerUsername == _player4.username:
 							_player4.username = "Desconectado..."
 							_player4.change_state(Player.State.IDLE)
+							_player4.position.z = 0.0
 	)
 	
 	_game_started_timer.start()
@@ -223,3 +233,9 @@ func _on_main_menu_button_pressed() -> void:
 
 func _on_rank_timer_timeout() -> void:
 	_update_players_ranking()
+
+func _on_reconnect_button_pressed() -> void:
+	_reconnect_button.disabled = true
+	_music_background.stop()
+	
+	TransitionScreen.fade_in(Constants.Scenes.AUTH)
