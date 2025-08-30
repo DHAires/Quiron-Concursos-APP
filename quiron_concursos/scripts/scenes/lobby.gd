@@ -65,6 +65,8 @@ func _ready() -> void:
 	
 	WebSocket.send_message("SERVER_INFO_EVENT", {})
 	
+	_music_background.play()
+	
 	TransitionScreen.fade_out()
 
 func _send_message_by_chat() -> void:

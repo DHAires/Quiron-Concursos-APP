@@ -98,7 +98,7 @@ func _on_ping_pong_timer_timeout() -> void:
 		var current_time: int = Time.get_ticks_msec()
 		var delta: int = current_time - _last_pong_time
 		
-		if delta < 90000:
+		if delta < 10000:
 			_last_ping_time = current_time
 			send_message("PING_PONG_EVENT", { "message": "ping" })
 		else:

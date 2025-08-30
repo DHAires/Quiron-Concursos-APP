@@ -14,6 +14,8 @@ class_name Game extends Node
 
 @onready var _players_names_label: Label = $HUD/MarginContainer/PlayersNamesLabel
 
+@onready var _congratulations_label: Label = $HUD/BackgroundCongratulations/VBoxContainer/CongratulationsLabel
+
 @onready var _disconnected_modal: Control = $HUD/DisconnectedModal
 @onready var _reconnect_button: Button = $HUD/DisconnectedModal/Background/VBoxContainer/ReconnectButton
 
@@ -31,8 +33,6 @@ func _ready() -> void:
 	QuizTrigger.load_questions()
 	
 	_player.set_tier(-1, _tiers[0])
-	
-	TransitionScreen.fade_out()
 	
 	_player.username = WebSocket.player_username
 	
@@ -117,14 +117,23 @@ func _ready() -> void:
 						_player4.position.z = data.playerPositionZ
 				"VICTORY":
 					if data.playerUsername == WebSocket.player_username:
+						_player2.change_state(Player.State.IDLE)
+						_player3.change_state(Player.State.IDLE)
+						_player4.change_state(Player.State.IDLE)
+						
+						_congratulations_label.text = "Parabéns, você completou a corrida!\n\nPosição: %d" % data.playersVictory
+						
 						_animation_player.play("congratulations")
 					elif data.playerUsername == _player2.username:
+						_player2.username = ""
 						_player2.change_state(Player.State.VICTORY)
 						_player2.position.z = data.playerPositionZ
 					elif data.playerUsername == _player3.username:
+						_player3.username = ""
 						_player3.change_state(Player.State.VICTORY)
 						_player3.position.z = data.playerPositionZ
 					elif data.playerUsername == _player4.username:
+						_player4.username = ""
 						_player4.change_state(Player.State.VICTORY)
 						_player4.position.z = data.playerPositionZ
 				"QUIT":
@@ -142,6 +151,10 @@ func _ready() -> void:
 							_player4.change_state(Player.State.IDLE)
 							_player4.position.z = 0.0
 	)
+	
+	_music_background.play()
+	
+	TransitionScreen.fade_out()
 	
 	_game_started_timer.start()
 
