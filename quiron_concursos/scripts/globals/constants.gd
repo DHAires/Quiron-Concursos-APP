@@ -1,8 +1,8 @@
 extends Node
 
-var _is_dev: bool = true
+var _is_dev: bool = OS.has_feature("editor")
 
-const _PROD_SERVER_IP: String = "18.228.157.110"
+const _PROD_SERVER_IP: String = "177.71.130.20"
 
 var SERVER_BASE_URL_API: String:
 	get:
